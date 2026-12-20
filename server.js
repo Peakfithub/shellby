@@ -43,10 +43,19 @@ const SYNCED_CATALOG = path.join(DATA_DIR, 'products.json');
 function loadCatalog() {
   const file = fs.existsSync(SYNCED_CATALOG) ? SYNCED_CATALOG : path.join(ROOT, 'config', 'products.json');
   const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+  // config/prices.json sets the customer price per case style (overrides the synced price).
+  let prices = null;
+  try { prices = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'prices.json'), 'utf8')); } catch { /* optional */ }
+  const products = (raw.products || []).map((p) => {
+    if (!prices) return p;
+    const styled = prices.styles && prices.styles[p.case_type];
+    const cents = Number(styled || prices.default_cents);
+    return cents > 0 ? { ...p, price_cents: cents } : p;
+  });
   return {
     currency: (raw.currency || 'usd').toLowerCase(),
     shippingMethod: raw.shipping_method || 1,
-    products: raw.products || [],
+    products,
   };
 }
 let catalog = loadCatalog();

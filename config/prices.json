@@ -1,0 +1,24 @@
+{
+  "_note": "Customer prices in cents, by case style name exactly as Printify names it. Prices include US shipping, which the checkout doesn't add separately. Styles not listed use default_cents. After editing, pull the update in cPanel (Git Version Control) and restart the app.",
+  "default_cents": 2999,
+  "styles": {
+    "Slim Phone Cases": 2799,
+    "Clear Cases": 2799,
+    "Flexi Cases": 2799,
+    "Tough Phone Cases": 2799,
+    "Slim Cases": 2799,
+    "Impact-Resistant Cases": 2799,
+    "Tough Cases": 2799,
+    "Magnetic Impact-Resistant Cases": 2799,
+    "Clear Impact-Resistant Cases": 2799,
+    "Magnetic Clear Impact-Resistant Cases": 2799,
+    "Colorful Phone Cases": 2499,
+    "Snap Cases": 2999,
+    "Cases": 2999,
+    "Magnetic Clear Impact Cases": 3499,
+    "Tough Magnetic Cases": 3499,
+    "Tough Magnetic Cases with Camera Protection": 3499,
+    "PU Leather Phone Cases (Engraving)": 3499,
+    "Tough Magnetic Silicone Phone Case (Engraving)": 3499
+  }
+}
