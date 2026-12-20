@@ -38,8 +38,11 @@ fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
 // ---------- Catalog ----------
+// data/products.json (written by the Printify sync below) wins over the example list in config/.
+const SYNCED_CATALOG = path.join(DATA_DIR, 'products.json');
 function loadCatalog() {
-  const raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'products.json'), 'utf8'));
+  const file = fs.existsSync(SYNCED_CATALOG) ? SYNCED_CATALOG : path.join(ROOT, 'config', 'products.json');
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
   return {
     currency: (raw.currency || 'usd').toLowerCase(),
     shippingMethod: raw.shipping_method || 1,
@@ -273,8 +276,79 @@ async function logPrintifyShops() {
   }
 }
 
+// ---------- Printify catalog sync ----------
+// On startup, when data/products.json doesn't exist yet, load every phone-case style
+// (blueprint) from Printify's catalog, pick the print provider with the most phone models
+// for each, and save every model at DEFAULT_PRICE_CENTS. Delete data/products.json and
+// restart to sync again. Edit that file to change prices.
+const PHONE_CASE = /(phone|iphone|samsung|galaxy|pixel|tough|slim|snap|clear|magnetic|impact|flexi|biodegradable|glossy).*case|case.*(phone|iphone|samsung|galaxy|pixel)/i;
+const NOT_PHONE = /airpods|ipad|tablet|laptop|macbook|kindle|watch|pencil|glasses|cosmetic|makeup|pillow|card holder|switch|controller|earbud|guitar|passport|tote|cushion/i;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+function groupOf(title) {
+  const t = title.toLowerCase();
+  if (t.includes('iphone')) return 'iPhone';
+  if (t.includes('samsung') || t.includes('galaxy')) return 'Samsung Galaxy';
+  if (t.includes('pixel')) return 'Google Pixel';
+  return 'Other';
+}
+const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+async function syncPrintifyCatalog() {
+  if (!PRINTIFY_API_TOKEN || fs.existsSync(SYNCED_CATALOG)) return;
+  const price = Number(process.env.DEFAULT_PRICE_CENTS) || 2999;
+  try {
+    const all = await printify('GET', '/catalog/blueprints.json');
+    const styles = (all || []).filter((b) => PHONE_CASE.test(b.title) && !NOT_PHONE.test(b.title));
+    console.error(`[catalog] ${styles.length} phone-case styles found: ` + styles.map((b) => `${b.id} ${b.title}`).join(' | '));
+    const products = [];
+    for (const bp of styles) {
+      try {
+        const providers = await printify('GET', `/catalog/blueprints/${bp.id}/print_providers.json`);
+        let best = null;
+        for (const pv of providers || []) {
+          await sleep(250);
+          const data = await printify('GET', `/catalog/blueprints/${bp.id}/print_providers/${pv.id}/variants.json`);
+          const variants = Array.isArray(data) ? data : (data && data.variants) || [];
+          if (!best || variants.length > best.variants.length) best = { provider: pv, variants };
+        }
+        if (!best || !best.variants.length) continue;
+        const style = bp.title.replace(/\s+/g, ' ').trim();
+        for (const v of best.variants) {
+          const ph = (v.placeholders || []).find((p) => p.position === 'front') || (v.placeholders || [])[0];
+          if (!ph || !ph.width || !ph.height) continue;
+          products.push({
+            id: slug(`${bp.id}-${best.provider.id}-${v.id}`),
+            label: v.title,
+            group: groupOf(v.title),
+            case_type: style,
+            price_cents: price,
+            blueprint_id: bp.id,
+            print_provider_id: best.provider.id,
+            variant_id: v.id,
+            print_area: ph.position,
+            print_width: ph.width,
+            print_height: ph.height,
+          });
+        }
+        console.error(`[catalog] ${style}: ${best.variants.length} models from ${best.provider.title}`);
+      } catch (e) {
+        console.error(`[catalog] skipped ${bp.title}: ${e.message}`);
+      }
+      await sleep(300);
+    }
+    if (!products.length) return console.error('[catalog] nothing found; keeping the example list');
+    const base = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'products.json'), 'utf8'));
+    fs.writeFileSync(SYNCED_CATALOG, JSON.stringify({ currency: base.currency || 'usd', shipping_method: base.shipping_method || 1, products }, null, 2));
+    catalog = loadCatalog();
+    console.error(`[catalog] saved ${products.length} phone models in ${new Set(products.map((p) => p.case_type)).size} styles at $${(price / 100).toFixed(2)}`);
+  } catch (e) {
+    console.error('[catalog] sync failed:', e.message);
+  }
+}
+
 app.listen(PORT, () => {
   logPrintifyShops();
+  syncPrintifyCatalog();
   console.log(`Shellby store running at ${PUBLIC_URL} (port ${PORT})`);
   if (DEMO) console.log('DEMO mode: add Stripe and Printify keys to .env to take real orders.');
   const notReady = catalog.products.filter((p) => !isReadyForPrintify(p)).length;

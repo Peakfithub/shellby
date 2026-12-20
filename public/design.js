@@ -28,27 +28,46 @@
       state.currency = data.currency || 'usd';
       show($('demoNotice'), !!data.demo);
       const want = new URLSearchParams(location.search).get('group');
-      const select = $('model');
-      select.innerHTML = '';
-      const groups = {};
-      data.products.forEach((p) => { (groups[p.group] = groups[p.group] || []).push(p); });
-      Object.keys(groups).forEach((g) => {
-        const og = document.createElement('optgroup');
-        og.label = g;
-        groups[g].forEach((p) => {
-          const o = document.createElement('option');
-          o.value = p.id;
-          o.textContent = `${p.label} · ${p.case_type} · ${money(p.price_cents)}`;
-          og.appendChild(o);
-        });
-        select.appendChild(og);
+      const styles = [...new Set(data.products.map((p) => p.case_type))];
+      const styleSel = $('style');
+      styleSel.innerHTML = '';
+      styles.forEach((st) => {
+        const prices = data.products.filter((p) => p.case_type === st).map((p) => p.price_cents);
+        const o = document.createElement('option');
+        o.value = st;
+        o.textContent = `${st} · from ${money(Math.min(...prices))}`;
+        styleSel.appendChild(o);
       });
       const first = (want && data.products.find((p) => p.group === want)) || data.products[0];
-      if (first) select.value = first.id;
-      chooseProduct(select.value);
+      if (first) styleSel.value = first.case_type;
+      fillModels(want);
     } catch (e) {
       setError('Could not load phone models. Please refresh the page.');
     }
+  }
+
+  function fillModels(preferGroup) {
+    const select = $('model');
+    const keep = state.product && state.product.label;
+    const list = state.products.filter((p) => p.case_type === $('style').value);
+    select.innerHTML = '';
+    const groups = {};
+    list.forEach((p) => { (groups[p.group] = groups[p.group] || []).push(p); });
+    Object.keys(groups).forEach((g) => {
+      const og = document.createElement('optgroup');
+      og.label = g;
+      groups[g].forEach((p) => {
+        const o = document.createElement('option');
+        o.value = p.id;
+        o.textContent = `${p.label} · ${money(p.price_cents)}`;
+        og.appendChild(o);
+      });
+      select.appendChild(og);
+    });
+    const same = keep && list.find((p) => p.label === keep);
+    const pick = same || (preferGroup && list.find((p) => p.group === preferGroup)) || list[0];
+    if (pick) select.value = pick.id;
+    chooseProduct(select.value);
   }
 
   function chooseProduct(id) {
@@ -210,6 +229,7 @@
   $('text').addEventListener('input', (e) => { state.text = e.target.value; draw(); });
   $('textColor').addEventListener('input', (e) => { state.textColor = e.target.value; draw(); });
   $('model').addEventListener('change', (e) => chooseProduct(e.target.value));
+  $('style').addEventListener('change', () => fillModels());
   $('qty').addEventListener('input', updateTotal);
 
   // ---------- Checkout ----------
