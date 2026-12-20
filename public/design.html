@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design your case — Shellby</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Shellby home"><img src="/logo.svg" alt="" width="40" height="40"><span class="brand-text"><b>shellby</b><span class="tagline">Your Style, Your Design — Let's Print Today!</span></span></a>
+  <a class="btn ghost" href="/">← Back to shop</a>
+</header>
+
+<main class="wrap">
+  <h1 style="margin:8px 0 4px;font-size:clamp(32px,4vw,48px);letter-spacing:-1px">Design your case</h1>
+  <p style="margin:0 0 8px;color:var(--muted)">Upload a picture, place it, and check out. We print it and ship it to you.</p>
+  <p class="notice demo" id="demoNotice" hidden>Demo mode: checkout won't charge anything and no order is sent to the printer.</p>
+  <p class="notice warn" id="cancelNotice" hidden>Checkout was cancelled. Your design is still here — upload again if the page was refreshed.</p>
+
+  <div class="designer">
+    <div class="preview">
+      <canvas id="caseCanvas" width="360" height="720" role="img" aria-label="Preview of your phone case"></canvas>
+      <p class="hint" id="previewHint">Upload a picture to see it here. Drag it to move it.</p>
+      <p class="hint">The dark square shows roughly where the camera sits. It is not printed.</p>
+    </div>
+
+    <form class="panel" id="designForm" novalidate>
+      <div class="field">
+        <label for="model">1. Your phone</label>
+        <select id="model" required><option>Loading models…</option></select>
+      </div>
+
+      <div class="field">
+        <span class="label">2. Your picture</span>
+        <label class="drop" id="drop" for="file">
+          <strong>Click to upload, or drop a file here</strong>
+          <span style="color:var(--muted);font-size:14px">PNG, JPG or WEBP, up to 25 MB. Bigger photos print sharper.</span>
+        </label>
+        <input class="sr-only" type="file" id="file" accept="image/png,image/jpeg,image/webp">
+        <p class="notice warn" id="resWarn" hidden></p>
+      </div>
+
+      <div class="field" id="adjust" hidden>
+        <label for="zoom">3. Make it fit</label>
+        <input type="range" id="zoom" min="0.5" max="4" step="0.01" value="1" aria-label="Zoom">
+        <div class="row">
+          <button type="button" class="btn ghost" id="rotate">Rotate 90°</button>
+          <button type="button" class="btn ghost" id="fill">Fill case</button>
+          <button type="button" class="btn ghost" id="fit">Show whole picture</button>
+          <label class="row" style="gap:8px;font-size:14px">Background <input type="color" id="bg" value="#ffffff"></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="text">Add text (optional)</label>
+        <div class="row">
+          <input type="text" id="text" maxlength="24" placeholder="e.g. a name" style="flex:1 1 200px">
+          <label class="row" style="gap:8px;font-size:14px">Color <input type="color" id="textColor" value="#121212"></label>
+        </div>
+      </div>
+
+      <div class="summary">
+        <div class="row" style="justify-content:space-between">
+          <label for="qty" style="font-weight:600">Quantity</label>
+          <input type="number" id="qty" min="1" max="10" value="1" style="width:96px">
+        </div>
+        <div class="total"><span>Total</span><span id="total">—</span></div>
+        <p style="margin:0;font-size:13px;color:var(--muted)">Shipping and tax are shown at checkout.</p>
+        <label class="check"><input type="checkbox" id="rights"> <span>I own this picture or have permission to print it, and it doesn't include anyone's trademark or copyrighted characters.</span></label>
+        <p class="notice error" id="formError" role="alert" hidden></p>
+        <button type="submit" class="btn volt" id="checkout" style="min-height:56px">Continue to checkout →</button>
+      </div>
+    </form>
+  </div>
+</main>
+<script src="/design.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "currency": "usd",
+  "shipping_method": 1,
+  "products": [
+    { "id": "example-iphone-pro", "label": "iPhone (Pro) — example", "group": "iPhone", "case_type": "Tough case", "price_cents": 2999, "blueprint_id": 0, "print_provider_id": 0, "variant_id": 0, "print_area": "front", "print_width": 1050, "print_height": 2100 },
+    { "id": "example-iphone-pro-max", "label": "iPhone (Pro Max) — example", "group": "iPhone", "case_type": "Tough case", "price_cents": 2999, "blueprint_id": 0, "print_provider_id": 0, "variant_id": 0, "print_area": "front", "print_width": 1100, "print_height": 2200 },
+    { "id": "example-galaxy", "label": "Samsung Galaxy — example", "group": "Samsung Galaxy", "case_type": "Tough case", "price_cents": 2999, "blueprint_id": 0, "print_provider_id": 0, "variant_id": 0, "print_area": "front", "print_width": 1050, "print_height": 2150 },
+    { "id": "example-pixel", "label": "Google Pixel — example", "group": "Google Pixel", "case_type": "Tough case", "price_cents": 2999, "blueprint_id": 0, "print_provider_id": 0, "variant_id": 0, "print_area": "front", "print_width": 1050, "print_height": 2150 }
+  ]
+}

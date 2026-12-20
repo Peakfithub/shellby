@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shellby — design your own phone case</title>
+<meta name="description" content="Put your own photo or design on a phone case. Upload it, preview it, and we print and ship it to you.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="topbar">Free shipping on orders over [$XX] · Every case printed just for you</div>
+
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Shellby home"><img src="/logo.svg" alt="" width="40" height="40"><span class="brand-text"><b>shellby</b><span class="tagline">Your Style, Your Design — Let's Print Today!</span></span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#devices">Shop by phone</a>
+    <a href="#ideas">Ideas</a>
+    <a href="#why">Why Shellby</a>
+  </nav>
+  <a class="btn" href="/design.html">Design yours</a>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <span class="pill">New: print your own photo</span>
+      <h1>Your phone,<br>your shell.</h1>
+      <p class="lead">Upload a photo, artwork or logo, see it on your case in seconds, and we print it and ship it to your door. Made for iPhone, Samsung Galaxy and Google Pixel.</p>
+      <div class="cta-row">
+        <a class="btn volt" href="/design.html">Design my case →</a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <div class="checks"><span>✓ Live preview before you pay</span><span>✓ Printed on demand</span><span>✓ Secure checkout</span></div>
+    </div>
+    <div>
+      <div class="stage">
+        <div class="phone back" aria-hidden="true"></div>
+        <div class="phone" id="heroPhone" style="background:#FFC72C" aria-hidden="true"><div class="cam"></div></div>
+      </div>
+      <div class="swatches" role="group" aria-label="Preview a case color">
+        <button class="swatch" style="background:#FFC72C" data-c="#FFC72C" aria-label="Honey" aria-pressed="true"></button>
+        <button class="swatch" style="background:#FF7A59" data-c="#FF7A59" aria-label="Coral" aria-pressed="false"></button>
+        <button class="swatch" style="background:#8EC5FF" data-c="#8EC5FF" aria-label="Sky" aria-pressed="false"></button>
+        <button class="swatch" style="background:#C7B5FF" data-c="#C7B5FF" aria-label="Lilac" aria-pressed="false"></button>
+        <button class="swatch" style="background:#E9D8B4" data-c="#E9D8B4" aria-label="Sand" aria-pressed="false"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="devices">
+    <div class="wrap">
+      <h2 style="margin:0;font-size:24px;font-weight:600">Shop by phone</h2>
+      <div class="chips">
+        <a class="chip" href="/design.html?group=iPhone">iPhone</a>
+        <a class="chip" href="/design.html?group=Samsung%20Galaxy">Samsung Galaxy</a>
+        <a class="chip" href="/design.html?group=Google%20Pixel">Google Pixel</a>
+        <a class="btn volt" href="/design.html">All devices →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="how">
+    <p class="eyebrow">How it works</p>
+    <h2 class="h2">Three steps to a one-of-a-kind case</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Upload your picture</h3><p>Pick your phone model and drop in a photo, drawing or logo (PNG, JPG or WEBP).</p></div>
+      <div class="step"><div class="num">2</div><h3>Make it fit</h3><p>Drag, zoom and rotate it on the live preview. Add a name or a line of text if you like.</p></div>
+      <div class="step"><div class="num">3</div><h3>We print &amp; ship</h3><p>Pay securely and your case goes straight to print. You'll get it by mail — no stock, no waste.</p></div>
+    </div>
+    <div class="cta-row" style="margin-top:32px"><a class="btn" href="/design.html">Start designing →</a></div>
+  </section>
+
+  <section class="wrap section" id="ideas">
+    <p class="eyebrow">Ideas</p>
+    <h2 class="h2">What will you put on yours?</h2>
+    <div class="cards">
+      <a class="card big" href="/design.html"><span class="brand" style="font-size:16px">01</span><div><h3 style="font-size:30px">Pet portrait</h3><p>Your dog, cat or bunny, front and center →</p></div></a>
+      <a class="card" href="/design.html"><span class="brand" style="font-size:16px">02</span><div><h3>Family photo</h3><p>A favorite moment you see every day</p></div></a>
+      <a class="card" href="/design.html"><span class="brand" style="font-size:16px">03</span><div><h3>Your name</h3><p>Bold letters on your favorite color</p></div></a>
+      <a class="card dark" href="/design.html"><span class="brand" style="font-size:16px;color:#FFC72C">04</span><div><h3>Your artwork</h3><p>Drawings, logos and designs you made</p></div></a>
+    </div>
+  </section>
+
+  <section class="wrap section" id="why">
+    <div class="why">
+      <div>
+        <p class="eyebrow">Why Shellby</p>
+        <h2 class="h2" style="margin-bottom:16px">Made by you. Printed for you.</h2>
+        <p style="margin:0;color:var(--muted);font-size:17px">Every case is printed only after you order it, with your design exactly where you placed it.</p>
+      </div>
+      <div class="why-grid">
+        <div><h3>See it before you buy</h3><p>The live preview shows your picture on the exact case shape.</p></div>
+        <div><h3>Sharp print check</h3><p>We warn you if a photo is too small to print clearly.</p></div>
+        <div><h3>Secure checkout</h3><p>Payments are handled by Stripe. We never see your card.</p></div>
+        <div><h3>Gifts that mean more</h3><p>Pets, family, couples, team logos — make it personal.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="cta-box">
+      <div style="flex:1 1 380px">
+        <h2>Ready to make it <span style="color:#FFC72C">yours</span>?</h2>
+        <p>It takes about a minute. Your design stays private until you order.</p>
+      </div>
+      <a class="btn volt" href="/design.html" style="min-height:56px;padding:0 32px">Design my case →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div style="flex:1 1 260px">
+      <a class="brand" href="/"><img src="/logo.svg" alt="" width="32" height="32">shellby</a>
+      <p style="color:var(--muted);max-width:280px">Custom phone cases, designed by you. [Your city, state] · [your@email.com]</p>
+    </div>
+    <div class="cols">
+      <div><strong>Shop</strong><a href="/design.html">Design a case</a><a href="#ideas">Ideas</a></div>
+      <div><strong>Help</strong><a href="#how">How it works</a><a href="mailto:[your@email.com]">Contact us</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.swatch').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.getElementById('heroPhone').style.background = b.dataset.c;
+      document.querySelectorAll('.swatch').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    });
+  });
+</script>
+</body>
+</html>

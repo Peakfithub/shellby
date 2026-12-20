@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order received — Shellby</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Shellby home"><img src="/logo.svg" alt="" width="40" height="40"><span class="brand-text"><b>shellby</b><span class="tagline">Your Style, Your Design — Let's Print Today!</span></span></a>
+</header>
+<main class="wrap" style="padding-top:48px;padding-bottom:96px;max-width:720px">
+  <span class="pill">Order received</span>
+  <h1 style="font-size:clamp(40px,5vw,64px);letter-spacing:-1.5px;line-height:1;margin:16px 0">Thank you! Your case is on its way to print.</h1>
+  <p style="font-size:18px;color:var(--muted)">You'll get an email receipt now, and tracking details once your case ships.</p>
+  <p class="notice demo" id="demo" hidden>Demo mode: no payment was taken and nothing was sent to Printify. The order was saved in <code>data/orders.json</code> so you can see exactly what would be sent.</p>
+  <div class="cta-row" style="margin-top:24px">
+    <a class="btn" href="/design.html">Design another</a>
+    <a class="btn ghost" href="/">Back to shop</a>
+  </div>
+</main>
+<script>
+  if (new URLSearchParams(location.search).get('demo')) document.getElementById('demo').hidden = false;
+</script>
+</body>
+</html>
