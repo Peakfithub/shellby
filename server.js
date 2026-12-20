@@ -261,7 +261,20 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Something went wrong' });
 });
 
+// Helper for setup: with a Printify token but no shop id yet, write the account's shops
+// (names and ids only, never the token) to the log so the right id can be added.
+async function logPrintifyShops() {
+  if (!PRINTIFY_API_TOKEN || PRINTIFY_SHOP_ID) return;
+  try {
+    const shops = await printify('GET', '/shops.json');
+    console.error('[setup] Printify shops: ' + JSON.stringify((shops || []).map((s) => ({ id: s.id, title: s.title, channel: s.sales_channel }))));
+  } catch (e) {
+    console.error('[setup] Could not list Printify shops:', e.message);
+  }
+}
+
 app.listen(PORT, () => {
+  logPrintifyShops();
   console.log(`Shellby store running at ${PUBLIC_URL} (port ${PORT})`);
   if (DEMO) console.log('DEMO mode: add Stripe and Printify keys to .env to take real orders.');
   const notReady = catalog.products.filter((p) => !isReadyForPrintify(p)).length;
