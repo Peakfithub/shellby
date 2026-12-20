@@ -120,3 +120,5 @@ input[type="color"] { width: 48px; height: 44px; border: 1.5px solid #C9C7BE; bo
 .tagline { font: 600 10px/1.2 Inter, system-ui, sans-serif; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
 .brand:has(.brand-text) { gap: 6px; }
 .brand:has(.brand-text) img { width: 70px; height: 70px; }
+
+.pay-note { margin: 0; font-size: 13px; color: var(--muted); }
