@@ -261,13 +261,13 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Something went wrong' });
 });
 
-// Helper for setup: with a Printify token but no shop id yet, write the account's shops
-// (names and ids only, never the token) to the log so the right id can be added.
+// Setup check: write the account's Printify shops and their connection status
+// (names, ids and channels only, never the token) to the log at startup.
 async function logPrintifyShops() {
-  if (!PRINTIFY_API_TOKEN || PRINTIFY_SHOP_ID) return;
+  if (!PRINTIFY_API_TOKEN) return;
   try {
     const shops = await printify('GET', '/shops.json');
-    console.error('[setup] Printify shops: ' + JSON.stringify((shops || []).map((s) => ({ id: s.id, title: s.title, channel: s.sales_channel }))));
+    console.error('[setup] Printify shops: ' + JSON.stringify((shops || []).map((s) => ({ id: s.id, title: s.title, channel: s.sales_channel, inUse: String(s.id) === String(PRINTIFY_SHOP_ID) }))));
   } catch (e) {
     console.error('[setup] Could not list Printify shops:', e.message);
   }
