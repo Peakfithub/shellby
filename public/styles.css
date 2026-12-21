@@ -166,3 +166,20 @@ input[type="color"] { width: 48px; height: 44px; border: 1.5px solid #C9C7BE; bo
   .lib-strip { display: flex; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 8px; }
   .lib-tile { flex: 0 0 132px; scroll-snap-align: start; }
 }
+
+/* Hero: real-moment slideshow on the case */
+.moments .phone { overflow: hidden; padding: 9px; }
+.moments .phone img { position: absolute; inset: 9px; width: calc(100% - 18px); height: calc(100% - 18px); object-fit: cover; border-radius: 36px; transition: opacity .6s ease; }
+.moments .phone img.hide { opacity: 0; }
+.moments .phone.back img { border-radius: 34px; filter: saturate(.85) brightness(.8); }
+.moments .phone.front { transition: background-color .4s; }
+.moments .cam { z-index: 2; background: rgba(18,18,18,.55); backdrop-filter: blur(4px); box-shadow: inset 0 0 0 2px rgba(255,255,255,.25); }
+.moment-tag { position: absolute; left: 18px; bottom: 18px; z-index: 3; background: var(--ink); color: var(--ground); font: 600 14px/1 Inter, system-ui, sans-serif; padding: 10px 14px; border-radius: 999px; }
+.moment-pause { position: absolute; right: 16px; bottom: 16px; z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--ground); font-size: 12px; cursor: pointer; }
+.moment-dots { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.moment-dot { width: 48px; height: 48px; border-radius: 50%; padding: 0; border: 3px solid; background: #fff; cursor: pointer; overflow: hidden; opacity: .65; transition: opacity .2s, transform .2s; }
+.moment-dot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.moment-dot[aria-pressed="true"] { opacity: 1; transform: scale(1.12); box-shadow: 0 0 0 2px var(--ground), 0 0 0 4px var(--ink); }
+.moment-credit { text-align: center; font-size: 12px; color: var(--muted); margin: 10px 0 0; }
+.moment-credit a { color: var(--muted); }
+@media (max-width: 600px) { .stage.moments { height: 440px; } .moments .phone { width: 200px; height: 390px; } .moments .phone.back { width: 190px; height: 370px; transform: translateX(70px) rotate(8deg); } }

@@ -39,17 +39,17 @@
       <div class="checks"><span>✓ Live preview before you pay</span><span>✓ Printed on demand</span><span>✓ Secure checkout</span></div>
     </div>
     <div>
-      <div class="stage">
-        <div class="phone back" aria-hidden="true"></div>
-        <div class="phone" id="heroPhone" style="background:#FFC72C" aria-hidden="true"><div class="cam"></div></div>
+      <div class="stage moments" id="moments" aria-roledescription="carousel" aria-label="Real moments on Shellby cases">
+        <div class="phone back" id="momentBack" aria-hidden="true"><img alt="" id="momentBackImg"></div>
+        <div class="phone front" id="momentFront" role="group" aria-roledescription="slide" aria-live="polite">
+          <img id="momentImgA" alt=""><img id="momentImgB" alt="" class="hide">
+          <div class="cam" aria-hidden="true"></div>
+        </div>
+        <span class="moment-tag" id="momentTag">Wedding day</span>
+        <button type="button" class="moment-pause" id="momentPause" aria-label="Pause slideshow">❚❚</button>
       </div>
-      <div class="swatches" role="group" aria-label="Preview a case color">
-        <button class="swatch" style="background:#FFC72C" data-c="#FFC72C" aria-label="Honey" aria-pressed="true"></button>
-        <button class="swatch" style="background:#FF7A59" data-c="#FF7A59" aria-label="Coral" aria-pressed="false"></button>
-        <button class="swatch" style="background:#8EC5FF" data-c="#8EC5FF" aria-label="Sky" aria-pressed="false"></button>
-        <button class="swatch" style="background:#C7B5FF" data-c="#C7B5FF" aria-label="Lilac" aria-pressed="false"></button>
-        <button class="swatch" style="background:#E9D8B4" data-c="#E9D8B4" aria-label="Sand" aria-pressed="false"></button>
-      </div>
+      <div class="moment-dots" id="momentDots" role="group" aria-label="Choose a moment"></div>
+      <p class="moment-credit" id="momentCredit"></p>
     </div>
   </section>
 
@@ -137,12 +137,77 @@
 </footer>
 
 <script>
-  document.querySelectorAll('.swatch').forEach(function (b) {
-    b.addEventListener('click', function () {
-      document.getElementById('heroPhone').style.background = b.dataset.c;
-      document.querySelectorAll('.swatch').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-    });
+(function () {
+  // Free Unsplash photos, hotlinked from Unsplash with photographer credit (Unsplash API guidelines).
+  var U = '?utm_source=shellby&utm_medium=referral';
+  var slides = [
+    { tag: 'Wedding day', color: '#FFC72C', id: 'photo-1606216794079-73f85bbd57d5', alt: 'Bride and groom embracing in sunlight', by: 'Jakob Owens', user: 'jakobowens1' },
+    { tag: 'Family beach trip', color: '#8EC5FF', id: 'photo-1656177999031-0d3e8e62317a', alt: 'A family posing together on a beach', by: 'Gemali Martinez', user: 'gemasphotography' },
+    { tag: 'Your best friend', color: '#FF7A59', id: 'photo-1598875706250-21faaf804361', alt: 'A happy golden retriever puppy', by: 'Nita Anggraeni Goenawan', user: 'nitanggraeni' },
+    { tag: 'Birthday wishes', color: '#C7B5FF', id: 'photo-1608790672275-309c02d888ff', alt: 'Children blowing out birthday candles', by: 'Nathan Dumlao', user: 'nate_dumlao' },
+    { tag: 'Graduation day', color: '#121212', id: 'photo-1624727828618-ee42ef2ec5cf', alt: 'A graduate tossing a cap in a stone archway', by: 'Patty Brito', user: 'pattybphoto' },
+    { tag: 'Road trip', color: '#E9D8B4', id: 'photo-1763420164089-10b47cc3c7c2', alt: 'Two friends relaxing on a car by the ocean', by: 'Jayson Hinrichsen', user: 'jayson_hinrichsen' }
+  ];
+  var src = function (s, w, h) { return 'https://images.unsplash.com/' + s.id + '?ixlib=rb-4.1.0&auto=format&fit=crop&crop=faces,entropy&q=75&w=' + w + '&h=' + h; };
+  var $ = function (id) { return document.getElementById(id); };
+  var front = $('momentFront'), a = $('momentImgA'), b = $('momentImgB'), dots = $('momentDots');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var i = 0, timer = null, paused = reduce, showA = true;
+
+  slides.forEach(function (s, n) {
+    var d = document.createElement('button');
+    d.type = 'button'; d.className = 'moment-dot';
+    d.setAttribute('aria-label', s.tag);
+    d.innerHTML = '<img alt="" loading="lazy" width="44" height="44">';
+    d.querySelector('img').src = src(s, 88, 88);
+    d.style.borderColor = s.color;
+    d.addEventListener('click', function () { go(n); restart(); });
+    dots.appendChild(d);
+    if (n < 2) { var pre = new Image(); pre.src = src(s, 520, 1000); }
   });
+
+  function go(n) {
+    i = (n + slides.length) % slides.length;
+    var s = slides[i], next = slides[(i + 1) % slides.length];
+    var show = showA ? b : a, hide = showA ? a : b;
+    show.src = src(s, 520, 1000); show.alt = s.alt;
+    show.classList.remove('hide'); hide.classList.add('hide'); hide.alt = '';
+    showA = !showA;
+    front.style.background = s.color;
+    front.setAttribute('aria-label', (i + 1) + ' of ' + slides.length + ': ' + s.tag);
+    $('momentBack').style.background = next.color;
+    $('momentBackImg').src = src(next, 400, 780);
+    $('momentTag').textContent = s.tag;
+    $('momentCredit').innerHTML = 'Photo by <a></a> on <a href="https://unsplash.com/' + U + '" target="_blank" rel="noopener">Unsplash</a> · Your photo goes here';
+    var link = $('momentCredit').querySelector('a');
+    link.textContent = s.by; link.href = 'https://unsplash.com/@' + s.user + U; link.target = '_blank'; link.rel = 'noopener';
+    [].forEach.call(dots.children, function (d, n) { d.setAttribute('aria-pressed', String(n === i)); });
+    var pre = new Image(); pre.src = src(slides[(i + 2) % slides.length], 520, 1000);
+  }
+  function restart() { clearInterval(timer); if (!paused) timer = setInterval(function () { go(i + 1); }, 3500); }
+  function setPaused(p) {
+    paused = p;
+    var btn = $('momentPause');
+    btn.textContent = p ? '▶' : '❚❚';
+    btn.setAttribute('aria-label', p ? 'Play slideshow' : 'Pause slideshow');
+    restart();
+  }
+  $('momentPause').addEventListener('click', function () { setPaused(!paused); });
+  var stage = $('moments');
+  stage.addEventListener('mouseenter', function () { clearInterval(timer); });
+  stage.addEventListener('mouseleave', restart);
+  // swipe on phones
+  var x0 = null;
+  stage.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  stage.addEventListener('touchend', function (e) {
+    if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); restart(); }
+  });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) clearInterval(timer); else restart(); });
+  a.classList.add('hide');
+  go(0);
+  setPaused(paused);
+})();
 </script>
 <script>
 (function () {
