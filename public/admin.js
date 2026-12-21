@@ -21,6 +21,7 @@
     $$('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
     $$('.panel-tab').forEach((p) => { p.hidden = p.dataset.panel !== tab; });
     if (tab === 'orders') loadOrders();
+    if (tab === 'designs') loadDesigns();
   }
   $$('.tabs button').forEach((b) => b.addEventListener('click', () => openTab(b.dataset.tab)));
 
@@ -92,6 +93,13 @@
       <td>${money(o.amountPaid)}</td><td>${esc(o.status)}</td>
       <td>${o.shipments[0] ? (o.shipments[0].url ? `<a href="${esc(o.shipments[0].url)}" target="_blank" rel="noopener">${esc(o.shipments[0].number)}</a>` : esc(o.shipments[0].number)) : '—'}</td></tr>`).join('')
       : '<tr><td colspan="7">No orders yet.</td></tr>';
+  }
+
+  async function loadDesigns() {
+    const { designs } = await api('/api/admin/library-stats');
+    $('#designsBody').innerHTML = designs.map((d) => `<tr><td><a href="/design.html?design=${encodeURIComponent(d.id)}" target="_blank">${esc(d.name)}</a></td>
+      <td>${d.kind === 'remix' ? `Unsplash+ remix <span class="muted">(${esc(d.unsplashId)})</span>` : 'Shellby original'}</td><td><strong>${d.sold}</strong></td></tr>`).join('')
+      || '<tr><td colspan="3">No designs.</td></tr>';
   }
 
   (async () => {

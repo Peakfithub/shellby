@@ -10,7 +10,7 @@
 
   const state = {
     products: [], currency: 'usd', product: null,
-    img: null, imgName: '',
+    img: null, imgName: '', libraryId: '',
     zoom: 1, rot: 0, offX: 0, offY: 0,   // offsets in preview pixels from the center
     bg: '#ffffff', text: '', textColor: '#121212',
   };
@@ -155,6 +155,90 @@
     } else show(warn, false);
   }
 
+  // ---------- Picture ----------
+  function usePicture(img, name, libraryId) {
+    state.img = img; state.imgName = name; state.libraryId = libraryId || '';
+    state.zoom = 1; state.rot = 0; state.offX = 0; state.offY = 0;
+    $('zoom').value = '1';
+    show($('adjust'), true);
+    // Our own designs are licensed for printing, so the permission box is only for uploads.
+    show($('rightsRow'), !state.libraryId);
+    $('previewHint').textContent = 'Drag to move · use the slider to zoom';
+    draw(); checkResolution();
+  }
+
+  // ---------- Design library ----------
+  const lib = { designs: [], cat: 'All', loaded: false };
+
+  function selectTab(which) {
+    const libOn = which === 'library';
+    $('tabLibrary').setAttribute('aria-selected', String(libOn));
+    $('tabUpload').setAttribute('aria-selected', String(!libOn));
+    show($('paneLibrary'), libOn);
+    show($('paneUpload'), !libOn);
+    if (libOn && !lib.loaded) loadLibrary();
+  }
+  $('tabLibrary').addEventListener('click', () => selectTab('library'));
+  $('tabUpload').addEventListener('click', () => selectTab('upload'));
+  [$('tabUpload'), $('tabLibrary')].forEach((t) => t.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      const next = t.id === 'tabUpload' ? $('tabLibrary') : $('tabUpload');
+      next.focus(); next.click();
+    }
+  }));
+
+  async function loadLibrary(pickId) {
+    lib.loaded = true;
+    try {
+      const res = await fetch('/api/library');
+      lib.designs = (await res.json()).designs || [];
+    } catch (e) { lib.designs = []; }
+    const cats = ['All', ...new Set(lib.designs.map((d) => d.category))];
+    const wrap = $('libCats');
+    wrap.innerHTML = '';
+    cats.forEach((c) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'lib-chip'; b.textContent = c;
+      b.setAttribute('aria-pressed', String(c === lib.cat));
+      b.addEventListener('click', () => { lib.cat = c; [...wrap.children].forEach((x) => x.setAttribute('aria-pressed', String(x === b))); renderLibrary(); });
+      wrap.appendChild(b);
+    });
+    renderLibrary();
+    if (pickId) { const d = lib.designs.find((x) => x.id === pickId); if (d) chooseDesign(d); }
+  }
+
+  function renderLibrary() {
+    const grid = $('libGrid');
+    grid.innerHTML = '';
+    const list = lib.designs.filter((d) => lib.cat === 'All' || d.category === lib.cat);
+    if (!list.length) { grid.innerHTML = '<p class="hint">No designs here yet. Check back soon.</p>'; return; }
+    list.forEach((d) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'lib-item'; b.dataset.id = d.id;
+      b.setAttribute('aria-pressed', String(d.id === state.libraryId));
+      b.setAttribute('aria-label', `Use design: ${d.name}`);
+      b.innerHTML = `<img src="${d.thumb}" alt="" loading="lazy" width="150" height="260"><span></span>`;
+      b.querySelector('span').textContent = d.name;
+      b.addEventListener('click', () => chooseDesign(d));
+      grid.appendChild(b);
+    });
+  }
+
+  function chooseDesign(d) {
+    setError('');
+    const note = $('libChosen');
+    note.textContent = `Loading “${d.name}”…`; show(note, true);
+    const img = new Image();
+    img.onload = () => {
+      usePicture(img, d.name, d.id);
+      $('file').value = '';
+      [...$('libGrid').children].forEach((x) => x.setAttribute && x.setAttribute('aria-pressed', String(x.dataset.id === d.id)));
+      note.textContent = `Selected: ${d.name}. Add your name or text below to make it yours.`;
+    };
+    img.onerror = () => { note.textContent = 'That design could not be loaded. Please try another.'; };
+    img.src = d.image;
+  }
+
   // ---------- Upload ----------
   function loadFile(file) {
     setError('');
@@ -164,12 +248,9 @@
     const url = URL.createObjectURL(file);
     const img = new Image();
     img.onload = () => {
-      state.img = img; state.imgName = file.name;
-      state.zoom = 1; state.rot = 0; state.offX = 0; state.offY = 0;
-      $('zoom').value = '1';
-      show($('adjust'), true);
-      $('previewHint').textContent = 'Drag to move · use the slider to zoom';
-      draw(); checkResolution();
+      usePicture(img, file.name, '');
+      show($('libChosen'), false);
+      [...$('libGrid').children].forEach((x) => x.setAttribute && x.setAttribute('aria-pressed', 'false'));
     };
     img.onerror = () => setError('That picture could not be opened. Please try another file.');
     img.src = url;
@@ -247,7 +328,7 @@
     setError('');
     if (!state.product) return setError('Please choose your phone model.');
     if (!state.img && !state.text) return setError('Please upload a picture or add some text first.');
-    if (!$('rights').checked) return setError('Please confirm you have the right to print this picture.');
+    if (!state.libraryId && !$('rights').checked) return setError('Please confirm you have the right to print this picture.');
 
     const btn = $('checkout');
     btn.disabled = true;
@@ -265,7 +346,7 @@
       const co = await fetch('/api/checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ designId: upData.designId, productId: state.product.id, quantity: $('qty').value }),
+        body: JSON.stringify({ designId: upData.designId, productId: state.product.id, quantity: $('qty').value, libraryId: state.libraryId }),
       });
       const coData = await co.json();
       if (!co.ok) throw new Error(coData.error || 'Checkout failed');
@@ -279,4 +360,6 @@
 
   if (new URLSearchParams(location.search).get('cancelled')) show($('cancelNotice'), true);
   loadProducts();
+  const wantDesign = new URLSearchParams(location.search).get('design');
+  if (wantDesign || location.hash === '#library') { loadLibrary(wantDesign); selectTab('library'); }
 })();

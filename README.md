@@ -108,3 +108,18 @@ Any Node.js host works. **Render.com** is a simple choice:
 - **Support templates:** edit `public/support-templates.json` to change the customer quick-question buttons and your saved replies. In replies, `{name}`, `{order}`, `{status}` and `{tracking}` are filled in for you.
 - **Emails** (`lib/mail.js`), all with the Shellby logo and colors, sent from `support@shellby.shop` through the server's own mail program: welcome, order confirmed, shipped with tracking, support reply, password reset, password changed, plus alerts to you for new orders, new support messages and orders that didn't reach Printify.
 - **Tracking:** on startup the server registers Printify webhooks so a "shipped" email goes out as soon as Printify adds tracking. Tracking also refreshes whenever a customer opens their orders.
+
+## Design library
+
+Customers can pick a ready-made design on the designer page (**Choose a design** tab) or from the
+"No photo? Pick one of ours." strip on the home page. The list lives in `config/library.json`.
+
+- **Shellby originals** (`public/library/originals/`): designs made for Shellby, yours to sell without limits.
+- **Unsplash+ remixes**: a photo from your Unsplash+ plan merged with a Shellby overlay
+  (`library/overlays/`). Only the merged design is published (`public/library/remix/`), never the plain photo.
+  The server builds them in the background on startup from download links in
+  `data/library-sources.json` (`{ "<unsplash id>": "<download url>" }`, kept off GitHub).
+  Rebuild by hand with `npm run build-remixes` (`-- --force` to redo all).
+- Orders record which design was used. **Admin → Design sales** shows cases sold per design so you can
+  keep Unsplash+ remixes within Unsplash+'s print-run limits.
+- To regenerate the originals and overlays, run `python3 tools/gen-library.py .` (needs rsvg-convert and ImageMagick).

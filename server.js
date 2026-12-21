@@ -173,6 +173,7 @@ app.post('/api/stripe-webhook', express.raw({ type: 'application/json' }), async
   const customer = customerFromSession(session);
   const order = existing || {
     id: session.id, number: newOrderNumber(), createdAt: new Date().toISOString(), productId, designId, quantity,
+    libraryId: (session.metadata && session.metadata.libraryId) || '',
     amountPaid: session.amount_total, currency: session.currency,
     email: String((session.customer_details && session.customer_details.email) || '').toLowerCase(),
     customerName: `${customer.first_name} ${customer.last_name === '-' ? '' : customer.last_name}`.trim(),
@@ -220,6 +221,31 @@ app.use('/brand', express.static(path.join(ROOT, 'brand'), { maxAge: '7d' }));
 
 require('./lib/members')(app, { store, mailer, printify, PUBLIC_URL, ADMIN_EMAIL, PRINTIFY_SHOP_ID, hasPrintify: () => !!(PRINTIFY_API_TOKEN && PRINTIFY_SHOP_ID) });
 
+// ---------- Design library ----------
+// config/library.json lists ready-made designs. Remix designs are built on the server
+// (scripts/build-remixes.js) and only appear once their image exists.
+const LIBRARY_FILE = path.join(ROOT, 'config', 'library.json');
+function loadLibrary() {
+  try { return JSON.parse(fs.readFileSync(LIBRARY_FILE, 'utf8')).designs || []; } catch { return []; }
+}
+const libraryReady = (d) => fs.existsSync(path.join(ROOT, 'public', d.image.replace(/^\//, '')));
+function findLibraryDesign(id) { return loadLibrary().find((d) => d.id === id) || null; }
+
+app.get('/api/library', (req, res) => {
+  const designs = loadLibrary().filter(libraryReady).map((d) => ({
+    id: d.id, name: d.name, category: d.category, kind: d.kind, image: d.image, thumb: d.thumb,
+  }));
+  res.set('Cache-Control', 'public, max-age=300').json({ designs });
+});
+
+function buildRemixesInBackground() {
+  const missing = loadLibrary().filter((d) => d.kind === 'remix' && !libraryReady(d));
+  if (!missing.length || !fs.existsSync(path.join(ROOT, 'data', 'library-sources.json'))) return;
+  // Separate process: a large photo can't slow down or crash the store.
+  const child = require('child_process').spawn(process.execPath, [path.join(ROOT, 'scripts', 'build-remixes.js')], { cwd: ROOT, stdio: 'inherit' });
+  child.on('exit', (code) => console.log(`[library] remix build finished (exit ${code})`));
+}
+
 app.get('/api/products', (req, res) => {
   catalog = loadCatalog();
   res.json({
@@ -252,6 +278,8 @@ app.post('/api/designs', upload.single('image'), (req, res) => {
 
 app.post('/api/checkout', async (req, res) => {
   const { designId, productId } = req.body || {};
+  const libDesign = req.body && req.body.libraryId ? findLibraryDesign(String(req.body.libraryId)) : null;
+  const libraryId = libDesign ? libDesign.id : '';
   const quantity = Math.min(10, Math.max(1, parseInt(req.body && req.body.quantity, 10) || 1));
   const product = findProduct(productId);
   if (!product) return res.status(400).json({ error: 'Unknown phone model' });
@@ -263,7 +291,7 @@ app.post('/api/checkout', async (req, res) => {
     const ref = `demo_${crypto.randomBytes(6).toString('hex')}`;
     const demoCustomer = { first_name: 'Demo', last_name: 'Customer', email: 'demo@example.com', phone: '', country: 'US', region: 'TX', address1: '123 Demo St', address2: '', city: 'Austin', zip: '78701' };
     const payload = buildPrintifyOrder({ ref, product, designId, quantity, customer: demoCustomer });
-    saveOrder({ id: ref, createdAt: new Date().toISOString(), productId, designId, quantity, status: 'demo_not_sent', printifyPayload: payload });
+    saveOrder({ id: ref, createdAt: new Date().toISOString(), productId, designId, quantity, libraryId, status: 'demo_not_sent', printifyPayload: payload });
     console.log('[DEMO] Order that would be sent to Printify:\n' + JSON.stringify(payload, null, 2));
     return res.json({ url: `/success.html?demo=1&order=${ref}` });
   }
@@ -285,7 +313,7 @@ app.post('/api/checkout', async (req, res) => {
       }],
       shipping_address_collection: { allowed_countries: SHIP_TO },
       phone_number_collection: { enabled: true },
-      metadata: { designId, productId, quantity: String(quantity) },
+      metadata: { designId, productId, quantity: String(quantity), libraryId },
       success_url: `${PUBLIC_URL}/success.html?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${PUBLIC_URL}/design.html?cancelled=1`,
     });
@@ -405,6 +433,7 @@ app.listen(PORT, () => {
   logPrintifyShops();
   ensurePrintifyWebhook();
   syncPrintifyCatalog();
+  buildRemixesInBackground();
   console.log(`Shellby store running at ${PUBLIC_URL} (port ${PORT})`);
   if (DEMO) console.log('DEMO mode: add Stripe and Printify keys to .env to take real orders.');
   const notReady = catalog.products.filter((p) => !isReadyForPrintify(p)).length;

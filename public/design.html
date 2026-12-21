@@ -18,7 +18,7 @@
 
 <main class="wrap">
   <h1 style="margin:8px 0 4px;font-size:clamp(32px,4vw,48px);letter-spacing:-1px">Design your case</h1>
-  <p style="margin:0 0 8px;color:var(--muted)">Upload a picture, place it, and check out. We print it and ship it to you.</p>
+  <p style="margin:0 0 8px;color:var(--muted)">Upload your own picture or pick one of our designs, place it, and check out. We print it and ship it to you.</p>
   <p class="notice demo" id="demoNotice" hidden>Demo mode: checkout won't charge anything and no order is sent to the printer.</p>
   <p class="notice warn" id="cancelNotice" hidden>Checkout was cancelled. Your design is still here — upload again if the page was refreshed.</p>
 
@@ -37,13 +37,24 @@
         <select id="model" required><option>Loading models…</option></select>
       </div>
 
-      <div class="field">
+      <div class="field" id="library">
         <span class="label">2. Your picture</span>
+        <div class="src-tabs" role="tablist" aria-label="Picture source">
+          <button type="button" role="tab" class="src-tab" id="tabUpload" aria-selected="true" aria-controls="paneUpload">Upload your own</button>
+          <button type="button" role="tab" class="src-tab" id="tabLibrary" aria-selected="false" aria-controls="paneLibrary">Choose a design</button>
+        </div>
+        <div id="paneLibrary" role="tabpanel" aria-labelledby="tabLibrary" hidden>
+          <div class="lib-chips" id="libCats" aria-label="Design categories"></div>
+          <div class="lib-grid" id="libGrid" aria-live="polite"><p class="hint">Loading designs…</p></div>
+          <p class="hint" id="libChosen" hidden></p>
+        </div>
+        <div id="paneUpload" role="tabpanel" aria-labelledby="tabUpload">
         <label class="drop" id="drop" for="file">
           <strong>Click to upload, or drop a file here</strong>
           <span style="color:var(--muted);font-size:14px">PNG, JPG or WEBP, up to 25 MB. Bigger photos print sharper.</span>
         </label>
         <input class="sr-only" type="file" id="file" accept="image/png,image/jpeg,image/webp">
+        </div>
         <p class="notice warn" id="resWarn" hidden></p>
       </div>
 
@@ -73,7 +84,7 @@
         </div>
         <div class="total"><span>Total</span><span id="total">—</span></div>
         <p style="margin:0;font-size:13px;color:var(--muted)">Price includes US shipping.</p>
-        <label class="check"><input type="checkbox" id="rights"> <span>I own this picture or have permission to print it, and it doesn't include anyone's trademark or copyrighted characters.</span></label>
+        <label class="check" id="rightsRow"><input type="checkbox" id="rights"> <span>I own this picture or have permission to print it, and it doesn't include anyone's trademark or copyrighted characters.</span></label>
         <p class="notice error" id="formError" role="alert" hidden></p>
         <button type="submit" class="btn volt" id="checkout" style="min-height:56px">Continue to checkout →</button>
         <p style="margin:0;font-size:13px;color:var(--muted);text-align:center">Secure checkout by Stripe. All payments are processed through <strong>Pinservs LLC</strong>, so this name may appear on your card statement.</p>

@@ -28,6 +28,7 @@
       <button role="tab" data-tab="inbox">Support inbox <span class="dot" id="inboxDot" hidden></span></button>
       <button role="tab" data-tab="orders">Orders</button>
       <button role="tab" data-tab="emails">Email templates</button>
+      <button role="tab" data-tab="designs">Design sales</button>
     </div>
 
     <div class="panel-tab" data-panel="inbox" hidden>
@@ -52,6 +53,11 @@
 
     <div class="panel-tab" data-panel="orders" hidden>
       <div class="table-scroll"><table class="orders"><thead><tr><th>Order</th><th>Date</th><th>Customer</th><th>Case</th><th>Paid</th><th>Status</th><th>Tracking</th></tr></thead><tbody id="ordersBody"><tr><td colspan="7">Loading…</td></tr></tbody></table></div>
+    </div>
+
+    <div class="panel-tab" data-panel="designs" hidden>
+      <p class="muted">Cases sold from the design library (paid orders). Designs marked Unsplash+ use a photo from your Unsplash+ plan, whose terms limit print runs for goods sold where the photo is the main appeal. Keep an eye on these counts and check your current Unsplash+ terms.</p>
+      <div class="table-scroll"><table class="orders"><thead><tr><th>Design</th><th>Type</th><th>Cases sold</th></tr></thead><tbody id="designsBody"><tr><td colspan="3">Loading…</td></tr></tbody></table></div>
     </div>
 
     <div class="panel-tab" data-panel="emails" hidden>
