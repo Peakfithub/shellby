@@ -6,7 +6,8 @@
   "private": true,
   "scripts": {
     "start": "node server.js",
-    "catalog": "node scripts/printify-catalog.js"
+    "catalog": "node scripts/printify-catalog.js",
+    "test-emails": "node scripts/send-test-emails.js"
   },
   "engines": {
     "node": ">=18"
