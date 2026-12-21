@@ -100,3 +100,11 @@ Any Node.js host works. **Render.com** is a simple choice:
 - The camera square in the preview is a rough guide, the same for every model. Printify's own mockups show the exact cut-out.
 - Orders are kept in a simple JSON file. That's fine for a small store. At high volume, move them to a database.
 - Printify warns that creating products during the order ("on the fly", which is how this site works) is slower than ordering pre-made products. Orders still go through; they may just take a moment longer.
+
+## Member area, support chat and emails
+
+- **Customers:** `/account.html`. Customers create an account with email + password. Orders paid with the same email appear automatically, with live status and tracking from Printify. Tabs: Orders · Tracking · Support chat · Account. Password reset by email.
+- **You (admin):** create an account with the admin email (`ADMIN_EMAIL`, default `support@shellby.shop`), then open `/admin.html` for the support inbox (with saved replies), all orders, and previews of every email.
+- **Support templates:** edit `public/support-templates.json` to change the customer quick-question buttons and your saved replies. In replies, `{name}`, `{order}`, `{status}` and `{tracking}` are filled in for you.
+- **Emails** (`lib/mail.js`), all with the Shellby logo and colors, sent from `support@shellby.shop` through the server's own mail program: welcome, order confirmed, shipped with tracking, support reply, password reset, password changed, plus alerts to you for new orders, new support messages and orders that didn't reach Printify.
+- **Tracking:** on startup the server registers Printify webhooks so a "shipped" email goes out as soon as Printify adds tracking. Tracking also refreshes whenever a customer opens their orders.

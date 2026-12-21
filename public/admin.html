@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin — Shellby</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/members.css">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Shellby home"><img src="/logo.svg" alt="" width="40" height="40">shellby</a>
+  <div class="row"><a class="btn ghost" href="/account.html">My account</a></div>
+</header>
+<main class="wrap member">
+  <div id="denied" class="auth-card" hidden>
+    <h1>Admins only</h1>
+    <p class="muted">Sign in with the store's admin email (<strong>support@shellby.shop</strong>) to use the admin inbox.</p>
+    <a class="btn volt" href="/account.html">Go to sign in</a>
+  </div>
+
+  <section id="adminView" hidden>
+    <div class="member-head"><div><p class="eyebrow">Admin</p><h1>Shellby inbox</h1></div></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="inbox">Support inbox <span class="dot" id="inboxDot" hidden></span></button>
+      <button role="tab" data-tab="orders">Orders</button>
+      <button role="tab" data-tab="emails">Email templates</button>
+    </div>
+
+    <div class="panel-tab" data-panel="inbox" hidden>
+      <div class="admin-grid">
+        <div class="inbox" id="inbox"><p class="muted" style="padding:16px">Loading conversations…</p></div>
+        <div class="admin-chat">
+          <div class="chat" id="adminChat" hidden>
+            <div class="chat-head"><div><strong id="custName">Customer</strong><span class="muted small" id="custEmail"></span></div></div>
+            <div class="cust-orders" id="custOrders"></div>
+            <div class="chat-log" id="chatLog" aria-live="polite"></div>
+            <div class="chips" id="replies" aria-label="Saved replies"></div>
+            <form class="chat-form" id="chatForm">
+              <label class="sr-only" for="chatInput">Reply</label>
+              <textarea id="chatInput" rows="3" placeholder="Write a reply, or pick a saved reply above…" maxlength="4000"></textarea>
+              <button class="btn volt" type="submit">Send</button>
+            </form>
+          </div>
+          <p class="muted" id="pickOne">Pick a conversation on the left.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel-tab" data-panel="orders" hidden>
+      <div class="table-scroll"><table class="orders"><thead><tr><th>Order</th><th>Date</th><th>Customer</th><th>Case</th><th>Paid</th><th>Status</th><th>Tracking</th></tr></thead><tbody id="ordersBody"><tr><td colspan="7">Loading…</td></tr></tbody></table></div>
+    </div>
+
+    <div class="panel-tab" data-panel="emails" hidden>
+      <p class="muted">Every email the store sends uses the Shellby logo and colors. Click one to preview it with sample details. These open in a new tab and send nothing.</p>
+      <h2>To customers</h2>
+      <div class="preview-links">
+        <a href="/api/admin/email-preview/welcome" target="_blank">Welcome</a>
+        <a href="/api/admin/email-preview/order-confirmed" target="_blank">Order confirmed</a>
+        <a href="/api/admin/email-preview/shipped" target="_blank">Shipped + tracking</a>
+        <a href="/api/admin/email-preview/support-reply" target="_blank">Support reply</a>
+        <a href="/api/admin/email-preview/password-reset" target="_blank">Password reset</a>
+        <a href="/api/admin/email-preview/password-changed" target="_blank">Password changed</a>
+      </div>
+      <h2 style="margin-top:24px">To you</h2>
+      <div class="preview-links">
+        <a href="/api/admin/email-preview/admin-new-order" target="_blank">New order alert</a>
+        <a href="/api/admin/email-preview/admin-support" target="_blank">New support message</a>
+        <a href="/api/admin/email-preview/admin-order-problem" target="_blank">Order didn't reach Printify</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="/admin.js"></script>
+</body>
+</html>

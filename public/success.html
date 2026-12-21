@@ -15,16 +15,29 @@
 <main class="wrap" style="padding-top:48px;padding-bottom:96px;max-width:720px">
   <span class="pill">Order received</span>
   <h1 style="font-size:clamp(40px,5vw,64px);letter-spacing:-1.5px;line-height:1;margin:16px 0">Thank you! Your case is on its way to print.</h1>
-  <p style="font-size:18px;color:var(--muted)">You'll get an email receipt now, and tracking details once your case ships.</p>
+  <p id="orderNo" class="pill" style="font-size:15px" hidden></p>
+  <p style="font-size:18px;color:var(--muted)">We've emailed your order confirmation, and we'll email tracking as soon as your case ships. Create a free account with the same email to follow your order and chat with us.</p>
   <p class="notice demo" id="demo" hidden>Demo mode: no payment was taken and nothing was sent to Printify. The order was saved in <code>data/orders.json</code> so you can see exactly what would be sent.</p>
   <p class="pay-note">All payments are securely processed by Stripe through <strong>Pinservs LLC</strong>.</p>
   <div class="cta-row" style="margin-top:24px">
+    <a class="btn volt" href="/account.html?tab=tracking&new=1">Track my order</a>
     <a class="btn" href="/design.html">Design another</a>
     <a class="btn ghost" href="/">Back to shop</a>
   </div>
 </main>
 <script>
-  if (new URLSearchParams(location.search).get('demo')) document.getElementById('demo').hidden = false;
+  const q = new URLSearchParams(location.search);
+  if (q.get('demo')) document.getElementById('demo').hidden = false;
+  if (q.get('session_id')) {
+    // The order number appears a moment after payment, once Stripe confirms it.
+    let tries = 0;
+    (function look() {
+      fetch('/api/order-number?session_id=' + encodeURIComponent(q.get('session_id'))).then((r) => r.json()).then((d) => {
+        if (d.number) { const el = document.getElementById('orderNo'); el.textContent = 'Order ' + d.number; el.hidden = false; }
+        else if (++tries < 10) setTimeout(look, 2000);
+      }).catch(() => {});
+    })();
+  }
 </script>
 </body>
 </html>

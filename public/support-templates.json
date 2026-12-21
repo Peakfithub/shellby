@@ -1,0 +1,22 @@
+{
+  "_note": "Edit these to change the quick buttons in the support chat. In replies, {name} becomes the customer's first name, {order} their latest order number, {tracking} its tracking link and {status} its status.",
+  "customer": [
+    { "label": "Where's my order?", "text": "Hi! Can you tell me where my order is and when it will arrive?" },
+    { "label": "Change shipping address", "text": "Hi! I need to change the shipping address on my order. The new address is: " },
+    { "label": "Change my design or phone model", "text": "Hi! I'd like to change my order before it prints. The change is: " },
+    { "label": "Cancel my order", "text": "Hi! I'd like to cancel my order, please." },
+    { "label": "Problem with my case", "text": "Hi! There's a problem with the case I received: " },
+    { "label": "Help with my design", "text": "Hi! I need help getting my photo to look right on the case." }
+  ],
+  "admin": [
+    { "label": "Greeting", "text": "Hi {name}! Thanks for reaching out to Shellby. Let me check on that for you." },
+    { "label": "Order status", "text": "Hi {name}! Your order {order} is currently: {status}. Custom cases usually ship within 2–5 business days, and you'll get an email with tracking as soon as it ships." },
+    { "label": "Tracking link", "text": "Hi {name}! Your order {order} has shipped. You can follow it here: {tracking}" },
+    { "label": "Address changed", "text": "Hi {name}! Done. I've updated the shipping address on order {order}. You're all set." },
+    { "label": "Too late to change", "text": "Hi {name}! I'm sorry, order {order} is already being printed, so we can't change it anymore. If anything's wrong when it arrives, message us here and we'll make it right." },
+    { "label": "Canceled & refunded", "text": "Hi {name}! Order {order} is canceled and your refund is on its way. It usually shows on your card in 5–10 business days." },
+    { "label": "Damaged case: send a photo", "text": "Hi {name}! I'm so sorry about that. Could you send a photo of the problem to support@shellby.shop? We'll print you a replacement right away." },
+    { "label": "Design tip", "text": "Hi {name}! For the sharpest print, use the largest version of your photo (straight from your phone's camera roll works best), and keep faces away from the camera cut-out area at the top left." },
+    { "label": "Thanks & goodbye", "text": "Thanks {name}! Enjoy your new case. If there's anything else, just message us here. 💛" }
+  ]
+}

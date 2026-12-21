@@ -1,0 +1,113 @@
+(function () {
+  'use strict';
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const money = (c) => '$' + (Number(c || 0) / 100).toFixed(2);
+  const time = (iso) => iso ? new Date(iso).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '';
+
+  async function api(url, body) {
+    const res = await fetch(url, body === undefined ? { headers: { 'X-Shellby': '1' } } : {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Shellby': '1' }, body: JSON.stringify(body),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || 'Something went wrong.');
+    return data;
+  }
+
+  let current = null; let lastId = 0; let customer = null; let replies = []; let poll = null;
+
+  function openTab(tab) {
+    $$('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
+    $$('.panel-tab').forEach((p) => { p.hidden = p.dataset.panel !== tab; });
+    if (tab === 'orders') loadOrders();
+  }
+  $$('.tabs button').forEach((b) => b.addEventListener('click', () => openTab(b.dataset.tab)));
+
+  async function loadInbox() {
+    const { conversations } = await api('/api/admin/conversations');
+    $('#inboxDot').hidden = !conversations.some((c) => c.unread);
+    $('#inbox').innerHTML = conversations.length ? '' : '<p class="muted" style="padding:16px">No conversations yet.</p>';
+    conversations.forEach((c) => {
+      const b = document.createElement('button');
+      b.setAttribute('aria-current', String(c.id === current));
+      b.innerHTML = `<strong>${esc(c.name || c.email)} ${c.unread ? `<span class="unread">${c.unread}</span>` : ''}</strong><span>${c.lastFrom === 'admin' ? 'You: ' : ''}${esc(c.last)}</span><span>${time(c.updatedAt)}</span>`;
+      b.addEventListener('click', () => openConversation(c.id));
+      $('#inbox').appendChild(b);
+    });
+  }
+
+  function render(list, reset) {
+    const log = $('#chatLog');
+    if (reset) { log.innerHTML = ''; lastId = 0; }
+    for (const m of list) {
+      if (m.id <= lastId) continue;
+      lastId = m.id;
+      const d = document.createElement('div');
+      d.className = 'msg ' + (m.from === 'admin' ? 'me' : 'them');
+      d.textContent = m.body;
+      const t = document.createElement('time'); t.textContent = (m.from === 'admin' ? 'Shellby' : (customer && customer.name) || 'Customer') + ' · ' + time(m.at);
+      d.appendChild(t); log.appendChild(d);
+    }
+    if (list.length) log.scrollTop = log.scrollHeight;
+  }
+
+  let orders = [];
+  async function openConversation(id, keep) {
+    const data = await api(`/api/admin/conversations/${id}?after=${keep ? lastId : 0}`);
+    if (!keep) { current = id; customer = data.customer; orders = data.orders; }
+    $('#adminChat').hidden = false; $('#pickOne').hidden = true;
+    $('#custName').textContent = data.customer.name || data.customer.email;
+    $('#custEmail').textContent = data.customer.email;
+    $('#custOrders').innerHTML = data.orders.length
+      ? 'Orders: ' + data.orders.map((o) => `<strong>${esc(o.number)}</strong> ${esc(o.status)}${o.shipments[0] && o.shipments[0].url ? ` · <a href="${esc(o.shipments[0].url)}" target="_blank" rel="noopener">tracking</a>` : ''}`).join(' · ')
+      : 'No orders with this email yet.';
+    render(data.messages, !keep);
+    if (!keep) loadInbox();
+  }
+
+  function fill(text) {
+    const o = orders[0] || {};
+    const s = (o.shipments || [])[0] || {};
+    return text.replace(/\{name\}/g, (customer && customer.name ? customer.name.split(' ')[0] : 'there'))
+      .replace(/\{order\}/g, o.number || 'your order').replace(/\{status\}/g, (o.status || 'being prepared').toLowerCase())
+      .replace(/\{tracking\}/g, s.url || s.number || '(tracking not available yet)');
+  }
+
+  $('#chatForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const box = $('#chatInput'); const body = box.value.trim(); if (!body || !current) return;
+    box.disabled = true;
+    try { await api(`/api/admin/conversations/${current}`, { body }); box.value = ''; await openConversation(current, true); loadInbox(); } catch (err) { alert(err.message); }
+    box.disabled = false; box.focus();
+  });
+  $('#chatInput').addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) $('#chatForm').requestSubmit(); });
+
+  async function loadOrders() {
+    const { orders: list } = await api('/api/admin/orders');
+    $('#ordersBody').innerHTML = list.length ? list.map((o) => `<tr>
+      <td><strong>${esc(o.number || '')}</strong>${o.error ? `<br><span style="color:#B3261E">${esc(o.error)}</span>` : ''}</td>
+      <td>${time(o.createdAt)}</td><td>${esc(o.customerName || '')}<br><span class="muted">${esc(o.email || '')}</span></td>
+      <td>${esc(o.caseType || '')}<br><span class="muted">${esc(o.model || '')} ×${o.quantity || 1}</span></td>
+      <td>${money(o.amountPaid)}</td><td>${esc(o.status)}</td>
+      <td>${o.shipments[0] ? (o.shipments[0].url ? `<a href="${esc(o.shipments[0].url)}" target="_blank" rel="noopener">${esc(o.shipments[0].number)}</a>` : esc(o.shipments[0].number)) : '—'}</td></tr>`).join('')
+      : '<tr><td colspan="7">No orders yet.</td></tr>';
+  }
+
+  (async () => {
+    let me = null;
+    try { me = (await api('/api/me')).user; } catch { /* signed out */ }
+    if (!me || !me.isAdmin) { $('#denied').hidden = false; return; }
+    $('#adminView').hidden = false;
+    openTab('inbox');
+    const t = await fetch('/support-templates.json').then((r) => r.json()).catch(() => ({}));
+    replies = t.admin || [];
+    replies.forEach((r) => {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = r.label;
+      b.addEventListener('click', () => { const box = $('#chatInput'); box.value = fill(r.text); box.focus(); });
+      $('#replies').appendChild(b);
+    });
+    await loadInbox();
+    poll = setInterval(() => { loadInbox(); if (current) openConversation(current, true); }, 8000);
+  })();
+})();

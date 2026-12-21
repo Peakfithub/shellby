@@ -33,9 +33,15 @@ const stripe = STRIPE_SECRET_KEY ? require('stripe')(STRIPE_SECRET_KEY) : null;
 const ROOT = __dirname;
 const UPLOAD_DIR = path.join(ROOT, 'uploads');
 const DATA_DIR = path.join(ROOT, 'data');
-const ORDERS_FILE = path.join(DATA_DIR, 'orders.json');
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 fs.mkdirSync(DATA_DIR, { recursive: true });
+
+const { createStore } = require('./lib/store');
+const { createMailer } = require('./lib/mail');
+const store = createStore(DATA_DIR);
+const MAIL_FROM = process.env.MAIL_FROM || 'support@shellby.shop';
+const ADMIN_EMAIL = (process.env.ADMIN_EMAIL || MAIL_FROM).trim().toLowerCase();
+const mailer = createMailer({ siteUrl: PUBLIC_URL, from: MAIL_FROM, adminEmail: ADMIN_EMAIL });
 
 // ---------- Catalog ----------
 // data/products.json (written by the Printify sync below) wins over the example list in config/.
@@ -62,15 +68,17 @@ let catalog = loadCatalog();
 const findProduct = (id) => catalog.products.find((p) => p.id === id);
 const isReadyForPrintify = (p) => p && p.blueprint_id > 0 && p.print_provider_id > 0 && p.variant_id > 0;
 
-// ---------- Simple JSON order log ----------
-function readOrders() {
-  try { return JSON.parse(fs.readFileSync(ORDERS_FILE, 'utf8')); } catch { return []; }
-}
-function saveOrder(order) {
-  const orders = readOrders();
-  const i = orders.findIndex((o) => o.id === order.id);
-  if (i >= 0) orders[i] = order; else orders.push(order);
-  fs.writeFileSync(ORDERS_FILE, JSON.stringify(orders, null, 2));
+// ---------- Orders (data/orders.json) ----------
+const readOrders = () => store.orders();
+const saveOrder = (order) => store.saveOrder(order);
+// Short, friendly order number customers can quote: SB-7K3Q9X
+function newOrderNumber() {
+  const abc = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  for (;;) {
+    let n = 'SB-';
+    for (const b of crypto.randomBytes(6)) n += abc[b % abc.length];
+    if (!store.findOrderByNumber(n)) return n;
+  }
 }
 
 // ---------- Printify ----------
@@ -162,24 +170,42 @@ app.post('/api/stripe-webhook', express.raw({ type: 'application/json' }), async
   const { designId, productId } = session.metadata || {};
   const quantity = Number(session.metadata && session.metadata.quantity) || 1;
   const product = findProduct(productId);
+  const customer = customerFromSession(session);
   const order = existing || {
-    id: session.id, createdAt: new Date().toISOString(), productId, designId, quantity,
-    amountPaid: session.amount_total, currency: session.currency, email: session.customer_details && session.customer_details.email,
+    id: session.id, number: newOrderNumber(), createdAt: new Date().toISOString(), productId, designId, quantity,
+    amountPaid: session.amount_total, currency: session.currency,
+    email: String((session.customer_details && session.customer_details.email) || '').toLowerCase(),
+    customerName: `${customer.first_name} ${customer.last_name === '-' ? '' : customer.last_name}`.trim(),
+    shipTo: customer, model: product ? product.label : '', caseType: product ? product.case_type : '',
+    emails: {},
   };
+  order.emails = order.emails || {};
+  if (!order.number) order.number = newOrderNumber();
 
   try {
     if (!product || !isReadyForPrintify(product)) throw new Error(`Product "${productId}" is missing Printify ids in config/products.json`);
     if (!designId || !fs.existsSync(path.join(UPLOAD_DIR, `${designId}.png`))) throw new Error(`Design file ${designId} not found`);
-    const payload = buildPrintifyOrder({ ref: session.id, product, designId, quantity, customer: customerFromSession(session) });
+    const payload = buildPrintifyOrder({ ref: session.id, product, designId, quantity, customer });
+    payload.label = order.number;
     const result = await printify('POST', `/shops/${PRINTIFY_SHOP_ID}/orders.json`, payload);
     Object.assign(order, { status: 'sent_to_printify', printifyOrderId: result.id, error: undefined, updatedAt: new Date().toISOString() });
     saveOrder(order);
-    console.log(`Paid order ${session.id} -> Printify order ${result.id}`);
+    console.log(`Paid order ${order.number} (${session.id}) -> Printify order ${result.id}`);
+    if (!order.emails.confirmed) {
+      order.emails.confirmed = new Date().toISOString(); saveOrder(order);
+      mailer.orderConfirmed(order); mailer.adminNewOrder(order);
+    }
     return res.json({ received: true });
   } catch (e) {
     Object.assign(order, { status: 'printify_failed', error: e.message, errorDetails: e.details, updatedAt: new Date().toISOString() });
     saveOrder(order);
     console.error('Could not create Printify order:', e.message, e.details || '');
+    if (!order.emails.confirmed) {
+      // The customer paid, so confirm their order now; the shop owner is told to check Printify.
+      order.emails.confirmed = new Date().toISOString(); saveOrder(order);
+      mailer.orderConfirmed(order);
+    }
+    if (!order.emails.problem) { order.emails.problem = new Date().toISOString(); saveOrder(order); mailer.adminOrderProblem(order); }
     // A 500 makes Stripe retry this webhook later (for up to 3 days).
     return res.status(500).send('Printify order failed; will retry');
   }
@@ -190,6 +216,9 @@ app.use(express.json({ limit: '100kb' }));
 // Print files must be reachable by Printify. Names are long random ids, so they can't be guessed.
 app.use('/uploads', express.static(UPLOAD_DIR, { index: false, dotfiles: 'deny', maxAge: '7d' }));
 app.use(express.static(path.join(ROOT, 'public'), { extensions: ['html'] }));
+app.use('/brand', express.static(path.join(ROOT, 'brand'), { maxAge: '7d' }));
+
+require('./lib/members')(app, { store, mailer, printify, PUBLIC_URL, ADMIN_EMAIL, PRINTIFY_SHOP_ID, hasPrintify: () => !!(PRINTIFY_API_TOKEN && PRINTIFY_SHOP_ID) });
 
 app.get('/api/products', (req, res) => {
   catalog = loadCatalog();
@@ -355,8 +384,26 @@ async function syncPrintifyCatalog() {
   }
 }
 
+// Ask Printify to tell us when an order ships, so we can email tracking right away.
+async function ensurePrintifyWebhook() {
+  if (!PRINTIFY_API_TOKEN || !PRINTIFY_SHOP_ID || !/^https:/.test(PUBLIC_URL)) return;
+  const url = `${PUBLIC_URL}/api/printify-webhook`;
+  try {
+    const hooks = await printify('GET', `/shops/${PRINTIFY_SHOP_ID}/webhooks.json`);
+    for (const topic of ['order:shipment:created', 'order:shipment:delivered', 'order:updated']) {
+      if (!(hooks || []).some((h) => h.topic === topic && h.url === url)) {
+        await printify('POST', `/shops/${PRINTIFY_SHOP_ID}/webhooks.json`, { topic, url });
+        console.error(`[setup] Printify webhook added: ${topic}`);
+      }
+    }
+  } catch (e) {
+    console.error('[setup] Could not set Printify webhooks:', e.message);
+  }
+}
+
 app.listen(PORT, () => {
   logPrintifyShops();
+  ensurePrintifyWebhook();
   syncPrintifyCatalog();
   console.log(`Shellby store running at ${PUBLIC_URL} (port ${PORT})`);
   if (DEMO) console.log('DEMO mode: add Stripe and Printify keys to .env to take real orders.');

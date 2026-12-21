@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My account — Shellby</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/members.css">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Shellby home"><img src="/logo.svg" alt="" width="40" height="40"><span class="brand-text"><b>shellby</b><span class="tagline">Your Style, Your Design — Let's Print Today!</span></span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/design.html">Design a case</a>
+    <a href="/account.html?tab=tracking">Track order</a>
+    <a href="/account.html?tab=support">Support</a>
+  </nav>
+  <a class="btn" href="/design.html">Design yours</a>
+</header>
+
+<main class="wrap member">
+  <!-- Signed out -->
+  <section id="authView" class="auth-card" hidden>
+    <div id="signIn">
+      <h1>Welcome back</h1>
+      <p class="muted">Sign in to see your orders, tracking and support messages.</p>
+      <form id="signInForm" class="stack" novalidate>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Password <input type="password" name="password" autocomplete="current-password" required></label>
+        <p class="notice error" role="alert" hidden></p>
+        <button class="btn volt" type="submit">Sign in</button>
+      </form>
+      <p class="small"><button class="link" data-show="forgot">Forgot password?</button></p>
+      <p class="small">New here? <button class="link" data-show="register">Create an account</button></p>
+    </div>
+    <div id="register" hidden>
+      <h1>Create your account</h1>
+      <p class="muted">Free and quick. Use the same email you check out with, and your orders appear here automatically.</p>
+      <form id="registerForm" class="stack" novalidate>
+        <label>Your name <input type="text" name="name" autocomplete="name" required></label>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Password <span class="hint">8+ characters</span><input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
+        <p class="notice error" role="alert" hidden></p>
+        <button class="btn volt" type="submit">Create account</button>
+      </form>
+      <p class="small">Already have one? <button class="link" data-show="signIn">Sign in</button></p>
+    </div>
+    <div id="forgot" hidden>
+      <h1>Reset your password</h1>
+      <p class="muted">Enter your email and we'll send you a link to choose a new password.</p>
+      <form id="forgotForm" class="stack" novalidate>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <p class="notice" role="status" hidden></p>
+        <button class="btn volt" type="submit">Send reset link</button>
+      </form>
+      <p class="small"><button class="link" data-show="signIn">Back to sign in</button></p>
+    </div>
+    <div id="reset" hidden>
+      <h1>Choose a new password</h1>
+      <form id="resetForm" class="stack" novalidate>
+        <label>New password <span class="hint">8+ characters</span><input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
+        <p class="notice error" role="alert" hidden></p>
+        <button class="btn volt" type="submit">Save password</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Signed in -->
+  <section id="memberView" hidden>
+    <div class="member-head">
+      <div>
+        <p class="eyebrow">My account</p>
+        <h1 id="hello">Hi there</h1>
+      </div>
+      <div class="row">
+        <a class="btn ghost" id="adminLink" href="/admin.html" hidden>Admin inbox</a>
+        <button class="btn ghost" id="signOut">Sign out</button>
+      </div>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="orders">Orders</button>
+      <button role="tab" data-tab="tracking">Tracking</button>
+      <button role="tab" data-tab="support">Support chat <span class="dot" id="supportDot" hidden></span></button>
+      <button role="tab" data-tab="account">Account</button>
+    </div>
+
+    <div class="panel-tab" data-panel="orders" hidden>
+      <div id="ordersList" class="cards-list"><p class="muted">Loading your orders…</p></div>
+    </div>
+
+    <div class="panel-tab" data-panel="tracking" hidden>
+      <div id="trackingList" class="cards-list"><p class="muted">Loading tracking…</p></div>
+    </div>
+
+    <div class="panel-tab" data-panel="support" hidden>
+      <div class="chat">
+        <div class="chat-head"><img src="/logo.svg" alt="" width="36" height="36"><div><strong>Shellby support</strong><span class="muted small">Real people · we reply here and by email</span></div></div>
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+        <div class="chips" id="chips" aria-label="Quick questions"></div>
+        <form class="chat-form" id="chatForm">
+          <label class="sr-only" for="chatInput">Message</label>
+          <textarea id="chatInput" rows="2" placeholder="Type your message…" maxlength="4000"></textarea>
+          <button class="btn volt" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="panel-tab" data-panel="account" hidden>
+      <form id="profileForm" class="stack auth-card">
+        <h2>Your details</h2>
+        <label>Name <input type="text" name="name" autocomplete="name"></label>
+        <label>Email <input type="email" name="email" disabled></label>
+        <h2>Change password</h2>
+        <label>Current password <input type="password" name="currentPassword" autocomplete="current-password"></label>
+        <label>New password <span class="hint">8+ characters</span><input type="password" name="newPassword" autocomplete="new-password" minlength="8"></label>
+        <p class="notice" role="status" hidden></p>
+        <button class="btn volt" type="submit">Save changes</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div style="flex:1 1 260px">
+      <a class="brand" href="/"><img src="/logo.svg" alt="" width="32" height="32">shellby</a>
+      <p style="color:var(--muted);max-width:340px">Custom phone cases, designed by you. Operated by Pinservs LLC · 17350 State Hwy 249, Ste 220, Houston, TX 77064</p>
+    </div>
+    <div class="cols">
+      <div><strong>Shop</strong><a href="/design.html">Design a case</a><a href="/#ideas">Ideas</a></div>
+      <div><strong>Help</strong><a href="/account.html?tab=tracking">Track order</a><a href="/account.html?tab=support">Support chat</a><a href="mailto:support@shellby.shop">support@shellby.shop</a></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:32px"><p class="pay-note">All payments are securely processed by Stripe through <strong>Pinservs LLC</strong>.</p></div>
+</footer>
+<script src="/account.js"></script>
+</body>
+</html>
