@@ -163,14 +163,14 @@
     d.style.borderColor = s.color;
     d.addEventListener('click', function () { go(n); restart(); });
     dots.appendChild(d);
-    if (n < 2) { var pre = new Image(); pre.src = src(s, 520, 1000); }
+    if (n < 2) { var pre = new Image(); pre.src = src(s, 520, 1300); }
   });
 
   function go(n) {
     i = (n + slides.length) % slides.length;
     var s = slides[i], next = slides[(i + 1) % slides.length];
     var show = showA ? b : a, hide = showA ? a : b;
-    show.src = src(s, 520, 1000); show.alt = s.alt;
+    show.src = src(s, 520, 1300); show.alt = s.alt;
     show.classList.remove('hide'); hide.classList.add('hide'); hide.alt = '';
     showA = !showA;
     front.style.background = s.color;
@@ -182,7 +182,7 @@
     var link = $('momentCredit').querySelector('a');
     link.textContent = s.by; link.href = 'https://unsplash.com/@' + s.user + U; link.target = '_blank'; link.rel = 'noopener';
     [].forEach.call(dots.children, function (d, n) { d.setAttribute('aria-pressed', String(n === i)); });
-    var pre = new Image(); pre.src = src(slides[(i + 2) % slides.length], 520, 1000);
+    var pre = new Image(); pre.src = src(slides[(i + 2) % slides.length], 520, 1300);
   }
   function restart() { clearInterval(timer); if (!paused) timer = setInterval(function () { go(i + 1); }, 3500); }
   function setPaused(p) {
