@@ -1,13 +1,15 @@
 #!/usr/bin/env node
 // Sends one sample of every Shellby email template, marked [TEST], to TEST_EMAIL_TO
 // (default: the admin email, support@shellby.shop). Uses sample data only.
-//   npm run test-emails
+//   npm run test-emails [someone@example.com]
 require('dotenv').config();
 const { createMailer } = require('../lib/mail');
 
 const siteUrl = (process.env.PUBLIC_URL || 'https://shellby.shop').replace(/\/+$/, '');
 const from = process.env.MAIL_FROM || 'support@shellby.shop';
-const to = (process.env.TEST_EMAIL_TO || process.env.ADMIN_EMAIL || from).trim();
+// Recipient: first argument (npm run test-emails you@example.com), else TEST_EMAIL_TO, else the admin email.
+const to = (process.argv.slice(2).find((a) => a.includes('@')) || process.env.TEST_EMAIL_TO || process.env.ADMIN_EMAIL || from).trim();
+if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(to)) { console.log(`Not a valid email address: ${to}`); process.exit(1); }
 
 const mailer = createMailer({ siteUrl, from, adminEmail: to, log: console.log });
 const tagged = mailer; // templates are rendered with .preview, then sent to `to` with [TEST] in the subject
