@@ -199,3 +199,20 @@ input[type="color"] { width: 48px; height: 44px; border: 1.5px solid #C9C7BE; bo
 .legal a { color: var(--ink); text-underline-offset: 3px; }
 .checkout-terms { margin: 0; font-size: 13px; color: var(--muted); }
 .checkout-terms a { color: var(--muted); }
+/* FAQ */
+.faq-item { background: #fff; border: 1px solid var(--line); border-radius: 18px; margin-bottom: 10px; }
+.faq-item summary { list-style: none; cursor: pointer; padding: 18px 56px 18px 22px; font: 600 17px/1.35 'Space Grotesk', system-ui, sans-serif; position: relative; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; border-radius: 50%; background: var(--volt); border: 1.5px solid var(--ink); display: grid; place-items: center; font: 700 18px/1 Inter, sans-serif; }
+.faq-item[open] summary::after { content: "–"; }
+.faq-item summary:focus-visible { outline: 3px solid #2f6bff; outline-offset: 2px; border-radius: 18px; }
+.faq-a { padding: 0 22px 18px; }
+.faq-a p { margin: 0; color: #2b2b28; line-height: 1.65; font-size: 16px; }
+.faq-a a { color: var(--ink); text-underline-offset: 3px; }
+.faq-home { max-width: 860px; margin-top: 28px; }
+.faq-search input { width: 100%; height: 54px; border-radius: 999px; border: 1.5px solid #C9C7BE; padding: 0 22px; font: 16px Inter, system-ui, sans-serif; background: #fff; margin-top: 8px; }
+.faq-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+.faq-nav a { border: 1.5px solid #CFCDC4; background: #fff; border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; text-decoration: none; }
+.faq-nav a:hover { border-color: var(--ink); }
+.faq-group { scroll-margin-top: 16px; }
+.faq-page .faq-contact { margin-top: 40px; }
