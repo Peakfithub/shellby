@@ -123,3 +123,10 @@ Customers can pick a ready-made design on the designer page (**Choose a design**
 - Orders record which design was used. **Admin → Design sales** shows cases sold per design so you can
   keep Unsplash+ remixes within Unsplash+'s print-run limits.
 - To regenerate the originals and overlays, run `python3 tools/gen-library.py .` (needs rsvg-convert and ImageMagick).
+
+## Email through Brevo
+
+Set `BREVO_API_KEY` in cPanel → Setup Node.js App → Environment variables, then restart.
+Emails then go out through Brevo from `support@shellby.shop` (shellby.shop must be authenticated
+in Brevo → Senders, Domains, IPs → Domains). Without the key, or if Brevo fails, the server's
+sendmail is used instead.
