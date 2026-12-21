@@ -186,3 +186,16 @@ input[type="color"] { width: 48px; height: 44px; border: 1.5px solid #C9C7BE; bo
 /* Faces sit below the camera: photos are fetched taller than the case and anchored to the bottom */
 .moments .phone.front img { object-position: center 100%; }
 .moments .cam { width: 78px; height: 78px; top: 20px; left: 20px; border-radius: 22px; }
+/* Policy pages */
+.legal { max-width: 760px; padding-top: 32px; padding-bottom: 72px; }
+.legal h1 { font-size: clamp(36px, 5vw, 56px); letter-spacing: -1.5px; line-height: 1.02; margin: 16px 0 6px; }
+.legal h2 { font-size: 22px; margin: 34px 0 8px; }
+.legal p, .legal li { font-size: 16px; line-height: 1.65; color: #2b2b28; }
+.legal ul, .legal ol { padding-left: 22px; }
+.legal li { margin-bottom: 6px; }
+.legal .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+.legal .summary-box { background: #FFF7DC; border: 1.5px solid var(--volt); border-radius: 20px; padding: 6px 24px 10px; }
+.legal .summary-box h2 { margin-top: 18px; }
+.legal a { color: var(--ink); text-underline-offset: 3px; }
+.checkout-terms { margin: 0; font-size: 13px; color: var(--muted); }
+.checkout-terms a { color: var(--muted); }
