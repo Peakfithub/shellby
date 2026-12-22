@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ready-made cases — Shellby</title>
+<meta name="description" content="Shop ready-made Shellby phone cases: florals, coquette bows, leopard, retro checks, cozy cafe, cute animals and more. Pick a design, choose your phone, done.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Shellby home"><img src="/logo.svg" alt="" width="40" height="40"><span class="brand-text"><b>shellby</b><span class="tagline">Your Style, Your Design — Let's Print Today!</span></span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/cases.html" aria-current="page">Ready-made</a>
+    <a href="/design.html">Design your own</a>
+    <a href="/faq.html">FAQ</a>
+    <a href="/account.html">My account</a>
+  </nav>
+  <a class="btn volt" href="/design.html">Design my case →</a>
+</header>
+
+<main class="wrap rm-page">
+  <span class="pill">Ready-made</span>
+  <h1>Ready-made cases</h1>
+  <p class="rm-intro">Love it as it is? Pick a design, choose your phone, and we print it for you. Free US shipping. Want your own photo instead? <a href="/design.html">Design your own case</a>.</p>
+  <p class="hint" id="rmCancelled" hidden>Checkout was cancelled. Your case wasn't ordered. Pick one whenever you're ready.</p>
+
+  <div class="rm-chips" id="rmChips" role="tablist" aria-label="Design categories"></div>
+  <div class="rm-grid" id="rmGrid" aria-live="polite"><p class="hint">Loading designs…</p></div>
+</main>
+
+<dialog class="rm-dialog" id="rmDialog" aria-labelledby="rmTitle">
+  <form method="dialog" class="rm-close-form"><button class="rm-x" aria-label="Close">×</button></form>
+  <div class="rm-detail">
+    <div class="rm-phone"><img id="rmImg" alt=""><span class="rm-cam" aria-hidden="true"></span></div>
+    <div class="rm-buy">
+      <p class="rm-cat" id="rmCat"></p>
+      <h2 id="rmTitle"></h2>
+      <label>Case style<select id="rmStyle"></select></label>
+      <label>Phone model<select id="rmModel"></select></label>
+      <label>Quantity<input type="number" id="rmQty" min="1" max="10" value="1"></label>
+      <p class="rm-total">Total <strong id="rmTotal">—</strong> <span>· free US shipping</span></p>
+      <button class="btn volt rm-go" id="rmGo" type="button">Buy this case →</button>
+      <p class="hint" id="rmErr" role="alert" hidden></p>
+      <p class="rm-fine">Made to order: printed in 2–7 business days, then 2–5 days delivery. Please double-check your phone model, since we can't exchange for a different one. See <a href="/returns.html">Returns</a> and <a href="/terms.html">Terms</a>.</p>
+    </div>
+  </div>
+</dialog>
+
+<footer class="footer">
+  <div class="wrap" style="padding-bottom:32px">
+    <p class="pay-note"><a href="/faq.html">FAQ</a> · <a href="/terms.html">Terms of Use</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/returns.html">Returns &amp; Refunds</a> · All payments are securely processed by Stripe through <strong>Pinservs LLC</strong>.</p>
+  </div>
+</footer>
+<script src="/cases.js"></script>
+</body>
+</html>

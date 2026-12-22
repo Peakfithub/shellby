@@ -130,3 +130,18 @@ Set `BREVO_API_KEY` in cPanel → Setup Node.js App → Environment variables, t
 Emails then go out through Brevo from `support@shellby.shop` (shellby.shop must be authenticated
 in Brevo → Senders, Domains, IPs → Domains). Without the key, or if Brevo fails, the server's
 sendmail is used instead.
+
+## Ready-made cases (cases.html)
+
+Finished designs from Creative Fabrica (All Access subscription, **Full POD** licence), sold only
+as ready-made cases, never in the "Choose a design" picker (that licence forbids letting customers
+pick them as backgrounds). The list is `config/readymade.json`; each entry records its Creative
+Fabrica product ID and file.
+
+- `public/readymade/<id>.jpg`: small public preview (480×960).
+- `data/readymade/<id>.jpg`: the private print tile (1200 px wide). **Not in git.** Upload these to the
+  server by hand. A design only shows in the shop once its print tile exists.
+- At checkout (`POST /api/readymade/checkout`) the tile is repeated to the chosen phone's print size
+  (ImageMagick, falling back to jimp) and saved as a normal order upload.
+- If the Creative Fabrica subscription ends, remove these designs: delete `data/readymade/` and empty
+  `config/readymade.json`.

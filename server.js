@@ -174,6 +174,7 @@ app.post('/api/stripe-webhook', express.raw({ type: 'application/json' }), async
   const order = existing || {
     id: session.id, number: newOrderNumber(), createdAt: new Date().toISOString(), productId, designId, quantity,
     libraryId: (session.metadata && session.metadata.libraryId) || '',
+    readyId: (session.metadata && session.metadata.readyId) || '',
     amountPaid: session.amount_total, currency: session.currency,
     email: String((session.customer_details && session.customer_details.email) || '').toLowerCase(),
     customerName: `${customer.first_name} ${customer.last_name === '-' ? '' : customer.last_name}`.trim(),
@@ -276,8 +277,78 @@ app.post('/api/designs', upload.single('image'), (req, res) => {
   res.json({ designId, previewUrl: `/uploads/${designId}.png` });
 });
 
-app.post('/api/checkout', async (req, res) => {
+// ---------- Ready-made cases (config/readymade.json) ----------
+// Finished designs sold as they are (Creative Fabrica Full POD). The print tile for each one
+// lives on the server in data/readymade/<id>.jpg and is never published; the public site only
+// shows a small preview. At checkout the tile is repeated to the chosen phone's print size.
+const READY_FILE = path.join(ROOT, 'config', 'readymade.json');
+const READY_DIR = path.join(ROOT, 'data', 'readymade');
+function loadReady() {
+  try { return JSON.parse(fs.readFileSync(READY_FILE, 'utf8')).designs || []; } catch { return []; }
+}
+const readyPrintFile = (d) => path.join(READY_DIR, `${d.id}.jpg`);
+const readyAvailable = (d) => fs.existsSync(readyPrintFile(d));
+function findReady(id) { return loadReady().find((d) => d.id === id && readyAvailable(d)) || null; }
+
+app.get('/api/readymade', (req, res) => {
+  const designs = loadReady().filter(readyAvailable).map((d) => ({ id: d.id, name: d.name, category: d.category, preview: d.preview }));
+  res.set('Cache-Control', 'public, max-age=300').json({ designs });
+});
+
+let magickBin;
+function findMagickBin() {
+  if (magickBin !== undefined) return magickBin;
+  const { execFileSync } = require('child_process');
+  magickBin = null;
+  for (const bin of ['magick', 'convert', '/usr/bin/convert', '/usr/local/bin/convert']) {
+    try { execFileSync(bin, ['-version'], { stdio: 'ignore' }); magickBin = bin; break; } catch { /* next */ }
+  }
+  return magickBin;
+}
+
+// Repeat the pattern tile down the case at the phone's print size and save it as an upload.
+async function renderReadyDesign(design, product) {
+  const W = product.print_width || 1100, H = product.print_height || 2200;
+  const designId = crypto.randomBytes(16).toString('hex');
+  const out = path.join(UPLOAD_DIR, `${designId}.png`);
+  const magick = findMagickBin();
+  if (magick) {
+    const { execFile } = require('child_process');
+    await new Promise((resolve, reject) => execFile(magick, [
+      readyPrintFile(design), '-resize', `${W}x`, '-write', 'mpr:tile', '+delete',
+      '-size', `${W}x${H}`, 'tile:mpr:tile', '-strip', `PNG24:${out}`,
+    ], { timeout: 60000 }, (err) => (err ? reject(err) : resolve())));
+  } else {
+    const { Jimp } = require('jimp');
+    const tile = await Jimp.read(readyPrintFile(design));
+    tile.resize({ w: W });
+    const canvas = new Jimp({ width: W, height: H, color: 0xffffffff });
+    for (let y = 0; y < H; y += tile.bitmap.height) canvas.composite(tile, 0, y);
+    fs.writeFileSync(out, await canvas.getBuffer('image/png'));
+  }
+  return designId;
+}
+
+app.post('/api/readymade/checkout', async (req, res) => {
+  const design = findReady(String((req.body && req.body.id) || ''));
+  if (!design) return res.status(400).json({ error: 'That design is not available.' });
+  const product = findProduct(req.body && req.body.productId);
+  if (!product) return res.status(400).json({ error: 'Unknown phone model' });
+  try {
+    req.body.designId = await renderReadyDesign(design, product);
+  } catch (e) {
+    console.error('Ready-made render error:', e.message);
+    return res.status(500).json({ error: 'Could not prepare this design. Please try again.' });
+  }
+  req.body.readyId = design.id;
+  req.body.readyName = design.name;
+  req.body.libraryId = '';
+  return checkoutHandler(req, res);
+});
+
+async function checkoutHandler(req, res) {
   const { designId, productId } = req.body || {};
+  const readyId = req.body && req.body.readyId ? String(req.body.readyId) : '';
   const libDesign = req.body && req.body.libraryId ? findLibraryDesign(String(req.body.libraryId)) : null;
   const libraryId = libDesign ? libDesign.id : '';
   const quantity = Math.min(10, Math.max(1, parseInt(req.body && req.body.quantity, 10) || 1));
@@ -291,7 +362,7 @@ app.post('/api/checkout', async (req, res) => {
     const ref = `demo_${crypto.randomBytes(6).toString('hex')}`;
     const demoCustomer = { first_name: 'Demo', last_name: 'Customer', email: 'demo@example.com', phone: '', country: 'US', region: 'TX', address1: '123 Demo St', address2: '', city: 'Austin', zip: '78701' };
     const payload = buildPrintifyOrder({ ref, product, designId, quantity, customer: demoCustomer });
-    saveOrder({ id: ref, createdAt: new Date().toISOString(), productId, designId, quantity, libraryId, status: 'demo_not_sent', printifyPayload: payload });
+    saveOrder({ id: ref, createdAt: new Date().toISOString(), productId, designId, quantity, libraryId, readyId, status: 'demo_not_sent', printifyPayload: payload });
     console.log('[DEMO] Order that would be sent to Printify:\n' + JSON.stringify(payload, null, 2));
     return res.json({ url: `/success.html?demo=1&order=${ref}` });
   }
@@ -306,23 +377,24 @@ app.post('/api/checkout', async (req, res) => {
           currency: catalog.currency,
           unit_amount: product.price_cents,
           product_data: {
-            name: `Custom ${product.case_type || 'case'} — ${product.label}`,
+            name: readyId ? `${req.body.readyName} ${product.case_type || 'case'} — ${product.label}` : `Custom ${product.case_type || 'case'} — ${product.label}`,
             images: [`${PUBLIC_URL}/uploads/${designId}.png`],
           },
         },
       }],
       shipping_address_collection: { allowed_countries: SHIP_TO },
       phone_number_collection: { enabled: true },
-      metadata: { designId, productId, quantity: String(quantity), libraryId },
+      metadata: { designId, productId, quantity: String(quantity), libraryId, readyId },
       success_url: `${PUBLIC_URL}/success.html?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${PUBLIC_URL}/design.html?cancelled=1`,
+      cancel_url: readyId ? `${PUBLIC_URL}/cases.html?cancelled=1` : `${PUBLIC_URL}/design.html?cancelled=1`,
     });
     res.json({ url: session.url });
   } catch (e) {
     console.error('Stripe checkout error:', e.message);
     res.status(500).json({ error: 'Could not start checkout. Please try again.' });
   }
-});
+}
+app.post('/api/checkout', (req, res) => { if (req.body) { delete req.body.readyId; } return checkoutHandler(req, res); });
 
 app.use((err, req, res, next) => {
   if (err && err.code === 'LIMIT_FILE_SIZE') return res.status(413).json({ error: 'That file is too large (25 MB max).' });

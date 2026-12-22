@@ -1,0 +1,590 @@
+{
+ "note": "Ready-made cases from Creative Fabrica (Full POD). Sold only as finished cases, not in the design picker. Print files live on the server in data/readymade/<id>.jpg (not in git). Remove all of these if the Creative Fabrica subscription ends.",
+ "designs": [
+  {
+   "id": "sage-daisy-checks",
+   "name": "Sage Daisy Checks",
+   "category": "Retro",
+   "preview": "/readymade/sage-daisy-checks.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156833342",
+    "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
+    "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_1.png"
+   }
+  },
+  {
+   "id": "mocha-daisy-checks",
+   "name": "Mocha Daisy Checks",
+   "category": "Retro",
+   "preview": "/readymade/mocha-daisy-checks.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156833342",
+    "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
+    "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_2.png"
+   }
+  },
+  {
+   "id": "sage-checkerboard",
+   "name": "Sage Checkerboard",
+   "category": "Retro",
+   "preview": "/readymade/sage-checkerboard.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156833342",
+    "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
+    "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_3.png"
+   }
+  },
+  {
+   "id": "daisy-stripe-sage",
+   "name": "Daisy Stripe Sage",
+   "category": "Retro",
+   "preview": "/readymade/daisy-stripe-sage.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156833342",
+    "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
+    "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_6.png"
+   }
+  },
+  {
+   "id": "wild-patchwork",
+   "name": "Wild Patchwork",
+   "category": "Animal Print",
+   "preview": "/readymade/wild-patchwork.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163266077",
+    "zip": "Animal-Print-Patchwork-Seamless-Pattern-163266077.zip",
+    "file": "Design (1).jpg"
+   }
+  },
+  {
+   "id": "leopard-patch",
+   "name": "Leopard Patch",
+   "category": "Animal Print",
+   "preview": "/readymade/leopard-patch.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163266077",
+    "zip": "Animal-Print-Patchwork-Seamless-Pattern-163266077.zip",
+    "file": "Design (4).jpg"
+   }
+  },
+  {
+   "id": "safari-squares",
+   "name": "Safari Squares",
+   "category": "Animal Print",
+   "preview": "/readymade/safari-squares.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163266077",
+    "zip": "Animal-Print-Patchwork-Seamless-Pattern-163266077.zip",
+    "file": "Design (6).jpg"
+   }
+  },
+  {
+   "id": "blue-bow-garden",
+   "name": "Blue Bow Garden",
+   "category": "Coquette",
+   "preview": "/readymade/blue-bow-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "162834466",
+    "zip": "Blue-Bow-Floral-Seamless-Pattern-162834466.zip",
+    "file": "139-2-1-floral-bows-spring-seamless-pattern.jpg"
+   }
+  },
+  {
+   "id": "tea-toast",
+   "name": "Tea & Toast",
+   "category": "Cozy Cafe",
+   "preview": "/readymade/tea-toast.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159843335",
+    "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
+    "file": "JPEG/(1).jpg"
+   }
+  },
+  {
+   "id": "bookish-blue",
+   "name": "Bookish Blue",
+   "category": "Cozy Cafe",
+   "preview": "/readymade/bookish-blue.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159843335",
+    "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
+    "file": "JPEG/(2).jpg"
+   }
+  },
+  {
+   "id": "cocoa-books",
+   "name": "Cocoa & Books",
+   "category": "Cozy Cafe",
+   "preview": "/readymade/cocoa-books.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159843335",
+    "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
+    "file": "JPEG/(3).jpg"
+   }
+  },
+  {
+   "id": "frappe-stars",
+   "name": "Frappe Stars",
+   "category": "Cozy Cafe",
+   "preview": "/readymade/frappe-stars.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159843335",
+    "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
+    "file": "JPEG/(4).jpg"
+   }
+  },
+  {
+   "id": "latte-library",
+   "name": "Latte Library",
+   "category": "Cozy Cafe",
+   "preview": "/readymade/latte-library.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159843335",
+    "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
+    "file": "JPEG/(5).jpg"
+   }
+  },
+  {
+   "id": "cherry-bows",
+   "name": "Cherry Bows",
+   "category": "Coquette",
+   "preview": "/readymade/cherry-bows.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "162128255",
+    "zip": "Cherry-Bow-Gingham-Seamless-Pattern-162128255.zip",
+    "file": "single.jpeg"
+   }
+  },
+  {
+   "id": "coffee-beans-cream",
+   "name": "Coffee Beans Cream",
+   "category": "Cozy Cafe",
+   "preview": "/readymade/coffee-beans-cream.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159820740",
+    "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
+    "file": "Coquette Coffee Seamless Pattern (1).jpg"
+   }
+  },
+  {
+   "id": "to-go-cups",
+   "name": "To-Go Cups",
+   "category": "Cozy Cafe",
+   "preview": "/readymade/to-go-cups.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159820740",
+    "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
+    "file": "Coquette Coffee Seamless Pattern (2).jpg"
+   }
+  },
+  {
+   "id": "coffee-blossom",
+   "name": "Coffee Blossom",
+   "category": "Florals",
+   "preview": "/readymade/coffee-blossom.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159820740",
+    "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
+    "file": "Coquette Coffee Seamless Pattern (5).jpg"
+   }
+  },
+  {
+   "id": "midnight-blossom",
+   "name": "Midnight Blossom",
+   "category": "Florals",
+   "preview": "/readymade/midnight-blossom.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "159820740",
+    "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
+    "file": "Coquette Coffee Seamless Pattern (6).jpg"
+   }
+  },
+  {
+   "id": "rose-vine-stripe",
+   "name": "Rose Vine Stripe",
+   "category": "Coquette",
+   "preview": "/readymade/rose-vine-stripe.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149883042",
+    "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
+    "file": "1 (6).jpg"
+   }
+  },
+  {
+   "id": "tulip-candy-stripe",
+   "name": "Tulip Candy Stripe",
+   "category": "Coquette",
+   "preview": "/readymade/tulip-candy-stripe.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149883042",
+    "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
+    "file": "1 (7).jpg"
+   }
+  },
+  {
+   "id": "sunflower-pink",
+   "name": "Sunflower Pink",
+   "category": "Coquette",
+   "preview": "/readymade/sunflower-pink.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149883042",
+    "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
+    "file": "1 (9).jpg"
+   }
+  },
+  {
+   "id": "rainbow-dreams",
+   "name": "Rainbow Dreams",
+   "category": "Coquette",
+   "preview": "/readymade/rainbow-dreams.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149883042",
+    "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
+    "file": "1 (10).jpg"
+   }
+  },
+  {
+   "id": "capybara-picnic",
+   "name": "Capybara Picnic",
+   "category": "Cute Animals",
+   "preview": "/readymade/capybara-picnic.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151659662",
+    "zip": "Cute-Capybara-Seamless-Pattern-Bundle-151659662.zip",
+    "file": "Cute Capybara Seamless Pattern Bundle PNG Kawaii Animal Digital Papers Floral Wildlife Prints Nursery Wallpaper Fabric Designs Commercial Use Instant Download/high-level-description-a-flat-children-s__O2Dk5ZBUUeJift0TBSg7A_5-jsE4zAT6CHxLR9n0_g2Q.png"
+   }
+  },
+  {
+   "id": "capybara-nap",
+   "name": "Capybara Nap",
+   "category": "Cute Animals",
+   "preview": "/readymade/capybara-nap.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151659662",
+    "zip": "Cute-Capybara-Seamless-Pattern-Bundle-151659662.zip",
+    "file": "Cute Capybara Seamless Pattern Bundle PNG Kawaii Animal Digital Papers Floral Wildlife Prints Nursery Wallpaper Fabric Designs Commercial Use Instant Download/high-level-description-a-seamless-repeat_3StAS-90UgW8UlOWzRS31Q_S3kM5wfjQhCCAcrarX6rNg.png"
+   }
+  },
+  {
+   "id": "capybara-garden",
+   "name": "Capybara Garden",
+   "category": "Cute Animals",
+   "preview": "/readymade/capybara-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151659662",
+    "zip": "Cute-Capybara-Seamless-Pattern-Bundle-151659662.zip",
+    "file": "Cute Capybara Seamless Pattern Bundle PNG Kawaii Animal Digital Papers Floral Wildlife Prints Nursery Wallpaper Fabric Designs Commercial Use Instant Download/high-level-description-a-seamless-repeat_AtW_UYiGU6GdmyGC4mgSaQ_S3kM5wfjQhCCAcrarX6rNg.png"
+   }
+  },
+  {
+   "id": "cats-lemons",
+   "name": "Cats & Lemons",
+   "category": "Cute Animals",
+   "preview": "/readymade/cats-lemons.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151216649",
+    "zip": "Cute-Pastel-Cat-Seamless-Pattern-151216649.zip",
+    "file": "00000000000000000001.png"
+   }
+  },
+  {
+   "id": "lemon-daisy",
+   "name": "Lemon Daisy",
+   "category": "Florals",
+   "preview": "/readymade/lemon-daisy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151247216",
+    "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
+    "file": "12-01.png"
+   }
+  },
+  {
+   "id": "sky-daisy",
+   "name": "Sky Daisy",
+   "category": "Florals",
+   "preview": "/readymade/sky-daisy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151247216",
+    "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
+    "file": "12-02.png"
+   }
+  },
+  {
+   "id": "hot-pink-daisy",
+   "name": "Hot Pink Daisy",
+   "category": "Florals",
+   "preview": "/readymade/hot-pink-daisy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151247216",
+    "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
+    "file": "12-04.png"
+   }
+  },
+  {
+   "id": "aqua-daisy",
+   "name": "Aqua Daisy",
+   "category": "Florals",
+   "preview": "/readymade/aqua-daisy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151247216",
+    "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
+    "file": "12-05.png"
+   }
+  },
+  {
+   "id": "blush-daisy",
+   "name": "Blush Daisy",
+   "category": "Florals",
+   "preview": "/readymade/blush-daisy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151247216",
+    "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
+    "file": "12-06.png"
+   }
+  },
+  {
+   "id": "silver-leopard",
+   "name": "Silver Leopard",
+   "category": "Animal Print",
+   "preview": "/readymade/silver-leopard.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "153423187",
+    "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
+    "file": "1 (2).jpg"
+   }
+  },
+  {
+   "id": "snow-leopard",
+   "name": "Snow Leopard",
+   "category": "Animal Print",
+   "preview": "/readymade/snow-leopard.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "153423187",
+    "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
+    "file": "1 (3).jpg"
+   }
+  },
+  {
+   "id": "chrome-leopard",
+   "name": "Chrome Leopard",
+   "category": "Animal Print",
+   "preview": "/readymade/chrome-leopard.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "153423187",
+    "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
+    "file": "1 (5).jpg"
+   }
+  },
+  {
+   "id": "gold-leaf-leopard",
+   "name": "Gold Leaf Leopard",
+   "category": "Animal Print",
+   "preview": "/readymade/gold-leaf-leopard.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "153423187",
+    "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
+    "file": "1 (6).jpg"
+   }
+  },
+  {
+   "id": "lily-pond-ducks",
+   "name": "Lily Pond Ducks",
+   "category": "Cute Animals",
+   "preview": "/readymade/lily-pond-ducks.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "162202188",
+    "zip": "Lotus-Duck-Seamless-Pattern-162202188.zip",
+    "file": "single.jpeg"
+   }
+  },
+  {
+   "id": "poppy-meadow",
+   "name": "Poppy Meadow",
+   "category": "Florals",
+   "preview": "/readymade/poppy-meadow.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "162284361",
+    "zip": "Pink-Poppy-Meadow-Seamless-Pattern-162284361.zip",
+    "file": "single.jpeg"
+   }
+  },
+  {
+   "id": "strawberry-plaid",
+   "name": "Strawberry Plaid",
+   "category": "Coquette",
+   "preview": "/readymade/strawberry-plaid.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "162280391",
+    "zip": "Pink-Red-Plaid-Seamless-Pattern-162280391.zip",
+    "file": "single.jpeg"
+   }
+  },
+  {
+   "id": "watercolor-rainbow-stripes",
+   "name": "Watercolor Rainbow Stripes",
+   "category": "Retro",
+   "preview": "/readymade/watercolor-rainbow-stripes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "161971557",
+    "zip": "Rainbow-Stripes-Seamless-Pattern-161971557.zip",
+    "file": "Watercolor_Rainbow_Stripes_12x12in_300dpi.jpg"
+   }
+  },
+  {
+   "id": "cream-sprinkles",
+   "name": "Cream Sprinkles",
+   "category": "Sweet",
+   "preview": "/readymade/cream-sprinkles.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "9593322",
+    "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
+    "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (1).jpg"
+   }
+  },
+  {
+   "id": "sky-sprinkles",
+   "name": "Sky Sprinkles",
+   "category": "Sweet",
+   "preview": "/readymade/sky-sprinkles.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "9593322",
+    "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
+    "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (4).jpg"
+   }
+  },
+  {
+   "id": "pink-sprinkles",
+   "name": "Pink Sprinkles",
+   "category": "Sweet",
+   "preview": "/readymade/pink-sprinkles.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "9593322",
+    "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
+    "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (5).jpg"
+   }
+  },
+  {
+   "id": "lilac-sprinkles",
+   "name": "Lilac Sprinkles",
+   "category": "Sweet",
+   "preview": "/readymade/lilac-sprinkles.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "9593322",
+    "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
+    "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (6).jpg"
+   }
+  },
+  {
+   "id": "tulip-bloom",
+   "name": "Tulip Bloom",
+   "category": "Florals",
+   "preview": "/readymade/tulip-bloom.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "162530609",
+    "zip": "Tulip-Floral-Seamless-Pattern-162530609.zip",
+    "file": "single.jpeg"
+   }
+  },
+  {
+   "id": "blue-toile",
+   "name": "Blue Toile",
+   "category": "Florals",
+   "preview": "/readymade/blue-toile.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155772827",
+    "zip": "Vintage-Toile-de-Jouy-Seamless-155772827.zip",
+    "file": "Vintage-toile-floral-seamless-pattern.jpg"
+   }
+  }
+ ]
+}

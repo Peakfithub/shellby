@@ -216,3 +216,39 @@ input[type="color"] { width: 48px; height: 44px; border: 1.5px solid #C9C7BE; bo
 .faq-nav a:hover { border-color: var(--ink); }
 .faq-group { scroll-margin-top: 16px; }
 .faq-page .faq-contact { margin-top: 40px; }
+
+/* ---------- Ready-made cases (cases.html) ---------- */
+.rm-page { padding: 24px 20px 60px; }
+.rm-page h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 5vw, 48px); margin: 12px 0 6px; }
+.rm-intro { color: var(--muted); max-width: 620px; margin: 0 0 20px; }
+.rm-chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 18px; scrollbar-width: none; }
+.rm-chips button { flex: none; border: 1.5px solid var(--ink); background: transparent; border-radius: 999px; padding: 8px 16px; font: 600 14px Inter, sans-serif; cursor: pointer; color: var(--ink); }
+.rm-chips button[aria-selected="true"] { background: var(--ink); color: var(--ground); }
+.rm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px 18px; }
+.rm-card { background: none; border: 0; padding: 0; cursor: pointer; text-align: left; font: inherit; color: var(--ink); }
+.rm-thumb, .rm-phone { position: relative; display: block; aspect-ratio: 1 / 2; border-radius: 22px; overflow: hidden; border: 3px solid var(--ink); background: #ddd; }
+.rm-thumb img, .rm-phone img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s; }
+.rm-card:hover .rm-thumb img, .rm-card:focus-visible .rm-thumb img { transform: scale(1.04); }
+.rm-cam { position: absolute; top: 5%; left: 7%; width: 34%; aspect-ratio: 1; border-radius: 18%; background: rgba(18,18,18,.88); }
+.rm-name { display: block; margin-top: 8px; font-weight: 600; font-size: 15px; }
+.rm-dialog { border: 0; border-radius: 22px; padding: 0; width: min(760px, 94vw); max-height: 92vh; background: var(--ground); color: var(--ink); }
+.rm-dialog::backdrop { background: rgba(18,18,18,.55); }
+.rm-close-form { position: absolute; right: 10px; top: 8px; margin: 0; }
+.rm-x { border: 0; background: none; font-size: 32px; line-height: 1; cursor: pointer; color: var(--ink); }
+.rm-detail { display: grid; grid-template-columns: 220px 1fr; gap: 28px; padding: 30px; }
+.rm-buy h2 { font-family: 'Space Grotesk', sans-serif; font-size: 28px; margin: 0 0 14px; }
+.rm-cat { margin: 0; color: var(--muted); font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.rm-buy label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 12px; }
+.rm-buy select, .rm-buy input { display: block; width: 100%; margin-top: 4px; min-height: 44px; border: 1.5px solid var(--ink); border-radius: 12px; padding: 0 12px; font: 16px Inter, sans-serif; background: #fff; }
+.rm-buy input { width: 90px; }
+.rm-total { font-size: 18px; margin: 6px 0 14px; } .rm-total span { color: var(--muted); font-size: 14px; }
+.rm-go { width: 100%; }
+.rm-fine { font-size: 13px; color: var(--muted); margin-top: 14px; }
+@media (max-width: 620px) {
+  .rm-grid { grid-template-columns: repeat(2, 1fr); gap: 18px 14px; }
+  .rm-detail { grid-template-columns: 1fr; padding: 24px 18px; gap: 18px; }
+  .rm-phone { width: 140px; margin: 0 auto; }
+}
+.rm-home { grid-template-columns: repeat(6, 1fr); }
+a.rm-card { text-decoration: none; }
+@media (max-width: 860px) { .rm-home { grid-template-columns: repeat(3, 1fr); } }
