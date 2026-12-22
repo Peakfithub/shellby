@@ -287,3 +287,13 @@ a.rm-card { text-decoration: none; }
 .pdp-foot{padding:24px 0 40px;color:#4A4A45;font-size:14px;border-top:1px solid #e3e1d8}
 .pdp-foot a{color:inherit}
 @media (max-width:820px){.pdp-grid{grid-template-columns:1fr;gap:20px}.pdp-more{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* ---------- Shipping page ---------- */
+.ship-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 24px}
+.ship-card{background:#121212;color:#F5F4EF;border-radius:18px;padding:18px 16px;display:flex;flex-direction:column;gap:6px}
+.ship-card strong{font-family:'Space Grotesk',sans-serif;font-size:30px;color:#FFC72C;line-height:1}
+.ship-card span{font-size:14px;line-height:1.4}
+.ship-table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:15px}
+.ship-table th,.ship-table td{text-align:left;padding:10px 12px;border-bottom:1px solid #e3e1d8;vertical-align:top}
+.ship-table th{font-family:'Space Grotesk',sans-serif;background:#efede5}
+@media (max-width:700px){.ship-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.ship-table{font-size:14px}}
