@@ -2,6 +2,747 @@
  "note": "Ready-made cases from Creative Fabrica (Full POD). Sold only as finished cases, not in the design picker. Print files live on the server in data/readymade/<id>.jpg (not in git). Remove all of these if the Creative Fabrica subscription ends.",
  "designs": [
   {
+   "id": "midnight-rodeo",
+   "name": "Midnight Rodeo",
+   "category": "Cowboy",
+   "preview": "/readymade/midnight-rodeo.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "164451151",
+    "zip_base": "western-cowboy-patterns",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "boots-horseshoes",
+   "name": "Boots & Horseshoes",
+   "category": "Cowboy",
+   "preview": "/readymade/boots-horseshoes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "164451151",
+    "zip_base": "western-cowboy-patterns",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "lasso-sky",
+   "name": "Lasso Sky",
+   "category": "Cowboy",
+   "preview": "/readymade/lasso-sky.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "164451151",
+    "zip_base": "western-cowboy-patterns",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "desert-stetson",
+   "name": "Desert Stetson",
+   "category": "Cowboy",
+   "preview": "/readymade/desert-stetson.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "98748719",
+    "zip_base": "cowboy-hat-seamless-pattern",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "wildflower-hat-band",
+   "name": "Wildflower Hat Band",
+   "category": "Cowboy",
+   "preview": "/readymade/wildflower-hat-band.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "98748719",
+    "zip_base": "cowboy-hat-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "high-plains-hat",
+   "name": "High Plains Hat",
+   "category": "Cowboy",
+   "preview": "/readymade/high-plains-hat.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "98748719",
+    "zip_base": "cowboy-hat-seamless-pattern",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "barnyard-mustangs",
+   "name": "Barnyard Mustangs",
+   "category": "Cowboy",
+   "preview": "/readymade/barnyard-mustangs.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "130011890",
+    "zip_base": "rustic-watercolor-horse-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "saguaro-sunset",
+   "name": "Saguaro Sunset",
+   "category": "Cowboy",
+   "preview": "/readymade/saguaro-sunset.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "139813225",
+    "zip_base": "wild-west-western-seamless-background",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "red-lantern-night",
+   "name": "Red Lantern Night",
+   "category": "Lunar New Year",
+   "preview": "/readymade/red-lantern-night.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165861545",
+    "zip_base": "firecracker-lunar-new-year-patterns",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "jade-firecracker",
+   "name": "Jade Firecracker",
+   "category": "Lunar New Year",
+   "preview": "/readymade/jade-firecracker.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165861545",
+    "zip_base": "firecracker-lunar-new-year-patterns",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "golden-coin-clouds",
+   "name": "Golden Coin Clouds",
+   "category": "Lunar New Year",
+   "preview": "/readymade/golden-coin-clouds.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165861545",
+    "zip_base": "firecracker-lunar-new-year-patterns",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "lucky-mint-sparks",
+   "name": "Lucky Mint Sparks",
+   "category": "Lunar New Year",
+   "preview": "/readymade/lucky-mint-sparks.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165861545",
+    "zip_base": "firecracker-lunar-new-year-patterns",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "emerald-fortune",
+   "name": "Emerald Fortune",
+   "category": "Lunar New Year",
+   "preview": "/readymade/emerald-fortune.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165796221",
+    "zip_base": "jade-gold-lunar-new-year",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "blossom-knot-mint",
+   "name": "Blossom Knot Mint",
+   "category": "Lunar New Year",
+   "preview": "/readymade/blossom-knot-mint.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165796221",
+    "zip_base": "jade-gold-lunar-new-year",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "tangerine-wishes",
+   "name": "Tangerine Wishes",
+   "category": "Lunar New Year",
+   "preview": "/readymade/tangerine-wishes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165796221",
+    "zip_base": "jade-gold-lunar-new-year",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "plum-fan-velvet",
+   "name": "Plum Fan Velvet",
+   "category": "Lunar New Year",
+   "preview": "/readymade/plum-fan-velvet.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165839535",
+    "zip_base": "plum-blossom-fan-lunar-new",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "teal-fan-lanterns",
+   "name": "Teal Fan Lanterns",
+   "category": "Lunar New Year",
+   "preview": "/readymade/teal-fan-lanterns.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165839535",
+    "zip_base": "plum-blossom-fan-lunar-new",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "pink-plum-fortune",
+   "name": "Pink Plum Fortune",
+   "category": "Lunar New Year",
+   "preview": "/readymade/pink-plum-fortune.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165839535",
+    "zip_base": "plum-blossom-fan-lunar-new",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "gilded-fleur",
+   "name": "Gilded Fleur",
+   "category": "Mardi Gras",
+   "preview": "/readymade/gilded-fleur.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143324640",
+    "zip_base": "mardi-gras-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "carnival-harlequin",
+   "name": "Carnival Harlequin",
+   "category": "Mardi Gras",
+   "preview": "/readymade/carnival-harlequin.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143324640",
+    "zip_base": "mardi-gras-seamless-pattern-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "golden-harlequin",
+   "name": "Golden Harlequin",
+   "category": "Mardi Gras",
+   "preview": "/readymade/golden-harlequin.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143324640",
+    "zip_base": "mardi-gras-seamless-pattern-bundle",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "royal-damask-night",
+   "name": "Royal Damask Night",
+   "category": "Mardi Gras",
+   "preview": "/readymade/royal-damask-night.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143324640",
+    "zip_base": "mardi-gras-seamless-pattern-bundle",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "masquerade-beads",
+   "name": "Masquerade Beads",
+   "category": "Mardi Gras",
+   "preview": "/readymade/masquerade-beads.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "144111992",
+    "zip_base": "pastel-mardi-gras-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "parade-confetti",
+   "name": "Parade Confetti",
+   "category": "Mardi Gras",
+   "preview": "/readymade/parade-confetti.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "144111992",
+    "zip_base": "pastel-mardi-gras-seamless-pattern",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "pot-of-gold-groove",
+   "name": "Pot of Gold Groove",
+   "category": "St. Patrick's",
+   "preview": "/readymade/pot-of-gold-groove.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "55948133",
+    "zip_base": "retro-st-patricks-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "lucky-bow-coquette",
+   "name": "Lucky Bow Coquette",
+   "category": "St. Patrick's",
+   "preview": "/readymade/lucky-bow-coquette.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "142934658",
+    "zip_base": "st-patricks-coquette-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "clover-bows",
+   "name": "Clover & Bows",
+   "category": "St. Patrick's",
+   "preview": "/readymade/clover-bows.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "144005055",
+    "zip_base": "st-patricks-day-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "shamrock-gold-coins",
+   "name": "Shamrock Gold Coins",
+   "category": "St. Patrick's",
+   "preview": "/readymade/shamrock-gold-coins.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "144005055",
+    "zip_base": "st-patricks-day-seamless-pattern",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "mint-clover-medallion",
+   "name": "Mint Clover Medallion",
+   "category": "St. Patrick's",
+   "preview": "/readymade/mint-clover-medallion.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "144005055",
+    "zip_base": "st-patricks-day-seamless-pattern",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "shamrock-ribbon-stripe",
+   "name": "Shamrock Ribbon Stripe",
+   "category": "St. Patrick's",
+   "preview": "/readymade/shamrock-ribbon-stripe.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165574903",
+    "zip_base": "watercolor-st-patricks-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "kitty-paw-party",
+   "name": "Kitty Paw Party",
+   "category": "Cats",
+   "preview": "/readymade/kitty-paw-party.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163368409",
+    "zip_base": "cute-cats-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "tabby-tangerine",
+   "name": "Tabby Tangerine",
+   "category": "Cats",
+   "preview": "/readymade/tabby-tangerine.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163368409",
+    "zip_base": "cute-cats-seamless-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "sweater-weather-cats",
+   "name": "Sweater Weather Cats",
+   "category": "Cats",
+   "preview": "/readymade/sweater-weather-cats.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163368409",
+    "zip_base": "cute-cats-seamless-pattern-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "curious-kittens",
+   "name": "Curious Kittens",
+   "category": "Cats",
+   "preview": "/readymade/curious-kittens.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163368409",
+    "zip_base": "cute-cats-seamless-pattern-bundle",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "cat-nap-pile",
+   "name": "Cat Nap Pile",
+   "category": "Cats",
+   "preview": "/readymade/cat-nap-pile.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163368409",
+    "zip_base": "cute-cats-seamless-pattern-bundle",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "playful-black-cats",
+   "name": "Playful Black Cats",
+   "category": "Cats",
+   "preview": "/readymade/playful-black-cats.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "96436120",
+    "zip_base": "cute-black-cats-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "puppy-pack",
+   "name": "Puppy Pack",
+   "category": "Dogs",
+   "preview": "/readymade/puppy-pack.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "96280480",
+    "zip_base": "cartoon-dogs-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "doggy-daydream-navy",
+   "name": "Doggy Daydream Navy",
+   "category": "Dogs",
+   "preview": "/readymade/doggy-daydream-navy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160783743",
+    "zip_base": "dogs-seamless-pattern-3-colorways",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "doggy-daydream-noir",
+   "name": "Doggy Daydream Noir",
+   "category": "Dogs",
+   "preview": "/readymade/doggy-daydream-noir.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160783743",
+    "zip_base": "dogs-seamless-pattern-3-colorways",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "doggy-daydream-cream",
+   "name": "Doggy Daydream Cream",
+   "category": "Dogs",
+   "preview": "/readymade/doggy-daydream-cream.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160783743",
+    "zip_base": "dogs-seamless-pattern-3-colorways",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "watercolor-pups",
+   "name": "Watercolor Pups",
+   "category": "Dogs",
+   "preview": "/readymade/watercolor-pups.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "27174129",
+    "zip_base": "watercolor-dogs-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "berry-scatter",
+   "name": "Berry Scatter",
+   "category": "Strawberry",
+   "preview": "/readymade/berry-scatter.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "8147519",
+    "zip_base": "colorful-strawberry-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "strawberry-blush",
+   "name": "Strawberry Blush",
+   "category": "Strawberry",
+   "preview": "/readymade/strawberry-blush.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "92113592",
+    "zip_base": "coquette-strawberry-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "strawberry-milk",
+   "name": "Strawberry Milk",
+   "category": "Strawberry",
+   "preview": "/readymade/strawberry-milk.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "92113592",
+    "zip_base": "coquette-strawberry-seamless-pattern",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "folk-berry-damask",
+   "name": "Folk Berry Damask",
+   "category": "Strawberry",
+   "preview": "/readymade/folk-berry-damask.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "164943956",
+    "zip_base": "folk-art-strawberry-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "little-sea-siren",
+   "name": "Little Sea Siren",
+   "category": "Mermaid",
+   "preview": "/readymade/little-sea-siren.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156496601",
+    "zip_base": "pastel-mermaid-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "starfish-pearls",
+   "name": "Starfish Pearls",
+   "category": "Mermaid",
+   "preview": "/readymade/starfish-pearls.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156496601",
+    "zip_base": "pastel-mermaid-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "pastel-tide",
+   "name": "Pastel Tide",
+   "category": "Mermaid",
+   "preview": "/readymade/pastel-tide.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156496601",
+    "zip_base": "pastel-mermaid-seamless-pattern",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "mermaid-kelp",
+   "name": "Mermaid Kelp",
+   "category": "Mermaid",
+   "preview": "/readymade/mermaid-kelp.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156496601",
+    "zip_base": "pastel-mermaid-seamless-pattern",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "atomic-halfmoons",
+   "name": "Atomic Halfmoons",
+   "category": "Mid-Century",
+   "preview": "/readymade/atomic-halfmoons.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "95353798",
+    "zip_base": "chaotic-mid-century-modern-set",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "sunset-halfmoons",
+   "name": "Sunset Halfmoons",
+   "category": "Mid-Century",
+   "preview": "/readymade/sunset-halfmoons.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "95353798",
+    "zip_base": "chaotic-mid-century-modern-set",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "olive-halfmoons",
+   "name": "Olive Halfmoons",
+   "category": "Mid-Century",
+   "preview": "/readymade/olive-halfmoons.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "95353798",
+    "zip_base": "chaotic-mid-century-modern-set",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "retro-lounge-halfmoons",
+   "name": "Retro Lounge Halfmoons",
+   "category": "Mid-Century",
+   "preview": "/readymade/retro-lounge-halfmoons.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "95353798",
+    "zip_base": "chaotic-mid-century-modern-set",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "boho-evil-eye",
+   "name": "Boho Evil Eye",
+   "category": "Evil Eye",
+   "preview": "/readymade/boho-evil-eye.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "119051162",
+    "zip_base": "boho-evil-eye-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "cobalt-nazar",
+   "name": "Cobalt Nazar",
+   "category": "Evil Eye",
+   "preview": "/readymade/cobalt-nazar.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163521181",
+    "zip_base": "evil-eye-seamless-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "sunflower-morning",
+   "name": "Sunflower Morning",
+   "category": "Sunflowers",
+   "preview": "/readymade/sunflower-morning.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163651963",
+    "zip_base": "watercolor-sunflower-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "sage-sunflower",
+   "name": "Sage Sunflower",
+   "category": "Sunflowers",
+   "preview": "/readymade/sage-sunflower.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163651963",
+    "zip_base": "watercolor-sunflower-seamless-pattern",
+    "image_no": 6
+   }
+  },
+  {
    "id": "tackle-trout",
    "name": "Tackle & Trout",
    "category": "Fishing",
