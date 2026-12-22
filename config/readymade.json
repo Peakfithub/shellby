@@ -2,6 +2,682 @@
  "note": "Ready-made cases from Creative Fabrica (Full POD). Sold only as finished cases, not in the design picker. Print files live on the server in data/readymade/<id>.jpg (not in git). Remove all of these if the Creative Fabrica subscription ends.",
  "designs": [
   {
+   "id": "cocoa-heart-swirl",
+   "name": "Cocoa Heart Swirl",
+   "category": "Valentine's",
+   "preview": "/readymade/cocoa-heart-swirl.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "98193433",
+    "zip_base": "brown-cozy-hearts-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "chocolate-love-notes",
+   "name": "Chocolate Love Notes",
+   "category": "Valentine's",
+   "preview": "/readymade/chocolate-love-notes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "98193433",
+    "zip_base": "brown-cozy-hearts-seamless-pattern",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "blush-heart-lattice",
+   "name": "Blush Heart Lattice",
+   "category": "Valentine's",
+   "preview": "/readymade/blush-heart-lattice.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "141727138",
+    "zip_base": "cute-valentine-hearts-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "midnight-heart-lattice",
+   "name": "Midnight Heart Lattice",
+   "category": "Valentine's",
+   "preview": "/readymade/midnight-heart-lattice.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "141727138",
+    "zip_base": "cute-valentine-hearts-seamless-pattern",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "mint-heart-rows",
+   "name": "Mint Heart Rows",
+   "category": "Valentine's",
+   "preview": "/readymade/mint-heart-rows.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160720161",
+    "zip_base": "pastel-floral-hearts-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "seafoam-heart-damask",
+   "name": "Seafoam Heart Damask",
+   "category": "Valentine's",
+   "preview": "/readymade/seafoam-heart-damask.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160720161",
+    "zip_base": "pastel-floral-hearts-seamless-pattern",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "navy-medallion",
+   "name": "Navy Medallion",
+   "category": "Mandala",
+   "preview": "/readymade/navy-medallion.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "913783",
+    "zip_base": "beautiful-mandala-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "rose-cobalt-kaleidoscope",
+   "name": "Rose Cobalt Kaleidoscope",
+   "category": "Mandala",
+   "preview": "/readymade/rose-cobalt-kaleidoscope.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "6946791",
+    "zip_base": "colorful-boho-mandala-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "gilded-mandala-night",
+   "name": "Gilded Mandala Night",
+   "category": "Mandala",
+   "preview": "/readymade/gilded-mandala-night.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "49826972",
+    "zip_base": "luxury-mandala-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "gold-lace-mandala",
+   "name": "Gold Lace Mandala",
+   "category": "Mandala",
+   "preview": "/readymade/gold-lace-mandala.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "49826972",
+    "zip_base": "luxury-mandala-seamless-pattern",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "monstera-medallion",
+   "name": "Monstera Medallion",
+   "category": "Mandala",
+   "preview": "/readymade/monstera-medallion.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165079533",
+    "zip_base": "monstera-mandala-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "citrine-tile-medallion",
+   "name": "Citrine Tile Medallion",
+   "category": "Mandala",
+   "preview": "/readymade/citrine-tile-medallion.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160720161",
+    "zip_base": "pastel-floral-hearts-seamless-pattern",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "scarf-season-penguins",
+   "name": "Scarf Season Penguins",
+   "category": "Penguins",
+   "preview": "/readymade/scarf-season-penguins.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "21307706",
+    "zip_base": "cute-penguin-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "lavender-penguin-party",
+   "name": "Lavender Penguin Party",
+   "category": "Penguins",
+   "preview": "/readymade/lavender-penguin-party.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "81165308",
+    "zip_base": "pastel-penguin-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "pink-whale-island",
+   "name": "Pink Whale Island",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/pink-whale-island.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "2029476",
+    "zip_base": "cute-colorful-whale-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "moonlit-whales",
+   "name": "Moonlit Whales",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/moonlit-whales.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "5104830",
+    "zip_base": "magical-whale-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "little-whale-parade",
+   "name": "Little Whale Parade",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/little-whale-parade.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163317925",
+    "zip_base": "whale-ocean-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "night-swim-whales",
+   "name": "Night Swim Whales",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/night-swim-whales.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163317925",
+    "zip_base": "whale-ocean-seamless-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "coral-whale-parade",
+   "name": "Coral Whale Parade",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/coral-whale-parade.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163317925",
+    "zip_base": "whale-ocean-seamless-pattern-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "ocean-ribbon-waves",
+   "name": "Ocean Ribbon Waves",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/ocean-ribbon-waves.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163317925",
+    "zip_base": "whale-ocean-seamless-pattern-bundle",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "blue-seigaiha-rings",
+   "name": "Blue Seigaiha Rings",
+   "category": "Japanese Waves",
+   "preview": "/readymade/blue-seigaiha-rings.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163317925",
+    "zip_base": "whale-ocean-seamless-pattern-bundle",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "woodland-pals-sketch",
+   "name": "Woodland Pals Sketch",
+   "category": "Cute Animals",
+   "preview": "/readymade/woodland-pals-sketch.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "69580068",
+    "zip_base": "cute-woodland-animals-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "fox-mushroom-forest",
+   "name": "Fox Mushroom Forest",
+   "category": "Cute Animals",
+   "preview": "/readymade/fox-mushroom-forest.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "158025734",
+    "zip_base": "woodland-fox-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "sakura-surf",
+   "name": "Sakura Surf",
+   "category": "Japanese Waves",
+   "preview": "/readymade/sakura-surf.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143855319",
+    "zip_base": "japanese-sakura-wave-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "great-wave-blossoms",
+   "name": "Great Wave Blossoms",
+   "category": "Japanese Waves",
+   "preview": "/readymade/great-wave-blossoms.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143855319",
+    "zip_base": "japanese-sakura-wave-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "cherry-branch-swell",
+   "name": "Cherry Branch Swell",
+   "category": "Japanese Waves",
+   "preview": "/readymade/cherry-branch-swell.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143855319",
+    "zip_base": "japanese-sakura-wave-pattern-bundle",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "lavender-sakura-tide",
+   "name": "Lavender Sakura Tide",
+   "category": "Japanese Waves",
+   "preview": "/readymade/lavender-sakura-tide.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143855319",
+    "zip_base": "japanese-sakura-wave-pattern-bundle",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "navy-gold-seigaiha",
+   "name": "Navy Gold Seigaiha",
+   "category": "Japanese Waves",
+   "preview": "/readymade/navy-gold-seigaiha.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163417907",
+    "zip_base": "navy-and-gold-seigaiha-wave",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "lemon-pop-check",
+   "name": "Lemon Pop Check",
+   "category": "Lemons",
+   "preview": "/readymade/lemon-pop-check.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "97984021",
+    "zip_base": "lemon-seamless-pattern-purple-background",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "lilac-lemon-picnic",
+   "name": "Lilac Lemon Picnic",
+   "category": "Lemons",
+   "preview": "/readymade/lilac-lemon-picnic.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "97984021",
+    "zip_base": "lemon-seamless-pattern-purple-background",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "lemon-grove-watercolor",
+   "name": "Lemon Grove Watercolor",
+   "category": "Lemons",
+   "preview": "/readymade/lemon-grove-watercolor.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "148092521",
+    "zip_base": "watercolor-summer-lemon-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "hot-pink-plaid",
+   "name": "Hot Pink Plaid",
+   "category": "Gingham",
+   "preview": "/readymade/hot-pink-plaid.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156527773",
+    "zip_base": "pink-gingham-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "peony-gingham",
+   "name": "Peony Gingham",
+   "category": "Gingham",
+   "preview": "/readymade/peony-gingham.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156527773",
+    "zip_base": "pink-gingham-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "rose-brushstroke-check",
+   "name": "Rose Brushstroke Check",
+   "category": "Gingham",
+   "preview": "/readymade/rose-brushstroke-check.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156527773",
+    "zip_base": "pink-gingham-seamless-pattern",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "sage-picnic-check",
+   "name": "Sage Picnic Check",
+   "category": "Gingham",
+   "preview": "/readymade/sage-picnic-check.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "166111013",
+    "zip_base": "sage-gingham-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "sunny-daisy-check",
+   "name": "Sunny Daisy Check",
+   "category": "Gingham",
+   "preview": "/readymade/sunny-daisy-check.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "158502234",
+    "zip_base": "yellow-daisy-gingham-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "daisy-field-gold",
+   "name": "Daisy Field Gold",
+   "category": "Gingham",
+   "preview": "/readymade/daisy-field-gold.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "158502234",
+    "zip_base": "yellow-daisy-gingham-seamless-pattern",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "butter-daisy-gingham",
+   "name": "Butter Daisy Gingham",
+   "category": "Gingham",
+   "preview": "/readymade/butter-daisy-gingham.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "158502234",
+    "zip_base": "yellow-daisy-gingham-seamless-pattern",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "gold-vein-marble",
+   "name": "Gold Vein Marble",
+   "category": "Marble",
+   "preview": "/readymade/gold-vein-marble.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94384021",
+    "zip_base": "marble-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "cotton-candy-marble",
+   "name": "Cotton Candy Marble",
+   "category": "Marble",
+   "preview": "/readymade/cotton-candy-marble.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94385413",
+    "zip_base": "pastel-marble-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "neon-swirl-marble",
+   "name": "Neon Swirl Marble",
+   "category": "Marble",
+   "preview": "/readymade/neon-swirl-marble.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94386257",
+    "zip_base": "rainbow-marble-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "blue-rose-garden",
+   "name": "Blue Rose Garden",
+   "category": "Florals",
+   "preview": "/readymade/blue-rose-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "8854837",
+    "zip_base": "sapphire-lemon-seamless-pattern",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "teal-rose-garden",
+   "name": "Teal Rose Garden",
+   "category": "Florals",
+   "preview": "/readymade/teal-rose-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "8854837",
+    "zip_base": "sapphire-lemon-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "violet-meadow-splash",
+   "name": "Violet Meadow Splash",
+   "category": "Wildflowers",
+   "preview": "/readymade/violet-meadow-splash.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "142393561",
+    "zip_base": "wildflower-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "lilac-pansy-field",
+   "name": "Lilac Pansy Field",
+   "category": "Wildflowers",
+   "preview": "/readymade/lilac-pansy-field.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "142393561",
+    "zip_base": "wildflower-seamless-pattern-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "pansy-bouquet",
+   "name": "Pansy Bouquet",
+   "category": "Wildflowers",
+   "preview": "/readymade/pansy-bouquet.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "142393561",
+    "zip_base": "wildflower-seamless-pattern-bundle",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "midnight-meadow",
+   "name": "Midnight Meadow",
+   "category": "Wildflowers",
+   "preview": "/readymade/midnight-meadow.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149936800",
+    "zip_base": "wildflower-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "moonflower-noir",
+   "name": "Moonflower Noir",
+   "category": "Wildflowers",
+   "preview": "/readymade/moonflower-noir.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149936800",
+    "zip_base": "wildflower-seamless-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "poppy-meadow-cream",
+   "name": "Poppy Meadow Cream",
+   "category": "Wildflowers",
+   "preview": "/readymade/poppy-meadow-cream.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149936800",
+    "zip_base": "wildflower-seamless-pattern-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "peach-blossom-breeze",
+   "name": "Peach Blossom Breeze",
+   "category": "Wildflowers",
+   "preview": "/readymade/peach-blossom-breeze.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "149936800",
+    "zip_base": "wildflower-seamless-pattern-bundle",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "cocoa-blossom-scatter",
+   "name": "Cocoa Blossom Scatter",
+   "category": "Wildflowers",
+   "preview": "/readymade/cocoa-blossom-scatter.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160720161",
+    "zip_base": "pastel-floral-hearts-seamless-pattern",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "sage-vine-damask",
+   "name": "Sage Vine Damask",
+   "category": "Florals",
+   "preview": "/readymade/sage-vine-damask.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160720161",
+    "zip_base": "pastel-floral-hearts-seamless-pattern",
+    "image_no": 6
+   }
+  },
+  {
    "id": "midnight-rodeo",
    "name": "Midnight Rodeo",
    "category": "Cowboy",
