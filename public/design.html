@@ -7,7 +7,7 @@
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Great+Vibes&family=Allura&family=Parisienne&family=Pacifico&family=Sacramento&family=Alex+Brush&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -73,6 +73,17 @@
         <label for="text">Add text (optional)</label>
         <div class="row">
           <input type="text" id="text" maxlength="24" placeholder="e.g. a name" style="flex:1 1 200px">
+          <label class="row" style="gap:8px;font-size:14px">Style
+            <select id="textFont" aria-label="Text style">
+              <option value="Space Grotesk">Bold classic</option>
+              <option value="Great Vibes">Elegant script</option>
+              <option value="Allura">Fine calligraphy</option>
+              <option value="Parisienne">Parisian script</option>
+              <option value="Alex Brush">Brush script</option>
+              <option value="Sacramento">Thin handwriting</option>
+              <option value="Dancing Script">Playful script</option>
+              <option value="Pacifico">Retro script</option>
+            </select></label>
           <label class="row" style="gap:8px;font-size:14px">Color <input type="color" id="textColor" value="#121212"></label>
         </div>
       </div>

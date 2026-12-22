@@ -12,7 +12,7 @@
     products: [], currency: 'usd', product: null,
     img: null, imgName: '', libraryId: '',
     zoom: 1, rot: 0, offX: 0, offY: 0,   // offsets in preview pixels from the center
-    bg: '#ffffff', text: '', textColor: '#121212',
+    bg: '#ffffff', text: '', textColor: '#121212', textFont: 'Space Grotesk',
   };
 
   const money = (cents) => new Intl.NumberFormat(undefined, { style: 'currency', currency: state.currency.toUpperCase() }).format(cents / 100);
@@ -120,8 +120,12 @@
     }
 
     if (state.text) {
-      const size = Math.round(W * 0.085);
-      c.font = `700 ${size}px "Space Grotesk", Inter, sans-serif`;
+      // Script faces have small letters, so they are drawn larger to look the same height.
+      const scale = { 'Space Grotesk': 1, 'Great Vibes': 1.55, 'Allura': 1.6, 'Parisienne': 1.3, 'Alex Brush': 1.5,
+        'Sacramento': 1.7, 'Dancing Script': 1.35, 'Pacifico': 1.1 }[state.textFont] || 1;
+      const size = Math.round(W * 0.085 * scale);
+      const weight = state.textFont === 'Space Grotesk' ? 700 : (state.textFont === 'Dancing Script' ? 600 : 400);
+      c.font = `${weight} ${size}px "${state.textFont}", "Space Grotesk", Inter, sans-serif`;
       c.textAlign = 'center';
       c.textBaseline = 'middle';
       c.fillStyle = state.textColor;
@@ -233,7 +237,12 @@
       usePicture(img, d.name, d.id);
       $('file').value = '';
       [...$('libGrid').children].forEach((x) => x.setAttribute && x.setAttribute('aria-pressed', String(x.dataset.id === d.id)));
-      note.textContent = `Selected: ${d.name}. Add your name or text below to make it yours.`;
+      if (d.text_font) setFont(d.text_font);
+      if (d.text_color) { state.textColor = d.text_color; $('textColor').value = d.text_color; draw(); }
+      note.textContent = d.named
+        ? `Selected: ${d.name}. Your name is already on it. Pick a different name design, or choose "Add Your Name" to type any name.`
+        : (d.text_font ? `Selected: ${d.name}. Type your name below. We picked a matching style and color, and you can change them.`
+          : `Selected: ${d.name}. Add your name or text below to make it yours.`);
     };
     img.onerror = () => { note.textContent = 'That design could not be loaded. Please try another.'; };
     img.src = d.image;
@@ -309,6 +318,13 @@
   $('bg').addEventListener('input', (e) => { state.bg = e.target.value; draw(); });
   $('text').addEventListener('input', (e) => { state.text = e.target.value; draw(); });
   $('textColor').addEventListener('input', (e) => { state.textColor = e.target.value; draw(); });
+  // Load a script font before drawing with it, so the preview and the print file both use it.
+  function setFont(f) {
+    state.textFont = f; $('textFont').value = f;
+    const w = f === 'Space Grotesk' ? 700 : (f === 'Dancing Script' ? 600 : 400);
+    (document.fonts ? document.fonts.load(`${w} 80px "${f}"`) : Promise.resolve()).then(draw, draw);
+  }
+  $('textFont').addEventListener('change', (e) => setFont(e.target.value));
   $('model').addEventListener('change', (e) => chooseProduct(e.target.value));
   $('style').addEventListener('change', () => fillModels());
   $('qty').addEventListener('input', updateTotal);

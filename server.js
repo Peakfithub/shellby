@@ -248,6 +248,7 @@ function findLibraryDesign(id) { return loadLibrary().find((d) => d.id === id) |
 app.get('/api/library', (req, res) => {
   const designs = loadLibrary().filter(libraryReady).map((d) => ({
     id: d.id, name: d.name, category: d.category, kind: d.kind, image: d.image, thumb: d.thumb,
+    ...(d.text_color ? { text_color: d.text_color } : {}), ...(d.text_font ? { text_font: d.text_font } : {}), ...(d.named ? { named: d.named } : {}),
   }));
   res.set('Cache-Control', 'public, max-age=300').json({ designs });
 });
