@@ -1,0 +1,7 @@
+// Run on the cPanel File Manager upload page for /home/rvspalsh/shellby-app/data/readymade
+// (…/frontend/jupiter/filemanager/upload-ajax.html?dir=%2Fhome%2Frvspalsh%2Fshellby-app%2Fdata%2Freadymade).
+// Adds an <input aria-label="Claude bulk upload">; give it files with file_upload (≤3.7 MB per call),
+// then read window.__upResult. Also pulls the latest code from GitHub (Update from Remote).
+const i=document.createElement('input'); i.type='file'; i.multiple=true; i.setAttribute('aria-label','Claude bulk upload'); i.style.cssText='display:block;margin:20px'; document.body.prepend(i); window.__upResult='idle';
+i.addEventListener('change', async()=>{ window.__upResult='uploading'; const base=location.pathname.split('/frontend')[0]; const fd=new FormData(); fd.append('dir','/home/rvspalsh/shellby-app/data/readymade'); fd.append('overwrite','1'); [...i.files].forEach((f,k)=>fd.append('file-'+(k+1),f,f.name)); const r=await fetch(base+'/execute/Fileman/upload_files',{method:'POST',body:fd}).then(r=>r.json()); window.__upResult=JSON.stringify({status:r.status,errors:r.errors,n:r.data&&r.data.succeeded,failed:r.data&&r.data.failed}); });
+const base=location.pathname.split('/frontend')[0]; const r=await fetch(base+'/execute/VersionControl/update?repository_root=/home/rvspalsh/shellby-app&branch=main').then(r=>r.json()); r.status+' '+(r.data&&r.data.last_update&&r.data.last_update.identifier)

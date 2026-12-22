@@ -1,0 +1,40 @@
+# Daily ready-made batch: playbook
+
+Goal: add about **50 new ready-made case designs a day** to shellby.shop/cases.html. Each one is a
+seamless pattern from Creative Fabrica (owner's All Access yearly subscription, **Full POD only**).
+
+## Rules (do not skip)
+- Download only products whose page says **"Commercial & Full POD usage allowed"**. `find_main_download.js`
+  returns `NOPOD` otherwise. Never click when it does.
+- Never put these designs in the "Choose a design" picker (licence forbids letting customers pick backgrounds).
+- Print tiles (1200 px) are private: upload them to `/home/rvspalsh/shellby-app/data/readymade/` on the
+  server, and **never commit them**. The GitHub repo is public; only the 480×960 previews go in git.
+- Skip: brands, logos, characters, celebrities and fandom references (e.g. "eras", team names), patterns with words or
+  lettering, sparse or near-empty patterns, mockups or "thank you" cards, anything with a **visible seam**
+  (contact sheet marks seam scores in red; check borderline ones by eye).
+- Don't re-use a Creative Fabrica product already in `config/readymade.json` (`source.product_id`).
+- Pick new themes each day (see `themes.json`) and log the themes you used there.
+
+## Steps
+1. **Tools**: Claude in Chrome (owner's Chrome, signed in to Creative Fabrica) plus the device bridge
+   (`mcp__remote-devices__*`, Downloads folder). Clone the repo: `Peakfithub/shellby`.
+2. **Search** 6–10 themes: `https://www.creativefabrica.com/search/?query=<theme>%20seamless%20pattern&hasPod=true`,
+   run `collect_search.js`. Skip tumbler wraps, PNG clipart and 3D wraps. Aim for about 30 products (bundles give several designs each).
+3. **Download** each product: navigate, wait 3s, run `find_main_download.js`, wait 1s, then if it returned
+   `300 …` left-click (793, 300), and wait 2s. Batch 10 products per `browser_batch` call. The first run of the day may
+   need Chrome's "allow multiple downloads" for creativefabrica.com (already allowed on 2026-12-21).
+4. **Extract on the PC** (device_bash): copy `extract_on_device.py` to the PC (write it with a heredoc) and run
+   `python3 extract_on_device.py batchYYYYMMDD <last zip of the previous batch>` (use `ls -t ~/mnt/Downloads/*.zip`
+   to find the newest zip before today's downloads). Downloads has write access for "Shellby Designs".
+5. **Review**: stage the `batchYYYYMMDD_sheet*.jpg` + `.json` with device_stage_files, view them, and choose about 50
+   images. Give each a short, original, appealing name and a category (reuse existing categories when they fit).
+6. **Stage only the picked images** (device_stage_files, ≤50 per call), then run
+   `python3 build_batch.py picks.json "<staged dir>" <repo> <print-out-dir>`. View a preview sheet to double-check.
+7. **Commit and push** previews and `config/readymade.json` (never print tiles). Message: "Ready-made daily YYYY-MM-DD: N designs".
+8. **Publish**: open cPanel through my.hosting.com → Products → cPanel Shared Hosting rvspalsh.com → "Login to Control Panel"
+   (or an open cPanel tab). Go to the File Manager upload page for data/readymade, run `cpanel_bulk_upload.js` (this also pulls
+   the code), then `file_upload` the print tiles to the "Claude bulk upload" input in ≤3.7 MB groups, checking `window.__upResult`.
+   No app restart is needed. **If hosting.com or cPanel asks for a password or 2FA code, stop there.** Never type passwords;
+   leave everything prepared and tell the owner to sign in so the upload can be finished.
+9. **Verify** at https://shellby.shop/api/readymade (cloud browser) that the count went up, and that the new designs show on /cases.html.
+10. **Report** to the owner: how many designs were added, the new themes, the new total, and anything skipped or left to finish.
