@@ -297,3 +297,30 @@ a.rm-card { text-decoration: none; }
 .ship-table th,.ship-table td{text-align:left;padding:10px 12px;border-bottom:1px solid #e3e1d8;vertical-align:top}
 .ship-table th{font-family:'Space Grotesk',sans-serif;background:#efede5}
 @media (max-width:700px){.ship-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.ship-table{font-size:14px}}
+
+/* How we print / compare case styles */
+.q-intro { max-width: 720px; color: var(--muted); font-size: 17px; margin: 0 0 8px; }
+.q-cards { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; }
+.q-card { flex: 1 1 240px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; border-top: 4px solid #FFC72C; }
+.q-card h3 { margin: 0 0 8px; font-size: 20px; }
+.q-card p { margin: 0; color: var(--muted); font-size: 15px; }
+.q-sub { margin: 40px 0 12px; font-size: 22px; }
+.q-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.q-table { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 14px; }
+.q-table th, .q-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.q-table thead th { font-size: 12px; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); background: #F5F4EF; }
+.q-table tbody th { font-weight: 600; white-space: nowrap; position: sticky; left: 0; background: var(--panel); }
+.q-table tbody tr:last-child th, .q-table tbody tr:last-child td { border-bottom: 0; }
+.q-table small { color: var(--muted); }
+.q-fine { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.style-specs { margin: -2px 0 8px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.style-specs:empty { display: none; }
+@media (max-width: 720px) {
+  .q-scroll { overflow: visible; border: 0; background: none; }
+  .q-table, .q-table tbody, .q-table tr, .q-table th, .q-table td { display: block; min-width: 0; width: auto; }
+  .q-table thead { display: none; }
+  .q-table tr { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 12px; padding: 14px 16px; }
+  .q-table tbody th { position: static; padding: 0 0 8px; border: 0; white-space: normal; font-size: 16px; }
+  .q-table td { display: flex; gap: 12px; padding: 5px 0; border: 0; }
+  .q-table td::before { content: attr(data-label); flex: 0 0 82px; font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); padding-top: 1px; }
+}

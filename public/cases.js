@@ -85,7 +85,13 @@
     $('rmDialog').showModal();
   }
 
+  function showSpecs() {
+    const S = window.ShellbySpecs;
+    $('rmSpecs').textContent = S ? S.line($('rmStyle').value) : '';
+  }
+
   function fillModels() {
+    showSpecs();
     const sel = $('rmModel'); const prev = sel.value; sel.innerHTML = '';
     const list = products.filter((p) => p.case_type === $('rmStyle').value);
     const groups = {};

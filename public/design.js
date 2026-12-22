@@ -47,6 +47,7 @@
   }
 
   function fillModels(preferGroup) {
+    if (window.ShellbySpecs) $('styleSpecs').textContent = window.ShellbySpecs.line($('style').value);
     const select = $('model');
     const keep = state.product && state.product.label;
     const list = state.products.filter((p) => p.case_type === $('style').value);
