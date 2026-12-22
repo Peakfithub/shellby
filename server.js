@@ -145,6 +145,19 @@ function customerFromSession(session) {
 
 // ---------- App ----------
 const app = express();
+
+// Always use the secure site: send http:// visitors to https:// and tell browsers to stay on https.
+// The hosting proxy reports the visitor's protocol in X-Forwarded-Proto; only an explicit "http" redirects,
+// so a missing header can never cause a redirect loop. Only page loads (GET/HEAD) are redirected.
+app.use((req, res, next) => {
+  const proto = String(req.headers['x-forwarded-proto'] || '').split(',')[0].trim().toLowerCase();
+  const live = /^https:/.test(PUBLIC_URL);
+  if (live && proto === 'http' && (req.method === 'GET' || req.method === 'HEAD')) {
+    return res.redirect(301, `https://${req.headers.host}${req.originalUrl}`);
+  }
+  if (live && proto === 'https') res.set('Strict-Transport-Security', 'max-age=31536000');
+  next();
+});
 app.disable('x-powered-by');
 
 // Stripe needs the raw body to check the signature, so this route comes before express.json().
