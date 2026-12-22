@@ -252,3 +252,16 @@ input[type="color"] { width: 48px; height: 44px; border: 1.5px solid #C9C7BE; bo
 .rm-home { grid-template-columns: repeat(6, 1fr); }
 a.rm-card { text-decoration: none; }
 @media (max-width: 860px) { .rm-home { grid-template-columns: repeat(3, 1fr); } }
+
+/* Ready-made live counter */
+.rm-count { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; background: var(--ink); color: var(--ground); border-radius: 18px; padding: 18px 22px; margin: 0 0 20px; }
+.rm-count-num { font-family: 'Space Grotesk', sans-serif; font-size: clamp(20px, 3vw, 26px); font-weight: 600; }
+.rm-count-num strong { color: var(--honey, #FFC72C); font-size: 1.35em; font-variant-numeric: tabular-nums; }
+.rm-count-sub { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; opacity: .9; }
+.rm-count-cta { margin-left: auto; }
+.rm-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 0 rgba(61,220,132,.7); animation: rmPulse 1.8s infinite; vertical-align: middle; }
+@keyframes rmPulse { 70% { box-shadow: 0 0 0 8px rgba(61,220,132,0); } 100% { box-shadow: 0 0 0 0 rgba(61,220,132,0); } }
+@media (prefers-reduced-motion: reduce) { .rm-dot { animation: none; } }
+.rm-count-inline { font-weight: 600; margin: 4px 0 6px; }
+.rm-count-inline strong { font-family: 'Space Grotesk', sans-serif; font-size: 1.3em; }
+@media (max-width: 620px) { .rm-count-cta { margin-left: 0; width: 100%; text-align: center; } }

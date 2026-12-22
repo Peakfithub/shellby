@@ -13,10 +13,24 @@
     products = (p.products || []).filter((x) => !/engrav/i.test(x.case_type));
     renderChips();
     renderGrid();
+    showCount();
     const want = location.hash.slice(1);
     const hit = designs.find((x) => x.id === want);
     if (hit) open(hit);
   }).catch(() => { $('rmGrid').innerHTML = '<p class="hint">Designs could not load. Please refresh the page.</p>'; });
+
+  function showCount() {
+    if (!designs.length) return;
+    const n = designs.length, cats = new Set(designs.map((d) => d.category)).size;
+    $('rmCountCats').textContent = cats;
+    $('rmCount').hidden = false;
+    countUp($('rmCountNum'), n);
+  }
+  function countUp(el, n) {
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = n; return; }
+    const t0 = performance.now(), dur = 900;
+    (function step(t) { const k = Math.min(1, (t - t0) / dur); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); })(t0);
+  }
 
   function renderChips() {
     const cats = ['All', ...new Set(designs.map((d) => d.category))];
