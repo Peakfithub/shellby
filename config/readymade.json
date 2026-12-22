@@ -2,6 +2,461 @@
  "note": "Ready-made cases from Creative Fabrica (Full POD). Sold only as finished cases, not in the design picker. Print files live on the server in data/readymade/<id>.jpg (not in git). Remove all of these if the Creative Fabrica subscription ends.",
  "designs": [
   {
+   "id": "golden-star-lattice",
+   "name": "Golden Star Lattice",
+   "category": "Celestial",
+   "preview": "/readymade/golden-star-lattice.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160279600",
+    "zip": "Celestial-Seamless-Pattern-Bundle-160279600.zip",
+    "file": "1.jpg"
+   }
+  },
+  {
+   "id": "midnight-mandala",
+   "name": "Midnight Mandala",
+   "category": "Celestial",
+   "preview": "/readymade/midnight-mandala.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "160279600",
+    "zip": "Celestial-Seamless-Pattern-Bundle-160279600.zip",
+    "file": "4.jpg"
+   }
+  },
+  {
+   "id": "moonlit-waves",
+   "name": "Moonlit Waves",
+   "category": "Celestial",
+   "preview": "/readymade/moonlit-waves.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "122705242",
+    "zip": "Dreamy-Celestial-Seamless-Pattern-122705242.zip",
+    "file": "237 51925.png"
+   }
+  },
+  {
+   "id": "retro-sun-moon",
+   "name": "Retro Sun & Moon",
+   "category": "Celestial",
+   "preview": "/readymade/retro-sun-moon.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94632581",
+    "zip": "Vintage-90s-Celestial-Seamless-Pattern-94632581.zip",
+    "file": "PATTERNS/1.png"
+   }
+  },
+  {
+   "id": "emerald-cosmos",
+   "name": "Emerald Cosmos",
+   "category": "Celestial",
+   "preview": "/readymade/emerald-cosmos.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94632581",
+    "zip": "Vintage-90s-Celestial-Seamless-Pattern-94632581.zip",
+    "file": "PATTERNS/2.png"
+   }
+  },
+  {
+   "id": "saturn-nights",
+   "name": "Saturn Nights",
+   "category": "Celestial",
+   "preview": "/readymade/saturn-nights.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94632581",
+    "zip": "Vintage-90s-Celestial-Seamless-Pattern-94632581.zip",
+    "file": "PATTERNS/4.png"
+   }
+  },
+  {
+   "id": "seashell-coral",
+   "name": "Seashell Coral",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/seashell-coral.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151437414",
+    "zip": "Coastal-Summer-Seashell-Seamless-Pattern-151437414.zip",
+    "file": "Watercolor Seashell Seamless Pattern PNG Coastal Digital Paper Beach Shell Repeat Design Ocean Wallpaper Nautical Fabric Print Commercial Use Instant Download/Decorative textile pattern inspired by beachcombing and seaside living.png"
+   }
+  },
+  {
+   "id": "pastel-ocean-waves",
+   "name": "Pastel Ocean Waves",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/pastel-ocean-waves.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "129154657",
+    "zip": "Pastel-Seashell-Ocean-Waves-129154657.zip",
+    "file": "33.png"
+   }
+  },
+  {
+   "id": "beach-day-highland-cow",
+   "name": "Beach Day Highland Cow",
+   "category": "Ocean & Beach",
+   "preview": "/readymade/beach-day-highland-cow.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "148615091",
+    "zip": "Highland-Cow-Beach-Seamless-Pattern-148615091.zip",
+    "file": "Highland Cow Summer Beach Seamless Pattern/1.jpg"
+   }
+  },
+  {
+   "id": "blush-disco",
+   "name": "Blush Disco",
+   "category": "Disco & Y2K",
+   "preview": "/readymade/blush-disco.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163364368",
+    "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
+    "file": "01_Disco_Balls.png"
+   }
+  },
+  {
+   "id": "hot-pink-disco",
+   "name": "Hot Pink Disco",
+   "category": "Disco & Y2K",
+   "preview": "/readymade/hot-pink-disco.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163364368",
+    "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
+    "file": "02_Disco_on_Hot_Pink.png"
+   }
+  },
+  {
+   "id": "navy-disco-night",
+   "name": "Navy Disco Night",
+   "category": "Disco & Y2K",
+   "preview": "/readymade/navy-disco-night.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163364368",
+    "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
+    "file": "03_Disco_on_Navy.png"
+   }
+  },
+  {
+   "id": "starry-lilac",
+   "name": "Starry Lilac",
+   "category": "Disco & Y2K",
+   "preview": "/readymade/starry-lilac.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "163364368",
+    "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
+    "file": "06_Disco_Stars.png"
+   }
+  },
+  {
+   "id": "disco-butterfly",
+   "name": "Disco Butterfly",
+   "category": "Disco & Y2K",
+   "preview": "/readymade/disco-butterfly.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "133744214",
+    "zip": "Disco-Butterfly-Seamless-Pattern-133744214.zip",
+    "file": "discobutterfly.png"
+   }
+  },
+  {
+   "id": "disco-daisy",
+   "name": "Disco Daisy",
+   "category": "Disco & Y2K",
+   "preview": "/readymade/disco-daisy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "133744214",
+    "zip": "Disco-Butterfly-Seamless-Pattern-133744214.zip",
+    "file": "Discobutterflysmall.png"
+   }
+  },
+  {
+   "id": "groovy-peace",
+   "name": "Groovy Peace",
+   "category": "Disco & Y2K",
+   "preview": "/readymade/groovy-peace.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "98193741",
+    "zip": "Y2k-Retro-Groovy-Seamless-Pattern-98193741.zip",
+    "file": "JPG/y2k.jpg"
+   }
+  },
+  {
+   "id": "woodland-reindeer",
+   "name": "Woodland Reindeer",
+   "category": "Holiday",
+   "preview": "/readymade/woodland-reindeer.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "85308328",
+    "zip": "Cute-reindeer-forest-seamless-pattern-85308328.zip",
+    "file": "264r-01.jpg"
+   }
+  },
+  {
+   "id": "duck-pond-garden",
+   "name": "Duck Pond Garden",
+   "category": "Cute Animals",
+   "preview": "/readymade/duck-pond-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "162281001",
+    "zip": "Ducks-on-Lily-Pond-Seamless-162281001.zip",
+    "file": "single.jpeg"
+   }
+  },
+  {
+   "id": "golden-palm-night",
+   "name": "Golden Palm Night",
+   "category": "Summer",
+   "preview": "/readymade/golden-palm-night.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "145343079",
+    "zip": "Golden-Tropical-Leaves-Seamless-Pattern-145343079.zip",
+    "file": "summer_pattern.jpg"
+   }
+  },
+  {
+   "id": "amalfi-citrus",
+   "name": "Amalfi Citrus",
+   "category": "Summer",
+   "preview": "/readymade/amalfi-citrus.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151297308",
+    "zip": "Mediterranean-Citrus-Seamless-Pattern-151297308.zip",
+    "file": "Mediterranean Citrus Seamless Pattern PNG Lemon Orange Lavender Digital Paper Blue Tile Coastal Repeat Design Amalfi Coast Wallpaper Italian Summer Fabric Print Commercial Use Instant Download/Italian inspired textile pattern featuring lemons oranges lavender and tiles.png"
+   }
+  },
+  {
+   "id": "opal-mosaic",
+   "name": "Opal Mosaic",
+   "category": "Modern",
+   "preview": "/readymade/opal-mosaic.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94390283",
+    "zip": "Holographic-Terrazzo-Seamless-Pattern-94390283.zip",
+    "file": "Holographic Terrazzo Seamless Pattern (13).jpg"
+   }
+  },
+  {
+   "id": "confetti-terrazzo",
+   "name": "Confetti Terrazzo",
+   "category": "Modern",
+   "preview": "/readymade/confetti-terrazzo.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "94390030",
+    "zip": "Rainbow-Terrazzo-Seamless-Pattern-94390030.zip",
+    "file": "Rainbow Terrazzo Seamless Pattern (1).jpg"
+   }
+  },
+  {
+   "id": "mushroom-cottage",
+   "name": "Mushroom Cottage",
+   "category": "Cottagecore",
+   "preview": "/readymade/mushroom-cottage.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156986463",
+    "zip": "Mushroom-Cottagecore-Seamless-Pattern-156986463.zip",
+    "file": "Mushroom Cottagecore Seamless Pattern (1).jpg"
+   }
+  },
+  {
+   "id": "toadstool-garden",
+   "name": "Toadstool Garden",
+   "category": "Cottagecore",
+   "preview": "/readymade/toadstool-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156986463",
+    "zip": "Mushroom-Cottagecore-Seamless-Pattern-156986463.zip",
+    "file": "Mushroom Cottagecore Seamless Pattern (2).jpg"
+   }
+  },
+  {
+   "id": "clover-mushrooms",
+   "name": "Clover & Mushrooms",
+   "category": "Cottagecore",
+   "preview": "/readymade/clover-mushrooms.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "156986463",
+    "zip": "Mushroom-Cottagecore-Seamless-Pattern-156986463.zip",
+    "file": "Mushroom Cottagecore Seamless Pattern (4).jpg"
+   }
+  },
+  {
+   "id": "pink-mushroom-love",
+   "name": "Pink Mushroom Love",
+   "category": "Cottagecore",
+   "preview": "/readymade/pink-mushroom-love.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151874796",
+    "zip": "Whimsical-Pink-Mushroom-Seamless-Pattern-151874796.zip",
+    "file": "Pink Mushroom Seamless Pattern PNG Cottagecore Digital Paper Whimsical Forest Repeat Design Cute Wallpaper Fabric Print Commercial Use Instant Download.png"
+   }
+  },
+  {
+   "id": "lavender-butterflies",
+   "name": "Lavender Butterflies",
+   "category": "Butterflies",
+   "preview": "/readymade/lavender-butterflies.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "98435171",
+    "zip": "Purple-butterfly-seamless-pattern-design-98435171.zip",
+    "file": "purple butterfly seamless pattern design/purple-butterfly-seamless-pattern-JPG.jpg"
+   }
+  },
+  {
+   "id": "midnight-butterfly-garden",
+   "name": "Midnight Butterfly Garden",
+   "category": "Butterflies",
+   "preview": "/readymade/midnight-butterfly-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "65017036",
+    "zip": "Watercolor-Butterfly-Seamless-Pattern-Graphics-65017036.zip",
+    "file": "1300.png"
+   }
+  },
+  {
+   "id": "butterfly-jewels",
+   "name": "Butterfly Jewels",
+   "category": "Butterflies",
+   "preview": "/readymade/butterfly-jewels.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "65017036",
+    "zip": "Watercolor-Butterfly-Seamless-Pattern-Graphics-65017036.zip",
+    "file": "4300.png"
+   }
+  },
+  {
+   "id": "pink-cowgirl-boots",
+   "name": "Pink Cowgirl Boots",
+   "category": "Western",
+   "preview": "/readymade/pink-cowgirl-boots.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "137494932",
+    "zip": "Trendy-Cowgirl-Boots-Seamless-Pattern-137494932.zip",
+    "file": "Cowgirl Boots/Cowgirl Boots.jpg"
+   }
+  },
+  {
+   "id": "bows-boots",
+   "name": "Bows & Boots",
+   "category": "Western",
+   "preview": "/readymade/bows-boots.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "119882559",
+    "zip": "Western-Cowgirl-Seamless-Pattern-119882559.zip",
+    "file": "Cowgirlpattern.png"
+   }
+  },
+  {
+   "id": "pastel-boots",
+   "name": "Pastel Boots",
+   "category": "Western",
+   "preview": "/readymade/pastel-boots.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "161774099",
+    "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
+    "file": "1.jpg"
+   }
+  },
+  {
+   "id": "desert-bloom-skull",
+   "name": "Desert Bloom Skull",
+   "category": "Western",
+   "preview": "/readymade/desert-bloom-skull.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "161774099",
+    "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
+    "file": "2.jpg"
+   }
+  },
+  {
+   "id": "cherry-cowgirl",
+   "name": "Cherry Cowgirl",
+   "category": "Western",
+   "preview": "/readymade/cherry-cowgirl.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "161774099",
+    "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
+    "file": "3.jpg"
+   }
+  },
+  {
+   "id": "cactus-cowgirl",
+   "name": "Cactus Cowgirl",
+   "category": "Western",
+   "preview": "/readymade/cactus-cowgirl.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "161774099",
+    "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
+    "file": "5.jpg"
+   }
+  },
+  {
    "id": "sage-daisy-checks",
    "name": "Sage Daisy Checks",
    "category": "Retro",
