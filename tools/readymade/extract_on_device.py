@@ -1,5 +1,5 @@
 # Run in device_bash on the owner's PC:  python3 extract_on_device.py <batch-folder-name> <reference-zip-name>
-# Pulls up to 6 pattern images (≤1600 px) out of every Creative Fabrica zip in ~/mnt/Downloads that is
+# Pulls up to 12 pattern images (spread evenly through the bundle) (≤1600 px) out of every Creative Fabrica zip in ~/mnt/Downloads that is
 # newer than <reference-zip-name>, into ~/mnt/Downloads/Shellby Designs/<batch>/  as  <base>__<cfProductId>__<n>.jpg
 # Re-runnable (skips product IDs already extracted). Then builds contact sheets + seam scores (sheet_*.jpg, index.json).
 import zipfile,io,re,os,sys,json
@@ -16,7 +16,8 @@ for z in sorted(f for f in os.listdir(src) if f.endswith('.zip') and os.path.get
     if not m or m.group(1) in done: continue
     try: zf=zipfile.ZipFile(os.path.join(src,z))
     except Exception as e: print('BAD',z,e); continue
-    imgs=sorted([i for i in zf.namelist() if re.search(r'\.(jpe?g|png)$',i,re.I) and '__MACOSX' not in i and not re.search(r'repeat_2x2|mockup|preview|cover|thank',i,re.I)],key=nat)[:6]
+    imgs=sorted([i for i in zf.namelist() if re.search(r'\.(jpe?g|png)$',i,re.I) and '__MACOSX' not in i and not re.search(r'repeat_2x2|mockup|preview|cover|thank',i,re.I)],key=nat)
+    if len(imgs)>12: imgs=[imgs[round(k*(len(imgs)-1)/11)] for k in range(12)]
     base=re.sub(r'-\d+\.zip$','',z).lower()
     for k,name in enumerate(imgs):
         try:

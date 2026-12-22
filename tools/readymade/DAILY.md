@@ -1,6 +1,6 @@
 # Daily ready-made batch: playbook
 
-Goal: add about **50 new ready-made case designs a day** to shellby.shop/cases.html. Each one is a
+Goal: add about **140 new ready-made case designs a day** in two runs of about 70 (target: 1,000 total) to shellby.shop/cases.html. Each one is a
 seamless pattern from Creative Fabrica (owner's All Access yearly subscription, **Full POD only**).
 
 ## Rules (do not skip)
@@ -26,7 +26,7 @@ seamless pattern from Creative Fabrica (owner's All Access yearly subscription, 
 4. **Extract on the PC** (device_bash): copy `extract_on_device.py` to the PC (write it with a heredoc) and run
    `python3 extract_on_device.py batchYYYYMMDD <last zip of the previous batch>` (use `ls -t ~/mnt/Downloads/*.zip`
    to find the newest zip before today's downloads). Downloads has write access for "Shellby Designs".
-5. **Review**: stage the `batchYYYYMMDD_sheet*.jpg` + `.json` with device_stage_files, view them, and choose about 50
+5. **Review**: stage the `batchYYYYMMDD_sheet*.jpg` + `.json` with device_stage_files, view them, and choose about 70
    images. Give each a short, original, appealing name and a category (reuse existing categories when they fit).
 6. **Stage only the picked images** (device_stage_files, ≤50 per call), then run
    `python3 build_batch.py picks.json "<staged dir>" <repo> <print-out-dir>`, then `python3 make_mockups.py <repo>` (case-shaped
@@ -44,3 +44,11 @@ seamless pattern from Creative Fabrica (owner's All Access yearly subscription, 
 The feed https://shellby.shop/feeds/google-merchant.xml builds itself from config/readymade.json (only designs whose print
 tile is on the server). Each design also gets a page at /case/<id>. Merchant Center fetches the feed daily, so new designs
 show up in Google Shopping on their own once they are live. Commit the mockups with the previews.
+
+## Pace and download limits (owner's choice, 2026-12-22: 140 a day)
+- Two runs a day, about 70 designs each. Get them from **big bundles**: prefer products with 10+ patterns, and keep up
+  to 12 good images per bundle (extract_on_device.py spreads its picks through the bundle).
+- At most **20 downloads per run** (about 40 a day), with the normal waits between pages. Never speed up the clicks.
+- If Creative Fabrica shows a warning, a CAPTCHA, a rate-limit page or asks you to sign in again: stop downloading
+  at once, finish the batch with what's downloaded, and tell the owner in the notification. Don't retry.
+- Stop adding Creative Fabrica designs once config/readymade.json has 1,000 designs; then report it and do nothing else.
