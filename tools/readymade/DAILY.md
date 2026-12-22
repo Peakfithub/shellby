@@ -29,7 +29,8 @@ seamless pattern from Creative Fabrica (owner's All Access yearly subscription, 
 5. **Review**: stage the `batchYYYYMMDD_sheet*.jpg` + `.json` with device_stage_files, view them, and choose about 50
    images. Give each a short, original, appealing name and a category (reuse existing categories when they fit).
 6. **Stage only the picked images** (device_stage_files, ≤50 per call), then run
-   `python3 build_batch.py picks.json "<staged dir>" <repo> <print-out-dir>`. View a preview sheet to double-check.
+   `python3 build_batch.py picks.json "<staged dir>" <repo> <print-out-dir>`, then `python3 make_mockups.py <repo>` (case-shaped
+   product photos for Google Shopping, public/readymade/mock/). View the mockups: any thin line across a case means a seam; drop that design.
 7. **Commit and push** previews and `config/readymade.json` (never print tiles). Message: "Ready-made daily YYYY-MM-DD: N designs".
 8. **Publish**: open cPanel through my.hosting.com → Products → cPanel Shared Hosting rvspalsh.com → "Login to Control Panel"
    (or an open cPanel tab). Go to the File Manager upload page for data/readymade, run `cpanel_bulk_upload.js` (this also pulls
@@ -38,3 +39,8 @@ seamless pattern from Creative Fabrica (owner's All Access yearly subscription, 
    leave everything prepared and tell the owner to sign in so the upload can be finished.
 9. **Verify** at https://shellby.shop/api/readymade (cloud browser) that the count went up, and that the new designs show on /cases.html.
 10. **Report** to the owner: how many designs were added, the new themes, the new total, and anything skipped or left to finish.
+
+## Google Shopping
+The feed https://shellby.shop/feeds/google-merchant.xml builds itself from config/readymade.json (only designs whose print
+tile is on the server). Each design also gets a page at /case/<id>. Merchant Center fetches the feed daily, so new designs
+show up in Google Shopping on their own once they are live. Commit the mockups with the previews.

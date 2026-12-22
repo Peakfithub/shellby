@@ -74,6 +74,12 @@
       o.value = s; o.textContent = `${s} · from ${money(Math.min(...prices))}`;
       $('rmStyle').appendChild(o);
     });
+    // Start on the style whose price the product pages and Google Shopping show (the most common price).
+    const counts = {};
+    products.forEach((p) => { counts[p.price_cents] = (counts[p.price_cents] || 0) + 1; });
+    const main = Number(Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a - b)[0]);
+    const def = products.find((p) => p.price_cents === main);
+    if (def) $('rmStyle').value = def.case_type;
     fillModels();
     history.replaceState(null, '', '#' + d.id);
     $('rmDialog').showModal();

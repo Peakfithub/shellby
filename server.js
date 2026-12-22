@@ -295,6 +295,8 @@ app.get('/api/readymade', (req, res) => {
   res.set('Cache-Control', 'public, max-age=300').json({ designs });
 });
 
+require('./lib/merchant')(app, { ROOT, PUBLIC_URL, loadReady, readyAvailable, loadCatalog });
+
 let magickBin;
 function findMagickBin() {
   if (magickBin !== undefined) return magickBin;

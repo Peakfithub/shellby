@@ -717,32 +717,6 @@
    }
   },
   {
-   "id": "sunflower-morning",
-   "name": "Sunflower Morning",
-   "category": "Sunflowers",
-   "preview": "/readymade/sunflower-morning.jpg",
-   "source": {
-    "site": "Creative Fabrica",
-    "license": "All Access subscription, Full POD",
-    "product_id": "163651963",
-    "zip_base": "watercolor-sunflower-seamless-pattern",
-    "image_no": 1
-   }
-  },
-  {
-   "id": "sage-sunflower",
-   "name": "Sage Sunflower",
-   "category": "Sunflowers",
-   "preview": "/readymade/sage-sunflower.jpg",
-   "source": {
-    "site": "Creative Fabrica",
-    "license": "All Access subscription, Full POD",
-    "product_id": "163651963",
-    "zip_base": "watercolor-sunflower-seamless-pattern",
-    "image_no": 6
-   }
-  },
-  {
    "id": "tackle-trout",
    "name": "Tackle & Trout",
    "category": "Fishing",
@@ -1480,19 +1454,6 @@
     "license": "All Access subscription, Full POD",
     "product_id": "80260597",
     "zip_base": "purple-camo-seamless-pattern",
-    "image_no": 1
-   }
-  },
-  {
-   "id": "frog-garden-party",
-   "name": "Frog Garden Party",
-   "category": "Cute Animals",
-   "preview": "/readymade/frog-garden-party.jpg",
-   "source": {
-    "site": "Creative Fabrica",
-    "license": "All Access subscription, Full POD",
-    "product_id": "150423415",
-    "zip_base": "cute-frog-seamless-pattern-png",
     "image_no": 1
    }
   },
