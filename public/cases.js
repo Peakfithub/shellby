@@ -10,7 +10,7 @@
     fetch('/api/products').then((r) => r.json()),
   ]).then(([d, p]) => {
     designs = d.designs || [];
-    products = p.products || [];
+    products = (p.products || []).filter((x) => !/engrav/i.test(x.case_type));
     renderChips();
     renderGrid();
     const want = location.hash.slice(1);
