@@ -31,7 +31,7 @@
 
   // Buttons beside the links (e.g. "Design my case"): keep them in the bar, and also put a copy
   // in the menu for the smallest screens, where the bar only has room for the logo and the menu button.
-  const extras = [...header.children].filter((el) => el !== nav && !el.classList.contains('brand'));
+  const extras = [...header.children].filter((el) => el !== nav && !el.classList.contains('brand') && !el.classList.contains('lang-switch'));
   const extraLinks = extras.flatMap((el) => (el.matches('a') ? [el] : [...el.querySelectorAll('a')]));
   extras.forEach((el) => el.classList.add('nav-extra'));
   if (extraLinks.length) {

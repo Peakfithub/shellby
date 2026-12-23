@@ -398,6 +398,7 @@ async function checkoutHandler(req, res) {
           },
         },
       }],
+      locale: req.body.lang === 'es' ? 'es' : 'auto',
       shipping_address_collection: { allowed_countries: SHIP_TO },
       phone_number_collection: { enabled: true },
       metadata: { designId, productId, quantity: String(quantity), libraryId, readyId },
