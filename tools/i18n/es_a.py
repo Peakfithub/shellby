@@ -7,7 +7,7 @@ ES = {
 7: "Por modelo",
 8: "Ideas",
 9: "Calidad",
-10: "Ayuda",
+10: "Preguntas",
 11: "Mi cuenta",
 12: "Diseña la tuya",
 13: "Nuevo: imprime tu propia foto",
