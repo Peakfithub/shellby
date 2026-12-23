@@ -136,34 +136,8 @@
       <div class="q-card"><h3>UV printing</h3><p>Clear magnetic cases are printed with UV-cured ink for crisp color that resists cracking, with anti-yellowing material.</p></div>
       <div class="q-card"><h3>Tough materials</h3><p>Polycarbonate shells, with shock-absorbing TPU linings or edges on the protective styles. Most work with wireless charging, and magnetic styles fit MagSafe accessories.</p></div>
     </div>
-    <h3 class="q-sub">Compare case styles</h3>
-    <div class="q-scroll" tabindex="0" aria-label="Case style comparison table">
-      <table class="q-table" id="qTable"><thead><tr><th scope="col">Style</th><th scope="col">Build</th><th scope="col">Material</th><th scope="col">Finish</th><th scope="col">Charging</th><th scope="col">Print</th></tr></thead><tbody></tbody></table>
-    </div>
-    <p class="q-fine">Details come from each style's product page in the Printify catalog and can vary slightly by phone model. "—" means the maker doesn't list it.</p>
-    <div class="cta-row" style="margin-top:20px"><a class="btn volt" href="/design.html">Design my case →</a><a class="btn ghost" href="/faq.html#styles">More about case styles</a></div>
+    <div class="cta-row" style="margin-top:24px"><a class="btn volt" href="/printing.html">See how we print &amp; compare case styles →</a><a class="btn ghost" href="/design.html">Design my case</a></div>
   </section>
-  <script src="/case-specs.js"></script>
-  <script>
-  (function () {
-    var S = window.ShellbySpecs; if (!S) return;
-    var tb = document.querySelector('#qTable tbody');
-    function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-    function draw(styles) {
-      tb.innerHTML = styles.filter(function (st) { return S.SPECS[st]; }).map(function (st) {
-        var s = S.SPECS[st];
-        var cell = function (label, v) { return '<td data-label="' + label + '">' + v + '</td>'; };
-        return '<tr><th scope="row">' + esc(st) + '</th>' + cell('Build', esc(s.build || '—')) + cell('Material', esc(s.material || '—')) + cell('Finish', esc(s.finish || '—')) + cell('Charging', esc(s.charging || '—')) + cell('Print', esc(s.method || '—') + (s.note ? ' <small>· ' + esc(s.note) + '</small>' : '')) + '</tr>';
-      }).join('');
-    }
-    draw(S.ORDER);
-    fetch('/api/products').then(function (r) { return r.json(); }).then(function (d) {
-      var sold = {}; (d.products || []).forEach(function (p) { sold[p.case_type] = 1; });
-      var list = S.ORDER.filter(function (st) { return sold[st]; });
-      if (list.length) draw(list);
-    }).catch(function () {});
-  })();
-  </script>
 
   <section class="wrap section" id="faq">
     <p class="eyebrow">Good to know</p>
@@ -213,7 +187,7 @@
     </div>
     <div class="cols">
       <div><strong>Shop</strong><a href="/design.html">Design a case</a><a href="#ideas">Ideas</a></div>
-      <div><strong>Help</strong><a href="/faq.html">FAQ</a><a href="/account.html?tab=tracking">Track order</a><a href="/account.html?tab=support">Support chat</a><a href="#how">How it works</a><a href="mailto:support@shellby.shop">Contact us</a></div>
+      <div><strong>Help</strong><a href="/faq.html">FAQ</a><a href="/account.html?tab=tracking">Track order</a><a href="/account.html?tab=support">Support chat</a><a href="#how">How it works</a><a href="/printing.html">How we print</a><a href="mailto:support@shellby.shop">Contact us</a></div>
       <div><strong>Policies</strong><a href="/shipping.html">Shipping &amp; delivery</a><a href="/returns.html">Returns &amp; refunds</a><a href="/terms.html">Terms of use</a><a href="/privacy.html">Privacy policy</a></div>
     </div>
   </div>

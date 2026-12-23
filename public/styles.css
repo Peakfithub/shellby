@@ -361,3 +361,7 @@ a.rm-card { text-decoration: none; }
   .q-table td { display: flex; gap: 12px; padding: 5px 0; border: 0; }
   .q-table td::before { content: attr(data-label); flex: 0 0 82px; font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); padding-top: 1px; }
 }
+.legal.print-page { max-width: 1120px; }
+.legal.print-page > p, .legal.print-page > ol, .legal.print-page > ul { max-width: 760px; }
+.legal.print-page .q-table { min-width: 0; }
+.legal.print-page .q-table tbody th { white-space: normal; min-width: 170px; }
