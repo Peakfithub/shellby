@@ -2,6 +2,149 @@
  "note": "Ready-made cases from Creative Fabrica (Full POD). Sold only as finished cases, not in the design picker. Print files live on the server in data/readymade/<id>.jpg (not in git). Remove all of these if the Creative Fabrica subscription ends.",
  "designs": [
   {
+   "id": "calavera-cream",
+   "name": "Calavera Cream",
+   "category": "Day of the Dead",
+   "preview": "/readymade/calavera-cream.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "marigold-midnight",
+   "name": "Marigold Midnight",
+   "category": "Day of the Dead",
+   "preview": "/readymade/marigold-midnight.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 11
+   }
+  },
+  {
+   "id": "fiesta-noche",
+   "name": "Fiesta Noche",
+   "category": "Day of the Dead",
+   "preview": "/readymade/fiesta-noche.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 12
+   }
+  },
+  {
+   "id": "lavender-fiesta",
+   "name": "Lavender Fiesta",
+   "category": "Day of the Dead",
+   "preview": "/readymade/lavender-fiesta.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "chili-pepper-pink",
+   "name": "Chili Pepper Pink",
+   "category": "Day of the Dead",
+   "preview": "/readymade/chili-pepper-pink.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "neon-calaveras",
+   "name": "Neon Calaveras",
+   "category": "Day of the Dead",
+   "preview": "/readymade/neon-calaveras.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "marigold-garden",
+   "name": "Marigold Garden",
+   "category": "Day of the Dead",
+   "preview": "/readymade/marigold-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "burgundy-fiesta",
+   "name": "Burgundy Fiesta",
+   "category": "Day of the Dead",
+   "preview": "/readymade/burgundy-fiesta.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "sugar-skull-noir",
+   "name": "Sugar Skull Noir",
+   "category": "Day of the Dead",
+   "preview": "/readymade/sugar-skull-noir.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 7
+   }
+  },
+  {
+   "id": "ofrenda-brights",
+   "name": "Ofrenda Brights",
+   "category": "Day of the Dead",
+   "preview": "/readymade/ofrenda-brights.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 8
+   }
+  },
+  {
+   "id": "mariachi-night",
+   "name": "Mariachi Night",
+   "category": "Day of the Dead",
+   "preview": "/readymade/mariachi-night.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "134745993",
+    "zip_base": "day-of-the-dead-digital",
+    "image_no": 9
+   }
+  },
+  {
    "id": "periwinkle-navy-dots",
    "name": "Periwinkle Navy Dots",
    "category": "Polka Dots",
