@@ -1,6 +1,6 @@
 # Daily ready-made batch: playbook
 
-Goal: add about **140 new ready-made case designs a day** in two runs of about 70 (target: 1,000 total) to shellby.shop/cases.html. Each one is a
+Goal: add new ready-made case designs to shellby.shop/cases.html in **one run a day** (target: 1,000 total). Each one is a
 seamless pattern from Creative Fabrica (owner's All Access yearly subscription, **Full POD only**).
 
 ## Rules (do not skip)
@@ -45,10 +45,13 @@ The feed https://shellby.shop/feeds/google-merchant.xml builds itself from confi
 tile is on the server). Each design also gets a page at /case/<id>. Merchant Center fetches the feed daily, so new designs
 show up in Google Shopping on their own once they are live. Commit the mockups with the previews.
 
-## Pace and download limits (owner's choice, 2026-12-22: 140 a day)
-- Two runs a day, about 70 designs each. Get them from **big bundles**: prefer products with 10+ patterns, and keep up
-  to 12 good images per bundle (extract_on_device.py spreads its picks through the bundle).
-- At most **20 downloads per run** (about 40 a day), with the normal waits between pages. Never speed up the clicks.
-- If Creative Fabrica shows a warning, a CAPTCHA, a rate-limit page or asks you to sign in again: stop downloading
-  at once, finish the batch with what's downloaded, and tell the owner in the notification. Don't retry.
+## Pace and download limits (owner's choice, 2026-12-23: one run a day, at most 12 downloads)
+- On 2026-12-23 Creative Fabrica showed "We see an unusually high volume of downloads on your account. Please verify you
+  are human" after about 40 downloads in 18 hours. So: **one run a day, at most 12 downloads per run**, big bundles only
+  (10+ patterns; extract_on_device.py keeps up to 12 good images per bundle). Never speed up the clicks.
+- Bundles often contain each design twice (JPG and PNG folders): keep only one of each.
+- If Creative Fabrica shows a warning, a CAPTCHA or "verify you are human" page, a rate-limit page or asks you to sign in
+  again: stop downloading at once, never try to solve or get around it, finish the batch with what's downloaded, and tell
+  the owner in the notification. Don't retry.
 - Stop adding Creative Fabrica designs once config/readymade.json has 1,000 designs; then report it and do nothing else.
+- New category? Add its Spanish name to CATS in tools/i18n/build.py and run `python3 tools/i18n/build.py`.
