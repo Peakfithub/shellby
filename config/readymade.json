@@ -2,6 +2,110 @@
  "note": "Ready-made cases from Creative Fabrica (Full POD). Sold only as finished cases, not in the design picker. Print files live on the server in data/readymade/<id>.jpg (not in git). Remove all of these if the Creative Fabrica subscription ends.",
  "designs": [
   {
+   "id": "navy-bolt-stripes",
+   "name": "Navy Bolt Stripes",
+   "category": "Baseball",
+   "preview": "/readymade/navy-bolt-stripes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 10
+   }
+  },
+  {
+   "id": "seafoam-baseballs",
+   "name": "Seafoam Baseballs",
+   "category": "Baseball",
+   "preview": "/readymade/seafoam-baseballs.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 12
+   }
+  },
+  {
+   "id": "grand-slam-stars",
+   "name": "Grand Slam Stars",
+   "category": "Baseball",
+   "preview": "/readymade/grand-slam-stars.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "starry-bleachers",
+   "name": "Starry Bleachers",
+   "category": "Baseball",
+   "preview": "/readymade/starry-bleachers.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "ballpark-cream",
+   "name": "Ballpark Cream",
+   "category": "Baseball",
+   "preview": "/readymade/ballpark-cream.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "diamond-argyle",
+   "name": "Diamond Argyle",
+   "category": "Baseball",
+   "preview": "/readymade/diamond-argyle.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "mini-ball-toss",
+   "name": "Mini Ball Toss",
+   "category": "Baseball",
+   "preview": "/readymade/mini-ball-toss.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 7
+   }
+  },
+  {
+   "id": "dugout-diagonal",
+   "name": "Dugout Diagonal",
+   "category": "Baseball",
+   "preview": "/readymade/dugout-diagonal.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "143923988",
+    "zip_base": "baseball-sport-digital-paper",
+    "image_no": 8
+   }
+  },
+  {
    "id": "calavera-cream",
    "name": "Calavera Cream",
    "category": "Day of the Dead",
