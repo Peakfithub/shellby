@@ -2,6 +2,643 @@
  "note": "Ready-made cases from Creative Fabrica (Full POD). Sold only as finished cases, not in the design picker. Print files live on the server in data/readymade/<id>.jpg (not in git). Remove all of these if the Creative Fabrica subscription ends.",
  "designs": [
   {
+   "id": "blue-dragonfly-drift",
+   "name": "Blue Dragonfly Drift",
+   "category": "Dragonflies",
+   "preview": "/readymade/blue-dragonfly-drift.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "73212255",
+    "zip_base": "10-rainbow-dragonfly-seamless-patterns",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "sage-dragonfly-breeze",
+   "name": "Sage Dragonfly Breeze",
+   "category": "Dragonflies",
+   "preview": "/readymade/sage-dragonfly-breeze.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "73212255",
+    "zip_base": "10-rainbow-dragonfly-seamless-patterns",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "lilac-dragonfly-dance",
+   "name": "Lilac Dragonfly Dance",
+   "category": "Dragonflies",
+   "preview": "/readymade/lilac-dragonfly-dance.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "73212255",
+    "zip_base": "10-rainbow-dragonfly-seamless-patterns",
+    "image_no": 8
+   }
+  },
+  {
+   "id": "vintage-dragonfly-cream",
+   "name": "Vintage Dragonfly Cream",
+   "category": "Dragonflies",
+   "preview": "/readymade/vintage-dragonfly-cream.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "73209887",
+    "zip_base": "10-vintage-dragonfly-seamless-patterns",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "midnight-dragonflies",
+   "name": "Midnight Dragonflies",
+   "category": "Dragonflies",
+   "preview": "/readymade/midnight-dragonflies.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "73209887",
+    "zip_base": "10-vintage-dragonfly-seamless-patterns",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "mint-dragonfly-garden",
+   "name": "Mint Dragonfly Garden",
+   "category": "Dragonflies",
+   "preview": "/readymade/mint-dragonfly-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "73209887",
+    "zip_base": "10-vintage-dragonfly-seamless-patterns",
+    "image_no": 7
+   }
+  },
+  {
+   "id": "pink-pastel-leopard",
+   "name": "Pink Pastel Leopard",
+   "category": "Animal Print",
+   "preview": "/readymade/pink-pastel-leopard.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165378704",
+    "zip_base": "animal-print-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "sky-blue-zebra-waves",
+   "name": "Sky Blue Zebra Waves",
+   "category": "Animal Print",
+   "preview": "/readymade/sky-blue-zebra-waves.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165378704",
+    "zip_base": "animal-print-seamless-pattern-bundle",
+    "image_no": 10
+   }
+  },
+  {
+   "id": "bubblegum-giraffe",
+   "name": "Bubblegum Giraffe",
+   "category": "Animal Print",
+   "preview": "/readymade/bubblegum-giraffe.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165378704",
+    "zip_base": "animal-print-seamless-pattern-bundle",
+    "image_no": 11
+   }
+  },
+  {
+   "id": "lemon-giraffe-tiles",
+   "name": "Lemon Giraffe Tiles",
+   "category": "Animal Print",
+   "preview": "/readymade/lemon-giraffe-tiles.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165378704",
+    "zip_base": "animal-print-seamless-pattern-bundle",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "lavender-tiger-stripes",
+   "name": "Lavender Tiger Stripes",
+   "category": "Animal Print",
+   "preview": "/readymade/lavender-tiger-stripes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165378704",
+    "zip_base": "animal-print-seamless-pattern-bundle",
+    "image_no": 8
+   }
+  },
+  {
+   "id": "russet-leaf-scatter",
+   "name": "Russet Leaf Scatter",
+   "category": "Autumn",
+   "preview": "/readymade/russet-leaf-scatter.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155762725",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "midnight-autumn-leaves",
+   "name": "Midnight Autumn Leaves",
+   "category": "Autumn",
+   "preview": "/readymade/midnight-autumn-leaves.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155762725",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "moonlit-leaf-mosaic",
+   "name": "Moonlit Leaf Mosaic",
+   "category": "Autumn",
+   "preview": "/readymade/moonlit-leaf-mosaic.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155762725",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "acorns-and-pinecones",
+   "name": "Acorns and Pinecones",
+   "category": "Autumn",
+   "preview": "/readymade/acorns-and-pinecones.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "78972064",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "golden-leaf-fall",
+   "name": "Golden Leaf Fall",
+   "category": "Autumn",
+   "preview": "/readymade/golden-leaf-fall.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "78972064",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 11
+   }
+  },
+  {
+   "id": "harvest-baskets",
+   "name": "Harvest Baskets",
+   "category": "Autumn",
+   "preview": "/readymade/harvest-baskets.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "78972064",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "maple-blaze",
+   "name": "Maple Blaze",
+   "category": "Autumn",
+   "preview": "/readymade/maple-blaze.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "78972064",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "pumpkin-spice-latte",
+   "name": "Pumpkin Spice Latte",
+   "category": "Autumn",
+   "preview": "/readymade/pumpkin-spice-latte.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "78972064",
+    "zip_base": "autumn-leaves-seamless-pattern-bundle",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "caramel-cow-spots",
+   "name": "Caramel Cow Spots",
+   "category": "Cow Print",
+   "preview": "/readymade/caramel-cow-spots.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155654364",
+    "zip_base": "bold-brown-and-white-cow",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "chocolate-cow",
+   "name": "Chocolate Cow",
+   "category": "Cow Print",
+   "preview": "/readymade/chocolate-cow.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155654364",
+    "zip_base": "bold-brown-and-white-cow",
+    "image_no": 7
+   }
+  },
+  {
+   "id": "classic-brown-cow",
+   "name": "Classic Brown Cow",
+   "category": "Cow Print",
+   "preview": "/readymade/classic-brown-cow.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155654364",
+    "zip_base": "bold-brown-and-white-cow",
+    "image_no": 8
+   }
+  },
+  {
+   "id": "blue-willow-blooms",
+   "name": "Blue Willow Blooms",
+   "category": "Chinoiserie",
+   "preview": "/readymade/blue-willow-blooms.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151937032",
+    "zip_base": "chinoiserie-floral-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "lilac-porcelain",
+   "name": "Lilac Porcelain",
+   "category": "Chinoiserie",
+   "preview": "/readymade/lilac-porcelain.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151937032",
+    "zip_base": "chinoiserie-floral-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "delft-vine-sprigs",
+   "name": "Delft Vine Sprigs",
+   "category": "Chinoiserie",
+   "preview": "/readymade/delft-vine-sprigs.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "151937032",
+    "zip_base": "chinoiserie-floral-pattern-bundle",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "black-and-white-moo",
+   "name": "Black and White Moo",
+   "category": "Cow Print",
+   "preview": "/readymade/black-and-white-moo.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "131616626",
+    "zip_base": "cow-print-seamless-pattern-bundle",
+    "image_no": 1
+   }
+  },
+  {
+   "id": "ink-spot-cow",
+   "name": "Ink Spot Cow",
+   "category": "Cow Print",
+   "preview": "/readymade/ink-spot-cow.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "131616626",
+    "zip_base": "cow-print-seamless-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "otomi-butterfly-fiesta",
+   "name": "Otomi Butterfly Fiesta",
+   "category": "Folk Art",
+   "preview": "/readymade/otomi-butterfly-fiesta.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155897345",
+    "zip_base": "mexican-otomi-fiesta-folk-art",
+    "image_no": 10
+   }
+  },
+  {
+   "id": "fiesta-flower-garden",
+   "name": "Fiesta Flower Garden",
+   "category": "Folk Art",
+   "preview": "/readymade/fiesta-flower-garden.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155897345",
+    "zip_base": "mexican-otomi-fiesta-folk-art",
+    "image_no": 11
+   }
+  },
+  {
+   "id": "talavera-sun-medallion",
+   "name": "Talavera Sun Medallion",
+   "category": "Folk Art",
+   "preview": "/readymade/talavera-sun-medallion.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155897345",
+    "zip_base": "mexican-otomi-fiesta-folk-art",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "agave-folk-bloom",
+   "name": "Agave Folk Bloom",
+   "category": "Folk Art",
+   "preview": "/readymade/agave-folk-bloom.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155897345",
+    "zip_base": "mexican-otomi-fiesta-folk-art",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "otomi-confetti-bloom",
+   "name": "Otomi Confetti Bloom",
+   "category": "Folk Art",
+   "preview": "/readymade/otomi-confetti-bloom.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155897345",
+    "zip_base": "mexican-otomi-fiesta-folk-art",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "ruby-folk-tile",
+   "name": "Ruby Folk Tile",
+   "category": "Folk Art",
+   "preview": "/readymade/ruby-folk-tile.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155897345",
+    "zip_base": "mexican-otomi-fiesta-folk-art",
+    "image_no": 7
+   }
+  },
+  {
+   "id": "mercado-flowers",
+   "name": "Mercado Flowers",
+   "category": "Folk Art",
+   "preview": "/readymade/mercado-flowers.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "155897345",
+    "zip_base": "mexican-otomi-fiesta-folk-art",
+    "image_no": 8
+   }
+  },
+  {
+   "id": "pastel-pop-leopard",
+   "name": "Pastel Pop Leopard",
+   "category": "Animal Print",
+   "preview": "/readymade/pastel-pop-leopard.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "87951728",
+    "zip_base": "modern-animal-print-seamless-pattern",
+    "image_no": 10
+   }
+  },
+  {
+   "id": "leopard-patchwork",
+   "name": "Leopard Patchwork",
+   "category": "Animal Print",
+   "preview": "/readymade/leopard-patchwork.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "87951728",
+    "zip_base": "modern-animal-print-seamless-pattern",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "golden-leopard-spots",
+   "name": "Golden Leopard Spots",
+   "category": "Animal Print",
+   "preview": "/readymade/golden-leopard-spots.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "87951728",
+    "zip_base": "modern-animal-print-seamless-pattern",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "blush-zebra",
+   "name": "Blush Zebra",
+   "category": "Animal Print",
+   "preview": "/readymade/blush-zebra.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "87951728",
+    "zip_base": "modern-animal-print-seamless-pattern",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "wild-tiger-stripes",
+   "name": "Wild Tiger Stripes",
+   "category": "Animal Print",
+   "preview": "/readymade/wild-tiger-stripes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "87951728",
+    "zip_base": "modern-animal-print-seamless-pattern",
+    "image_no": 5
+   }
+  },
+  {
+   "id": "coral-leopard-stripes",
+   "name": "Coral Leopard Stripes",
+   "category": "Animal Print",
+   "preview": "/readymade/coral-leopard-stripes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "87951728",
+    "zip_base": "modern-animal-print-seamless-pattern",
+    "image_no": 8
+   }
+  },
+  {
+   "id": "red-wave-zebra",
+   "name": "Red Wave Zebra",
+   "category": "Animal Print",
+   "preview": "/readymade/red-wave-zebra.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "87951728",
+    "zip_base": "modern-animal-print-seamless-pattern",
+    "image_no": 9
+   }
+  },
+  {
+   "id": "ruby-peacock-plumes",
+   "name": "Ruby Peacock Plumes",
+   "category": "Peacock Feathers",
+   "preview": "/readymade/ruby-peacock-plumes.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "147815281",
+    "zip_base": "peacock-feather-seamless-pattern-bundle",
+    "image_no": 10
+   }
+  },
+  {
+   "id": "royal-peacock-navy",
+   "name": "Royal Peacock Navy",
+   "category": "Peacock Feathers",
+   "preview": "/readymade/royal-peacock-navy.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "147815281",
+    "zip_base": "peacock-feather-seamless-pattern-bundle",
+    "image_no": 2
+   }
+  },
+  {
+   "id": "peacock-feather-parade",
+   "name": "Peacock Feather Parade",
+   "category": "Peacock Feathers",
+   "preview": "/readymade/peacock-feather-parade.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "147815281",
+    "zip_base": "peacock-feather-seamless-pattern-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "golden-peacock-glow",
+   "name": "Golden Peacock Glow",
+   "category": "Peacock Feathers",
+   "preview": "/readymade/golden-peacock-glow.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "147815281",
+    "zip_base": "peacock-feather-seamless-pattern-bundle",
+    "image_no": 7
+   }
+  },
+  {
+   "id": "carousel-sweetheart-wine",
+   "name": "Carousel Sweetheart Wine",
+   "category": "Valentine's",
+   "preview": "/readymade/carousel-sweetheart-wine.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165075936",
+    "zip_base": "valentine-carousel-pattern-vector-bundle",
+    "image_no": 3
+   }
+  },
+  {
+   "id": "carousel-ponies-sky",
+   "name": "Carousel Ponies Sky",
+   "category": "Valentine's",
+   "preview": "/readymade/carousel-ponies-sky.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165075936",
+    "zip_base": "valentine-carousel-pattern-vector-bundle",
+    "image_no": 4
+   }
+  },
+  {
+   "id": "carousel-mint-fair",
+   "name": "Carousel Mint Fair",
+   "category": "Valentine's",
+   "preview": "/readymade/carousel-mint-fair.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165075936",
+    "zip_base": "valentine-carousel-pattern-vector-bundle",
+    "image_no": 6
+   }
+  },
+  {
+   "id": "carousel-night-ride",
+   "name": "Carousel Night Ride",
+   "category": "Valentine's",
+   "preview": "/readymade/carousel-night-ride.jpg",
+   "source": {
+    "site": "Creative Fabrica",
+    "license": "All Access subscription, Full POD",
+    "product_id": "165075936",
+    "zip_base": "valentine-carousel-pattern-vector-bundle",
+    "image_no": 9
+   }
+  },
+  {
    "id": "navy-bolt-stripes",
    "name": "Navy Bolt Stripes",
    "category": "Baseball",
