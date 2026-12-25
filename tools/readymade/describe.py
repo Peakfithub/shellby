@@ -3,9 +3,10 @@
 # For each design in config/readymade.json without "about" (or every design with --all) it:
 #   - reads the main colors from its public preview (public/readymade/<id>.jpg) -> "colors": ["navy", "red", ...]
 #   - writes "about": 2-3 sentences with the colors, the theme's search words, the style and who it suits.
+#   - writes "seo_title": keyword-first Google Shopping title, e.g. "Navy Peacock Feather Phone Case for iPhone, Samsung Galaxy & Pixel – Royal Peacock Navy".
 # lib/merchant.js puts "about" first in the description and adds the shared fit/price/shipping lines after it.
-# New category? Add it to THEMES below (otherwise a generic line is used).
-import json, os, sys, hashlib
+# New category? Add it to THEMES and TITLE_KW below (otherwise generic wording is used).
+import json, os, re, sys, hashlib
 from PIL import Image
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -144,6 +145,59 @@ def about(d):
         s = f"Meet {n}: {an(kw)} phone case with {cols} tones, {style}. {cap(who)}."
     return s.replace('  ', ' ')
 
+# Google Shopping title: the words people search come first, the design name last.
+#   "<Color> <Theme keyword> Phone Case for iPhone, Samsung Galaxy & Pixel – <Design name>"
+TITLE_KW = {
+ 'Animal Print': 'Animal Print', 'Art Deco': 'Art Deco', 'Autumn': 'Fall Leaves', 'Baseball': 'Baseball', 'Bees & Honey': 'Bee & Honeycomb',
+ 'Blossom & Koi': 'Cherry Blossom Koi Fish', 'Boating': 'Nautical Boat', 'Bunnies': 'Bunny', 'Butterflies': 'Butterfly', 'Camo': 'Camo',
+ 'Camping': 'Camping Mountain', 'Cats': 'Cat', 'Celestial': 'Celestial Moon & Stars', 'Cherries': 'Cherry', 'Chinoiserie': 'Chinoiserie Floral',
+ 'Coquette': 'Coquette Bow', 'Cottagecore': 'Cottagecore', 'Cow Print': 'Cow Print', 'Cowboy': 'Cowboy Western', 'Cozy Cafe': 'Coffee',
+ 'Cute Animals': 'Cute Animal', 'Day of the Dead': 'Day of the Dead Sugar Skull', 'Desert & Cactus': 'Cactus Desert', 'Dinosaurs': 'Dinosaur',
+ 'Disco & Y2K': 'Retro Y2K Disco', 'Dogs': 'Dog', 'Dragonflies': 'Dragonfly', 'Easter': 'Easter', 'Evil Eye': 'Evil Eye', 'Fishing': 'Fishing',
+ 'Florals': 'Floral', 'Folk Art': 'Mexican Folk Art', 'Foodie': 'Food', 'Fourth of July': '4th of July Patriotic', 'Gingham': 'Gingham Plaid',
+ 'Golf': 'Golf', 'Halloween': 'Halloween', 'Holiday': 'Christmas', 'Japanese Waves': 'Japanese Wave', 'Lavender & Wisteria': 'Lavender Floral',
+ 'Lemons': 'Lemon', 'Lunar New Year': 'Lunar New Year', 'Mandala': 'Mandala Boho', 'Marble': 'Marble', 'Mardi Gras': 'Mardi Gras',
+ 'Mermaid': 'Mermaid', 'Mid-Century': 'Mid Century Modern', 'Modern': 'Modern Abstract', 'Ocean & Beach': 'Ocean Beach', 'Paisley': 'Paisley Bandana',
+ 'Peacock Feathers': 'Peacock Feather', 'Penguins': 'Penguin', 'Polka Dots': 'Polka Dot', 'Retro': 'Retro Groovy', 'Roses': 'Rose Floral',
+ 'Safari': 'Safari Animal', 'Space': 'Outer Space', "St. Patrick's": "St. Patrick's Day Shamrock", 'Strawberry': 'Strawberry', 'Summer': 'Summer',
+ 'Sweet': 'Sweet Treats', 'Tie-Dye': 'Tie Dye', 'Tile': 'Talavera Tile', 'Tropical': 'Tropical Palm Leaf', "Valentine's": "Valentine's Day",
+ 'Vintage Botanical': 'Vintage Botanical', 'Western': 'Western Cowgirl', 'Wildflowers': 'Wildflower',
+}
+# A more exact word from the design's own name wins over the category keyword (e.g. "Pink Pastel Leopard" -> Leopard Print).
+NAME_KW = [('leopard', 'Leopard Print'), ('cheetah', 'Cheetah Print'), ('zebra', 'Zebra Print'), ('tiger', 'Tiger Stripe'),
+           ('giraffe', 'Giraffe Print'), ('snake', 'Snakeskin'), ('carousel', 'Carousel Horse'), ('axolotl', 'Axolotl'),
+           ('sunflower', 'Sunflower'), ('daisy', 'Daisy'), ('daisies', 'Daisy'), ('mushroom', 'Mushroom'), ('frog', 'Frog'),
+           ('flamingo', 'Flamingo'), ('capybara', 'Capybara'), ('pumpkin', 'Pumpkin'), ('acorn', 'Acorn'), ('cherry', 'Cherry'),
+           ('strawberr', 'Strawberry'), ('lemon', 'Lemon'), ('whale', 'Whale'), ('shark', 'Shark'), ('turtle', 'Sea Turtle'),
+           ('sushi', 'Sushi'), ('taco', 'Taco'), ('donut', 'Donut'), ('heart', 'Heart'), ('star', 'Star'), ('checker', 'Checkered'),
+           ('stripe', 'Striped'), ('plaid', 'Plaid'), ('toile', 'Toile')]
+NEUTRAL = {'white', 'cream', 'beige', 'light gray', 'gray', 'charcoal', 'tan'}
+NAME_COLORS = ['sage green', 'sky blue', 'hot pink', 'black', 'white', 'pink', 'blush', 'red', 'navy', 'blue', 'green', 'sage', 'mint',
+               'teal', 'purple', 'lavender', 'lilac', 'yellow', 'gold', 'golden', 'orange', 'coral', 'peach', 'brown', 'cream',
+               'burgundy', 'plum', 'rust', 'olive', 'turquoise', 'aqua', 'silver', 'emerald', 'ruby', 'ivory', 'mustard']
+NO_COLOR_LEAD = {'Fourth of July', 'Lunar New Year', 'Halloween', 'Holiday', "Valentine's", "St. Patrick's", 'Mardi Gras', 'Easter',
+                 'Day of the Dead', 'Folk Art', 'Chinoiserie', 'Tie-Dye', 'Disco & Y2K', 'Camo'}
+
+def title(d):
+    kw = TITLE_KW.get(d['category'], d['category'])
+    low = d['name'].lower()
+    for word, k in NAME_KW:
+        if re.search(r'\b' + word, low) and k.lower() not in kw.lower():
+            # keep the category word when it adds meaning ("Valentine's Day Heart", "Christmas Star")
+            kw = k if d['category'] in ('Animal Print', 'Cute Animals', 'Florals', 'Modern', 'Retro', 'Sweet', 'Foodie', 'Summer') else f'{kw} {k}'
+            break
+    # Lead color: a color word in the design's own name first (it was named by eye); otherwise the detected
+    # main color, but only if it is the dominant one and the theme isn't a holiday (whose colors are a given).
+    color = next((c for c in NAME_COLORS if re.search(r'\b' + c + r'\b', low)), None)
+    if not color and d['category'] not in NO_COLOR_LEAD:
+        cols = d.get('colors', [])
+        if cols and cols[0] not in NEUTRAL:
+            color = cols[0]
+    lead = ''
+    if color and color.split()[-1] not in kw.lower():
+        lead = ' '.join(w.capitalize() for w in color.split()) + ' '
+    return f"{lead}{kw} Phone Case for iPhone, Samsung Galaxy & Pixel – {d['name']}"
+
 def main():
     redo = '--all' in sys.argv
     cfg = json.load(open(CFG))
@@ -156,6 +210,7 @@ def main():
             continue
         d['colors'] = color_names(pv)
         d['about'] = about(d)
+        d['seo_title'] = title(d)
         n += 1
     json.dump(cfg, open(CFG, 'w'), indent=1)
     print(n, 'designs described')
