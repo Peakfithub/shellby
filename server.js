@@ -26,6 +26,9 @@ const PRINTIFY_API_TOKEN = process.env.PRINTIFY_API_TOKEN || '';
 const PRINTIFY_SHOP_ID = process.env.PRINTIFY_SHOP_ID || '';
 const SHIP_TO = (process.env.SHIP_TO_COUNTRIES || 'US').split(',').map((s) => s.trim().toUpperCase()).filter(Boolean);
 const SEND_NOTIFICATION = String(process.env.PRINTIFY_SEND_SHIPPING_NOTIFICATION).toLowerCase() === 'true';
+// Paid orders go straight to printing (Printify's send_to_production) unless PRINTIFY_AUTO_SUBMIT=false.
+// If that call fails, the store's Printify setting (Order submission: automatically after 24 hours) still submits it.
+const AUTO_SUBMIT = String(process.env.PRINTIFY_AUTO_SUBMIT || 'true').toLowerCase() !== 'false';
 
 const DEMO = !STRIPE_SECRET_KEY || !PRINTIFY_API_TOKEN || !PRINTIFY_SHOP_ID;
 const stripe = STRIPE_SECRET_KEY ? require('stripe')(STRIPE_SECRET_KEY) : null;
@@ -217,6 +220,18 @@ app.post('/api/stripe-webhook', express.raw({ type: 'application/json' }), async
     Object.assign(order, { status: 'sent_to_printify', printifyOrderId: result.id, error: undefined, updatedAt: new Date().toISOString() });
     saveOrder(order);
     console.log(`Paid order ${order.number} (${session.id}) -> Printify order ${result.id}`);
+    if (AUTO_SUBMIT && !order.submittedAt) {
+      try {
+        await printify('POST', `/shops/${PRINTIFY_SHOP_ID}/orders/${result.id}/send_to_production.json`, {});
+        Object.assign(order, { submittedAt: new Date().toISOString(), submitError: undefined });
+        console.log(`Order ${order.number} sent to production`);
+      } catch (err) {
+        // Not fatal: the order exists in Printify, and the store's 24-hour automatic submission is the backup.
+        order.submitError = err.message;
+        console.error(`Order ${order.number}: send to production failed (Printify will auto-submit after 24 h):`, err.message, err.details || '');
+      }
+      saveOrder(order);
+    }
     if (!order.emails.confirmed) {
       order.emails.confirmed = new Date().toISOString(); saveOrder(order);
       mailer.orderConfirmed(order); mailer.adminNewOrder(order);
