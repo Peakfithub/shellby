@@ -44,7 +44,12 @@ const { createMailer } = require('./lib/mail');
 const store = createStore(DATA_DIR);
 const MAIL_FROM = process.env.MAIL_FROM || 'support@shellby.shop';
 const ADMIN_EMAIL = (process.env.ADMIN_EMAIL || MAIL_FROM).trim().toLowerCase();
-const mailer = createMailer({ siteUrl: PUBLIC_URL, from: MAIL_FROM, adminEmail: ADMIN_EMAIL });
+// Who gets each kind of alert is set in Admin -> Notifications (data/settings.json); blank means ADMIN_EMAIL.
+const alertsTo = (kind) => {
+  const list = ((store.settings().alerts || {})[kind] || []).filter(Boolean);
+  return list.length ? list : [ADMIN_EMAIL];
+};
+const mailer = createMailer({ siteUrl: PUBLIC_URL, from: MAIL_FROM, adminEmail: ADMIN_EMAIL, alertsTo });
 const { orderSource } = require('./lib/growth');
 let growth = null; // set up after the member routes (needs their admin check)
 

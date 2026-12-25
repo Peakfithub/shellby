@@ -30,6 +30,7 @@
       <button role="tab" data-tab="emails">Email templates</button>
       <button role="tab" data-tab="designs">Design sales</button>
       <button role="tab" data-tab="sources">Sales by source</button>
+      <button role="tab" data-tab="notify">Notifications</button>
     </div>
 
     <div class="panel-tab" data-panel="inbox" hidden>
@@ -74,6 +75,29 @@
     <div class="panel-tab" data-panel="designs" hidden>
       <p class="muted">Cases sold from the design library (paid orders). Designs marked Unsplash+ use a photo from your Unsplash+ plan, whose terms limit print runs for goods sold where the photo is the main appeal. Keep an eye on these counts and check your current Unsplash+ terms.</p>
       <div class="table-scroll"><table class="orders"><thead><tr><th>Design</th><th>Type</th><th>Cases sold</th></tr></thead><tbody id="designsBody"><tr><td colspan="3">Loading…</td></tr></tbody></table></div>
+    </div>
+
+    <div class="panel-tab" data-panel="notify" hidden>
+      <p class="muted">Choose who gets each alert email. Separate several addresses with commas (up to 5 for each). Leave a box empty to send that alert to <strong id="nFallback">the store email</strong>.</p>
+      <form id="notifyForm" class="notify-form">
+        <div class="notify-row">
+          <label for="nOrders"><strong>New orders</strong><span class="muted small">Sent when a customer pays.</span></label>
+          <input id="nOrders" name="orders" type="text" inputmode="email" autocomplete="off" placeholder="orders@shellby.shop">
+          <button type="button" class="btn ghost" data-test="orders">Send test</button>
+        </div>
+        <div class="notify-row">
+          <label for="nProblems"><strong>Order problems</strong><span class="muted small">Sent when a paid order doesn't reach Printify.</span></label>
+          <input id="nProblems" name="problems" type="text" inputmode="email" autocomplete="off" placeholder="orders@shellby.shop">
+          <button type="button" class="btn ghost" data-test="problems">Send test</button>
+        </div>
+        <div class="notify-row">
+          <label for="nSupport"><strong>Support messages</strong><span class="muted small">Sent when a customer writes in Support chat.</span></label>
+          <input id="nSupport" name="support" type="text" inputmode="email" autocomplete="off" placeholder="help@shellby.shop">
+          <button type="button" class="btn ghost" data-test="support">Send test</button>
+        </div>
+        <div class="row" style="gap:12px;align-items:center"><button class="btn volt" type="submit">Save</button><span id="nStatus" class="muted" role="status"></span></div>
+      </form>
+      <p class="muted small" style="margin-top:16px">Save before sending a test: tests go to the saved addresses. Signing in to this admin page still uses the store's admin email.</p>
     </div>
 
     <div class="panel-tab" data-panel="emails" hidden>

@@ -23,6 +23,7 @@
     if (tab === 'orders') loadOrders();
     if (tab === 'designs') loadDesigns();
     if (tab === 'sources') loadSources();
+    if (tab === 'notify') loadNotify();
   }
   $$('.tabs button').forEach((b) => b.addEventListener('click', () => openTab(b.dataset.tab)));
 
@@ -134,6 +135,29 @@
     $('#newsStats').textContent = `${s.active} active subscribers (${s.lastDays} joined in the last ${srcData.days} days, ${s.total} signups in total).`;
     adMath();
   }
+  // ---------- notifications (who gets alert emails) ----------
+  const NKINDS = { orders: '#nOrders', problems: '#nProblems', support: '#nSupport' };
+  const nStatus = (t, bad) => { const s = $('#nStatus'); s.textContent = t; s.style.color = bad ? '#B3261E' : ''; };
+  async function loadNotify() {
+    try {
+      const d = await api('/api/admin/notifications');
+      $('#nFallback').textContent = d.fallback;
+      Object.entries(NKINDS).forEach(([k, sel]) => { $(sel).value = (d.alerts[k] || []).join(', '); $(sel).placeholder = d.fallback; });
+      nStatus('');
+    } catch (e) { nStatus(e.message, true); }
+  }
+  $('#notifyForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const body = {}; Object.entries(NKINDS).forEach(([k, sel]) => { body[k] = $(sel).value; });
+    nStatus('Saving…');
+    try { await api('/api/admin/notifications', body); await loadNotify(); nStatus('Saved.'); } catch (err) { nStatus(err.message, true); }
+  });
+  $$('[data-test]').forEach((b) => b.addEventListener('click', async () => {
+    b.disabled = true; nStatus('Sending a test…');
+    try { await api('/api/admin/notifications/test', { kind: b.dataset.test }); nStatus('Test sent. Check the inbox (and spam folder).'); } catch (err) { nStatus(err.message, true); }
+    b.disabled = false;
+  }));
+
   $('#srcDays').addEventListener('change', loadSources);
   $('#adSpend').addEventListener('input', adMath);
   $('#caseCost').addEventListener('input', adMath);

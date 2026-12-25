@@ -366,3 +366,10 @@ a.rm-card { text-decoration: none; }
 .legal.print-page > p, .legal.print-page > ol, .legal.print-page > ul { max-width: 760px; }
 .legal.print-page .q-table { min-width: 0; }
 .legal.print-page .q-table tbody th { white-space: normal; min-width: 170px; }
+
+/* Admin -> Notifications */
+.notify-form { display: grid; gap: 16px; max-width: 860px; }
+.notify-row { display: grid; grid-template-columns: 240px 1fr auto; gap: 12px; align-items: center; }
+.notify-row label { display: flex; flex-direction: column; gap: 2px; }
+.notify-row input { width: 100%; }
+@media (max-width: 720px) { .notify-row { grid-template-columns: 1fr; } }
