@@ -12,7 +12,13 @@
     "product_id": "73212255",
     "zip_base": "10-rainbow-dragonfly-seamless-patterns",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "dusty blue",
+    "gray",
+    "sage green"
+   ],
+   "about": "Blue Dragonfly Drift wraps your phone in a dusty blue, gray and sage green dragonfly pattern: delicate, nature-inspired and calm. It's a pretty gift for dragonfly and garden lovers."
   },
   {
    "id": "sage-dragonfly-breeze",
@@ -25,7 +31,13 @@
     "product_id": "73212255",
     "zip_base": "10-rainbow-dragonfly-seamless-patterns",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "sage green",
+    "light gray",
+    "gray"
+   ],
+   "about": "Show off your style with Sage Dragonfly Breeze, a sage green, light gray and gray dragonfly pattern phone case. Delicate, nature-inspired and calm, it's a pretty gift for dragonfly and garden lovers."
   },
   {
    "id": "lilac-dragonfly-dance",
@@ -38,7 +50,13 @@
     "product_id": "73212255",
     "zip_base": "10-rainbow-dragonfly-seamless-patterns",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "dusty rose",
+    "sage green",
+    "mauve"
+   ],
+   "about": "Lilac Dragonfly Dance wraps your phone in a dusty rose, sage green and mauve dragonfly pattern: delicate, nature-inspired and calm. It's a pretty gift for dragonfly and garden lovers."
   },
   {
    "id": "vintage-dragonfly-cream",
@@ -51,7 +69,13 @@
     "product_id": "73209887",
     "zip_base": "10-vintage-dragonfly-seamless-patterns",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "tan",
+    "olive"
+   ],
+   "about": "Vintage Dragonfly Cream is a dragonfly pattern phone case in cream, tan and olive: delicate, nature-inspired and calm. It makes a pretty gift for dragonfly and garden lovers."
   },
   {
    "id": "midnight-dragonflies",
@@ -64,7 +88,13 @@
     "product_id": "73209887",
     "zip_base": "10-vintage-dragonfly-seamless-patterns",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "charcoal",
+    "tan",
+    "beige"
+   ],
+   "about": "Midnight Dragonflies wraps your phone in a charcoal, tan and beige dragonfly pattern: delicate, nature-inspired and calm. It's a pretty gift for dragonfly and garden lovers."
   },
   {
    "id": "mint-dragonfly-garden",
@@ -77,7 +107,13 @@
     "product_id": "73209887",
     "zip_base": "10-vintage-dragonfly-seamless-patterns",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "mint",
+    "light gray",
+    "olive"
+   ],
+   "about": "Mint Dragonfly Garden wraps your phone in a mint, light gray and olive dragonfly pattern: delicate, nature-inspired and calm. It's a pretty gift for dragonfly and garden lovers."
   },
   {
    "id": "pink-pastel-leopard",
@@ -90,7 +126,12 @@
     "product_id": "165378704",
     "zip_base": "animal-print-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "pink",
+    "white"
+   ],
+   "about": "Pink Pastel Leopard wraps your phone in a pink and white animal print pattern: bold, trendy and a little wild. It's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "sky-blue-zebra-waves",
@@ -103,7 +144,12 @@
     "product_id": "165378704",
     "zip_base": "animal-print-seamless-pattern-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "sky blue",
+    "white"
+   ],
+   "about": "Sky Blue Zebra Waves is an animal print pattern phone case in sky blue and white: bold, trendy and a little wild. It makes a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "bubblegum-giraffe",
@@ -116,7 +162,12 @@
     "product_id": "165378704",
     "zip_base": "animal-print-seamless-pattern-bundle",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "pink",
+    "white"
+   ],
+   "about": "Bubblegum Giraffe is an animal print pattern phone case in pink and white: bold, trendy and a little wild. It makes a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "lemon-giraffe-tiles",
@@ -129,7 +180,12 @@
     "product_id": "165378704",
     "zip_base": "animal-print-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "peach",
+    "white"
+   ],
+   "about": "Lemon Giraffe Tiles is an animal print pattern phone case in peach and white: bold, trendy and a little wild. It makes a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "lavender-tiger-stripes",
@@ -142,7 +198,12 @@
     "product_id": "165378704",
     "zip_base": "animal-print-seamless-pattern-bundle",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "white",
+    "lavender"
+   ],
+   "about": "Lavender Tiger Stripes is an animal print pattern phone case in white and lavender: bold, trendy and a little wild. It makes a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "russet-leaf-scatter",
@@ -155,7 +216,13 @@
     "product_id": "155762725",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "brown",
+    "dusty rose"
+   ],
+   "about": "Meet Russet Leaf Scatter: an autumn leaves fall pattern phone case with white, brown and dusty rose tones, warm and cozy for sweater weather. A great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "midnight-autumn-leaves",
@@ -168,7 +235,13 @@
     "product_id": "155762725",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "black",
+    "brown",
+    "mauve"
+   ],
+   "about": "Midnight Autumn Leaves is an autumn leaves fall pattern phone case in black, brown and mauve: warm and cozy for sweater weather. It makes a great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "moonlit-leaf-mosaic",
@@ -181,7 +254,13 @@
     "product_id": "155762725",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "black",
+    "navy",
+    "gray"
+   ],
+   "about": "Moonlit Leaf Mosaic is an autumn leaves fall pattern phone case in black, navy and gray: warm and cozy for sweater weather. It makes a great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "acorns-and-pinecones",
@@ -194,7 +273,13 @@
     "product_id": "78972064",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "brown",
+    "gold"
+   ],
+   "about": "Acorns and Pinecones wraps your phone in a black, brown and gold autumn leaves fall pattern: warm and cozy for sweater weather. It's a great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "golden-leaf-fall",
@@ -207,7 +292,13 @@
     "product_id": "78972064",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "orange",
+    "white",
+    "tan"
+   ],
+   "about": "Show off your style with Golden Leaf Fall, an orange, white and tan autumn leaves fall pattern phone case. Warm and cozy for sweater weather, it's a great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "harvest-baskets",
@@ -220,7 +311,13 @@
     "product_id": "78972064",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "gold",
+    "rust",
+    "brown"
+   ],
+   "about": "Meet Harvest Baskets: an autumn leaves fall pattern phone case with gold, rust and brown tones, warm and cozy for sweater weather. A great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "maple-blaze",
@@ -233,7 +330,13 @@
     "product_id": "78972064",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "coral",
+    "white",
+    "red"
+   ],
+   "about": "Meet Maple Blaze: an autumn leaves fall pattern phone case with coral, white and red tones, warm and cozy for sweater weather. A great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "pumpkin-spice-latte",
@@ -246,7 +349,13 @@
     "product_id": "78972064",
     "zip_base": "autumn-leaves-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "orange",
+    "yellow",
+    "white"
+   ],
+   "about": "Meet Pumpkin Spice Latte: an autumn leaves fall pattern phone case with orange, yellow and white tones, warm and cozy for sweater weather. A great fall phone case for pumpkin spice season and Thanksgiving."
   },
   {
    "id": "caramel-cow-spots",
@@ -259,7 +368,12 @@
     "product_id": "155654364",
     "zip_base": "bold-brown-and-white-cow",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "brown",
+    "white"
+   ],
+   "about": "Caramel Cow Spots wraps your phone in a brown and white cow print pattern: western and farmhouse cute. It's a fun gift for cowgirls, country girls and cow lovers."
   },
   {
    "id": "chocolate-cow",
@@ -272,7 +386,12 @@
     "product_id": "155654364",
     "zip_base": "bold-brown-and-white-cow",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "chocolate brown",
+    "white"
+   ],
+   "about": "Show off your style with Chocolate Cow, a chocolate brown and white cow print pattern phone case. Western and farmhouse cute, it's a fun gift for cowgirls, country girls and cow lovers."
   },
   {
    "id": "classic-brown-cow",
@@ -285,7 +404,12 @@
     "product_id": "155654364",
     "zip_base": "bold-brown-and-white-cow",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "brown",
+    "white"
+   ],
+   "about": "Classic Brown Cow wraps your phone in a brown and white cow print pattern: western and farmhouse cute. It's a fun gift for cowgirls, country girls and cow lovers."
   },
   {
    "id": "blue-willow-blooms",
@@ -298,7 +422,13 @@
     "product_id": "151937032",
     "zip_base": "chinoiserie-floral-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "slate blue",
+    "dusty blue"
+   ],
+   "about": "Show off your style with Blue Willow Blooms, a white, slate blue and dusty blue blue and white chinoiserie floral pattern phone case. Timeless porcelain-inspired elegance, it's a chic gift for grandmillennial and classic decor lovers."
   },
   {
    "id": "lilac-porcelain",
@@ -311,7 +441,13 @@
     "product_id": "151937032",
     "zip_base": "chinoiserie-floral-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "slate blue",
+    "gray"
+   ],
+   "about": "Meet Lilac Porcelain: a blue and white chinoiserie floral pattern phone case with white, slate blue and gray tones, timeless porcelain-inspired elegance. A chic gift for grandmillennial and classic decor lovers."
   },
   {
    "id": "delft-vine-sprigs",
@@ -324,7 +460,12 @@
     "product_id": "151937032",
     "zip_base": "chinoiserie-floral-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "slate blue"
+   ],
+   "about": "Show off your style with Delft Vine Sprigs, a white and slate blue blue and white chinoiserie floral pattern phone case. Timeless porcelain-inspired elegance, it's a chic gift for grandmillennial and classic decor lovers."
   },
   {
    "id": "black-and-white-moo",
@@ -337,7 +478,13 @@
     "product_id": "131616626",
     "zip_base": "cow-print-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "cream",
+    "blush pink"
+   ],
+   "about": "Black and White Moo wraps your phone in a black, cream and blush pink cow print pattern: western and farmhouse cute. It's a fun gift for cowgirls, country girls and cow lovers."
   },
   {
    "id": "ink-spot-cow",
@@ -350,7 +497,13 @@
     "product_id": "131616626",
     "zip_base": "cow-print-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "black",
+    "light gray",
+    "blush pink"
+   ],
+   "about": "Meet Ink Spot Cow: a cow print pattern phone case with black, light gray and blush pink tones, western and farmhouse cute. A fun gift for cowgirls, country girls and cow lovers."
   },
   {
    "id": "otomi-butterfly-fiesta",
@@ -363,7 +516,13 @@
     "product_id": "155897345",
     "zip_base": "mexican-otomi-fiesta-folk-art",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "mustard",
+    "navy",
+    "orange"
+   ],
+   "about": "Otomi Butterfly Fiesta wraps your phone in a mustard, navy and orange Mexican folk art pattern: vibrant Otomi and Talavera inspired color. It's a bright gift for lovers of colorful, handmade-look designs."
   },
   {
    "id": "fiesta-flower-garden",
@@ -376,7 +535,13 @@
     "product_id": "155897345",
     "zip_base": "mexican-otomi-fiesta-folk-art",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "red",
+    "teal",
+    "cream"
+   ],
+   "about": "Show off your style with Fiesta Flower Garden, a red, teal and cream Mexican folk art pattern phone case. Vibrant Otomi and Talavera inspired color, it's a bright gift for lovers of colorful, handmade-look designs."
   },
   {
    "id": "talavera-sun-medallion",
@@ -389,7 +554,13 @@
     "product_id": "155897345",
     "zip_base": "mexican-otomi-fiesta-folk-art",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "coral",
+    "mustard",
+    "slate blue"
+   ],
+   "about": "Talavera Sun Medallion wraps your phone in a coral, mustard and slate blue Mexican folk art pattern: vibrant Otomi and Talavera inspired color. It's a bright gift for lovers of colorful, handmade-look designs."
   },
   {
    "id": "agave-folk-bloom",
@@ -402,7 +573,13 @@
     "product_id": "155897345",
     "zip_base": "mexican-otomi-fiesta-folk-art",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "peach",
+    "green",
+    "cream"
+   ],
+   "about": "Agave Folk Bloom wraps your phone in a peach, green and cream Mexican folk art pattern: vibrant Otomi and Talavera inspired color. It's a bright gift for lovers of colorful, handmade-look designs."
   },
   {
    "id": "otomi-confetti-bloom",
@@ -415,7 +592,13 @@
     "product_id": "155897345",
     "zip_base": "mexican-otomi-fiesta-folk-art",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "teal",
+    "olive"
+   ],
+   "about": "Otomi Confetti Bloom is a Mexican folk art pattern phone case in white, teal and olive: vibrant Otomi and Talavera inspired color. It makes a bright gift for lovers of colorful, handmade-look designs."
   },
   {
    "id": "ruby-folk-tile",
@@ -428,7 +611,13 @@
     "product_id": "155897345",
     "zip_base": "mexican-otomi-fiesta-folk-art",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "charcoal",
+    "red",
+    "rust"
+   ],
+   "about": "Show off your style with Ruby Folk Tile, a charcoal, red and rust Mexican folk art pattern phone case. Vibrant Otomi and Talavera inspired color, it's a bright gift for lovers of colorful, handmade-look designs."
   },
   {
    "id": "mercado-flowers",
@@ -441,7 +630,13 @@
     "product_id": "155897345",
     "zip_base": "mexican-otomi-fiesta-folk-art",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "coral",
+    "gold",
+    "hot pink"
+   ],
+   "about": "Meet Mercado Flowers: a Mexican folk art pattern phone case with coral, gold and hot pink tones, vibrant Otomi and Talavera inspired color. A bright gift for lovers of colorful, handmade-look designs."
   },
   {
    "id": "pastel-pop-leopard",
@@ -454,7 +649,13 @@
     "product_id": "87951728",
     "zip_base": "modern-animal-print-seamless-pattern",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose",
+    "navy"
+   ],
+   "about": "Show off your style with Pastel Pop Leopard, a white, dusty rose and navy animal print pattern phone case. Bold, trendy and a little wild, it's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "leopard-patchwork",
@@ -467,7 +668,13 @@
     "product_id": "87951728",
     "zip_base": "modern-animal-print-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "orange",
+    "chocolate brown",
+    "dusty blue"
+   ],
+   "about": "Leopard Patchwork is an animal print pattern phone case in orange, chocolate brown and dusty blue: bold, trendy and a little wild. It makes a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "golden-leopard-spots",
@@ -480,7 +687,13 @@
     "product_id": "87951728",
     "zip_base": "modern-animal-print-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "charcoal",
+    "orange"
+   ],
+   "about": "Golden Leopard Spots is an animal print pattern phone case in white, charcoal and orange: bold, trendy and a little wild. It makes a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "blush-zebra",
@@ -493,7 +706,13 @@
     "product_id": "87951728",
     "zip_base": "modern-animal-print-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "charcoal",
+    "cream",
+    "gold"
+   ],
+   "about": "Meet Blush Zebra: an animal print pattern phone case with charcoal, cream and gold tones, bold, trendy and a little wild. A fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "wild-tiger-stripes",
@@ -506,7 +725,13 @@
     "product_id": "87951728",
     "zip_base": "modern-animal-print-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "black",
+    "white",
+    "tan"
+   ],
+   "about": "Meet Wild Tiger Stripes: an animal print pattern phone case with black, white and tan tones, bold, trendy and a little wild. A fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "coral-leopard-stripes",
@@ -519,7 +744,13 @@
     "product_id": "87951728",
     "zip_base": "modern-animal-print-seamless-pattern",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "coral",
+    "black",
+    "chocolate brown"
+   ],
+   "about": "Show off your style with Coral Leopard Stripes, a coral, black and chocolate brown animal print pattern phone case. Bold, trendy and a little wild, it's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "red-wave-zebra",
@@ -532,7 +763,13 @@
     "product_id": "87951728",
     "zip_base": "modern-animal-print-seamless-pattern",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "navy",
+    "red",
+    "rust"
+   ],
+   "about": "Show off your style with Red Wave Zebra, a navy, red and rust animal print pattern phone case. Bold, trendy and a little wild, it's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "ruby-peacock-plumes",
@@ -545,7 +782,13 @@
     "product_id": "147815281",
     "zip_base": "peacock-feather-seamless-pattern-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "white",
+    "rust",
+    "tan"
+   ],
+   "about": "Show off your style with Ruby Peacock Plumes, a white, rust and tan peacock feather pattern phone case. Rich, jewel-toned and elegant, it's a striking gift for lovers of bold, luxurious prints."
   },
   {
    "id": "royal-peacock-navy",
@@ -558,7 +801,13 @@
     "product_id": "147815281",
     "zip_base": "peacock-feather-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "navy",
+    "burgundy",
+    "cream"
+   ],
+   "about": "Meet Royal Peacock Navy: a peacock feather pattern phone case with navy, burgundy and cream tones, rich, jewel-toned and elegant. A striking gift for lovers of bold, luxurious prints."
   },
   {
    "id": "peacock-feather-parade",
@@ -571,7 +820,13 @@
     "product_id": "147815281",
     "zip_base": "peacock-feather-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "red",
+    "dusty blue"
+   ],
+   "about": "Peacock Feather Parade is a peacock feather pattern phone case in white, red and dusty blue: rich, jewel-toned and elegant. It makes a striking gift for lovers of bold, luxurious prints."
   },
   {
    "id": "golden-peacock-glow",
@@ -584,7 +839,13 @@
     "product_id": "147815281",
     "zip_base": "peacock-feather-seamless-pattern-bundle",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "white",
+    "burgundy",
+    "mint"
+   ],
+   "about": "Golden Peacock Glow wraps your phone in a white, burgundy and mint peacock feather pattern: rich, jewel-toned and elegant. It's a striking gift for lovers of bold, luxurious prints."
   },
   {
    "id": "carousel-sweetheart-wine",
@@ -597,7 +858,13 @@
     "product_id": "165075936",
     "zip_base": "valentine-carousel-pattern-vector-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "burgundy",
+    "mauve",
+    "blush pink"
+   ],
+   "about": "Meet Carousel Sweetheart Wine: a Valentine's Day pattern phone case with burgundy, mauve and blush pink tones, sweet, romantic and full of love. A cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "carousel-ponies-sky",
@@ -610,7 +877,13 @@
     "product_id": "165075936",
     "zip_base": "valentine-carousel-pattern-vector-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "burgundy",
+    "tan"
+   ],
+   "about": "Carousel Ponies Sky is a Valentine's Day pattern phone case in white, burgundy and tan: sweet, romantic and full of love. It makes a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "carousel-mint-fair",
@@ -623,7 +896,12 @@
     "product_id": "165075936",
     "zip_base": "valentine-carousel-pattern-vector-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "cream",
+    "rust"
+   ],
+   "about": "Meet Carousel Mint Fair: a Valentine's Day pattern phone case with cream and rust tones, sweet, romantic and full of love. A cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "carousel-night-ride",
@@ -636,7 +914,13 @@
     "product_id": "165075936",
     "zip_base": "valentine-carousel-pattern-vector-bundle",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "navy",
+    "burgundy",
+    "gray"
+   ],
+   "about": "Show off your style with Carousel Night Ride, a navy, burgundy and gray Valentine's Day pattern phone case. Sweet, romantic and full of love, it's a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "navy-bolt-stripes",
@@ -649,7 +933,12 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "navy",
+    "white"
+   ],
+   "about": "Meet Navy Bolt Stripes: a baseball pattern phone case with navy and white tones, sporty with a classic ballpark feel. A fun gift for baseball fans, players and team moms."
   },
   {
    "id": "seafoam-baseballs",
@@ -662,7 +951,13 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "mint",
+    "white",
+    "sage green"
+   ],
+   "about": "Meet Seafoam Baseballs: a baseball pattern phone case with mint, white and sage green tones, sporty with a classic ballpark feel. A fun gift for baseball fans, players and team moms."
   },
   {
    "id": "grand-slam-stars",
@@ -675,7 +970,13 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "navy",
+    "dusty rose",
+    "white"
+   ],
+   "about": "Meet Grand Slam Stars: a baseball pattern phone case with navy, dusty rose and white tones, sporty with a classic ballpark feel. A fun gift for baseball fans, players and team moms."
   },
   {
    "id": "starry-bleachers",
@@ -688,7 +989,13 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "navy",
+    "sky blue"
+   ],
+   "about": "Meet Starry Bleachers: a baseball pattern phone case with white, navy and sky blue tones, sporty with a classic ballpark feel. A fun gift for baseball fans, players and team moms."
   },
   {
    "id": "ballpark-cream",
@@ -701,7 +1008,12 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "cream",
+    "brown"
+   ],
+   "about": "Show off your style with Ballpark Cream, a cream and brown baseball pattern phone case. Sporty with a classic ballpark feel, it's a fun gift for baseball fans, players and team moms."
   },
   {
    "id": "diamond-argyle",
@@ -714,7 +1026,13 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "black",
+    "navy",
+    "light gray"
+   ],
+   "about": "Diamond Argyle is a baseball pattern phone case in black, navy and light gray: sporty with a classic ballpark feel. It makes a fun gift for baseball fans, players and team moms."
   },
   {
    "id": "mini-ball-toss",
@@ -727,7 +1045,13 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "sky blue",
+    "white",
+    "gray"
+   ],
+   "about": "Mini Ball Toss wraps your phone in a sky blue, white and gray baseball pattern: sporty with a classic ballpark feel. It's a fun gift for baseball fans, players and team moms."
   },
   {
    "id": "dugout-diagonal",
@@ -740,7 +1064,13 @@
     "product_id": "143923988",
     "zip_base": "baseball-sport-digital-paper",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "teal",
+    "navy",
+    "white"
+   ],
+   "about": "Show off your style with Dugout Diagonal, a teal, navy and white baseball pattern phone case. Sporty with a classic ballpark feel, it's a fun gift for baseball fans, players and team moms."
   },
   {
    "id": "calavera-cream",
@@ -753,7 +1083,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "brown",
+    "charcoal"
+   ],
+   "about": "Calavera Cream is a Day of the Dead sugar skull pattern phone case in white, brown and charcoal: colorful Mexican folk style. It makes a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "marigold-midnight",
@@ -766,7 +1102,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "black",
+    "navy",
+    "tan"
+   ],
+   "about": "Marigold Midnight wraps your phone in a black, navy and tan Day of the Dead sugar skull pattern: colorful Mexican folk style. It's a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "fiesta-noche",
@@ -779,7 +1121,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "black",
+    "brown",
+    "gray"
+   ],
+   "about": "Meet Fiesta Noche: a Day of the Dead sugar skull pattern phone case with black, brown and gray tones, colorful Mexican folk style. A festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "lavender-fiesta",
@@ -792,7 +1140,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "rust"
+   ],
+   "about": "Meet Lavender Fiesta: a Day of the Dead sugar skull pattern phone case with white, tan and rust tones, colorful Mexican folk style. A festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "chili-pepper-pink",
@@ -805,7 +1159,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "rust",
+    "gray"
+   ],
+   "about": "Chili Pepper Pink is a Day of the Dead sugar skull pattern phone case in cream, rust and gray: colorful Mexican folk style. It makes a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "neon-calaveras",
@@ -818,7 +1178,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "navy",
+    "charcoal",
+    "dusty rose"
+   ],
+   "about": "Show off your style with Neon Calaveras, a navy, charcoal and dusty rose Day of the Dead sugar skull pattern phone case. Colorful Mexican folk style, it's a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "marigold-garden",
@@ -831,7 +1197,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose",
+    "charcoal"
+   ],
+   "about": "Show off your style with Marigold Garden, a white, dusty rose and charcoal Day of the Dead sugar skull pattern phone case. Colorful Mexican folk style, it's a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "burgundy-fiesta",
@@ -844,7 +1216,11 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "chocolate brown"
+   ],
+   "about": "Show off your style with Burgundy Fiesta, a chocolate brown Day of the Dead sugar skull pattern phone case. Colorful Mexican folk style, it's a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "sugar-skull-noir",
@@ -857,7 +1233,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "black",
+    "navy",
+    "tan"
+   ],
+   "about": "Sugar Skull Noir wraps your phone in a black, navy and tan Day of the Dead sugar skull pattern: colorful Mexican folk style. It's a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "ofrenda-brights",
@@ -870,7 +1252,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "black",
+    "tan",
+    "navy"
+   ],
+   "about": "Show off your style with Ofrenda Brights, a black, tan and navy Day of the Dead sugar skull pattern phone case. Colorful Mexican folk style, it's a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "mariachi-night",
@@ -883,7 +1271,13 @@
     "product_id": "134745993",
     "zip_base": "day-of-the-dead-digital",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "black",
+    "gold",
+    "tan"
+   ],
+   "about": "Mariachi Night wraps your phone in a black, gold and tan Day of the Dead sugar skull pattern: colorful Mexican folk style. It's a festive pick for Dia de los Muertos and Halloween."
   },
   {
    "id": "periwinkle-navy-dots",
@@ -896,7 +1290,13 @@
     "product_id": "157791024",
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "lavender",
+    "navy",
+    "white"
+   ],
+   "about": "Periwinkle Navy Dots is a polka dot pattern phone case in lavender, navy and white: playful, retro and simple. It makes a cheerful gift for fans of classic prints."
   },
   {
    "id": "cherry-red-polka",
@@ -909,7 +1309,12 @@
     "product_id": "157791024",
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "burgundy",
+    "blush pink"
+   ],
+   "about": "Cherry Red Polka wraps your phone in a burgundy and blush pink polka dot pattern: playful, retro and simple. It's a cheerful gift for fans of classic prints."
   },
   {
    "id": "mustard-sunshine-dots",
@@ -922,7 +1327,12 @@
     "product_id": "157791024",
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "yellow",
+    "peach"
+   ],
+   "about": "Mustard Sunshine Dots is a polka dot pattern phone case in yellow and peach: playful, retro and simple. It makes a cheerful gift for fans of classic prints."
   },
   {
    "id": "chocolate-blush-dots",
@@ -935,7 +1345,13 @@
     "product_id": "157791024",
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "black",
+    "blush pink",
+    "chocolate brown"
+   ],
+   "about": "Chocolate Blush Dots wraps your phone in a black, blush pink and chocolate brown polka dot pattern: playful, retro and simple. It's a cheerful gift for fans of classic prints."
   },
   {
    "id": "olive-grove-dots",
@@ -949,7 +1365,12 @@
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 4
    },
-   "image_v": 2
+   "image_v": 2,
+   "colors": [
+    "forest green",
+    "beige"
+   ],
+   "about": "Olive Grove Dots wraps your phone in a forest green and beige polka dot pattern: playful, retro and simple. It's a cheerful gift for fans of classic prints."
   },
   {
    "id": "marigold-dots",
@@ -962,7 +1383,12 @@
     "product_id": "157791024",
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "orange",
+    "cream"
+   ],
+   "about": "Marigold Dots wraps your phone in an orange and cream polka dot pattern: playful, retro and simple. It's a cheerful gift for fans of classic prints."
   },
   {
    "id": "bubblegum-pop-dots",
@@ -975,7 +1401,12 @@
     "product_id": "157791024",
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "blush pink",
+    "coral"
+   ],
+   "about": "Bubblegum Pop Dots is a polka dot pattern phone case in blush pink and coral: playful, retro and simple. It makes a cheerful gift for fans of classic prints."
   },
   {
    "id": "plum-party-dots",
@@ -988,7 +1419,12 @@
     "product_id": "157791024",
     "zip_base": "64-polka-dot-seamless-pattern",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "purple",
+    "white"
+   ],
+   "about": "Plum Party Dots wraps your phone in a purple and white polka dot pattern: playful, retro and simple. It's a cheerful gift for fans of classic prints."
   },
   {
    "id": "retro-rocket-zigzag",
@@ -1001,7 +1437,13 @@
     "product_id": "163471667",
     "zip_base": "astronaut-space-seamless-pattern-bundle",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "navy",
+    "yellow",
+    "orange"
+   ],
+   "about": "Meet Retro Rocket Zigzag: an outer space and galaxy pattern phone case with navy, yellow and orange tones, out-of-this-world fun. A cool gift for astronauts at heart and space fans."
   },
   {
    "id": "sky-astronaut",
@@ -1014,7 +1456,11 @@
     "product_id": "163471667",
     "zip_base": "astronaut-space-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white"
+   ],
+   "about": "Show off your style with Sky Astronaut, a white outer space and galaxy pattern phone case. Out-of-this-world fun, it's a cool gift for astronauts at heart and space fans."
   },
   {
    "id": "ringed-planets",
@@ -1027,7 +1473,12 @@
     "product_id": "163471667",
     "zip_base": "astronaut-space-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "navy",
+    "white"
+   ],
+   "about": "Show off your style with Ringed Planets, a navy and white outer space and galaxy pattern phone case. Out-of-this-world fun, it's a cool gift for astronauts at heart and space fans."
   },
   {
    "id": "starry-midnight",
@@ -1040,7 +1491,12 @@
     "product_id": "163471667",
     "zip_base": "astronaut-space-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "navy",
+    "peach"
+   ],
+   "about": "Starry Midnight wraps your phone in a navy and peach celestial moon and stars pattern: dreamy, mystical and magical. It's a lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "violet-moon-stars",
@@ -1053,7 +1509,13 @@
     "product_id": "163471667",
     "zip_base": "astronaut-space-seamless-pattern-bundle",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "slate blue",
+    "tan",
+    "white"
+   ],
+   "about": "Violet Moon & Stars wraps your phone in a slate blue, tan and white celestial moon and stars pattern: dreamy, mystical and magical. It's a lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "teal-twinkle",
@@ -1066,7 +1528,12 @@
     "product_id": "163471667",
     "zip_base": "astronaut-space-seamless-pattern-bundle",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "black",
+    "sage green"
+   ],
+   "about": "Show off your style with Teal Twinkle, a black and sage green celestial moon and stars pattern phone case. Dreamy, mystical and magical, it's a lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "cream-cherry-picnic",
@@ -1079,7 +1546,12 @@
     "product_id": "163329125",
     "zip_base": "cherry-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "red"
+   ],
+   "about": "Show off your style with Cream Cherry Picnic, a white and red cherry pattern phone case. Sweet retro style, it's a cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "red-daisy-burst",
@@ -1092,7 +1564,13 @@
     "product_id": "163329125",
     "zip_base": "cherry-seamless-pattern-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "red",
+    "peach",
+    "white"
+   ],
+   "about": "Show off your style with Red Daisy Burst, a red, peach and white floral pattern phone case. Fresh, feminine and pretty, it's a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "mint-cherry-picnic",
@@ -1105,7 +1583,12 @@
     "product_id": "163329125",
     "zip_base": "cherry-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "red"
+   ],
+   "about": "Mint Cherry Picnic wraps your phone in a cream and red cherry pattern: sweet retro style. It's a cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "cherry-confetti-dots",
@@ -1118,7 +1601,13 @@
     "product_id": "163329125",
     "zip_base": "cherry-seamless-pattern-bundle",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "white",
+    "rust",
+    "sage green"
+   ],
+   "about": "Meet Cherry Confetti Dots: a polka dot pattern phone case with white, rust and sage green tones, playful, retro and simple. A cheerful gift for fans of classic prints."
   },
   {
    "id": "cherry-scallop-waves",
@@ -1131,7 +1620,13 @@
     "product_id": "163329125",
     "zip_base": "cherry-seamless-pattern-bundle",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "red",
+    "blush pink",
+    "rust"
+   ],
+   "about": "Meet Cherry Scallop Waves: a cherry pattern phone case with red, blush pink and rust tones, sweet retro style. A cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "petite-pink-roses",
@@ -1144,7 +1639,13 @@
     "product_id": "156675130",
     "zip_base": "chic-roses-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "mauve"
+   ],
+   "about": "Petite Pink Roses wraps your phone in a white, blush pink and mauve rose floral pattern: romantic and classic. It's a lovely gift for her, for Valentine's Day or Mother's Day."
   },
   {
    "id": "grand-blush-rose",
@@ -1157,7 +1658,13 @@
     "product_id": "156675130",
     "zip_base": "chic-roses-seamless-pattern-bundle",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "dusty rose",
+    "cream",
+    "rust"
+   ],
+   "about": "Show off your style with Grand Blush Rose, a dusty rose, cream and rust rose floral pattern phone case. Romantic and classic, it's a lovely gift for her, for Valentine's Day or Mother's Day."
   },
   {
    "id": "rose-garden-rows",
@@ -1171,7 +1678,12 @@
     "zip_base": "chic-roses-seamless-pattern-bundle",
     "image_no": 3
    },
-   "image_v": 2
+   "image_v": 2,
+   "colors": [
+    "white",
+    "dusty rose"
+   ],
+   "about": "Meet Rose Garden Rows: a rose floral pattern phone case with white and dusty rose tones, romantic and classic. A lovely gift for her, for Valentine's Day or Mother's Day."
   },
   {
    "id": "crimson-rosebuds",
@@ -1184,7 +1696,13 @@
     "product_id": "156675130",
     "zip_base": "chic-roses-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "burgundy",
+    "gray"
+   ],
+   "about": "Crimson Rosebuds is a rose floral pattern phone case in white, burgundy and gray: romantic and classic. It makes a lovely gift for her, for Valentine's Day or Mother's Day."
   },
   {
    "id": "rose-medallion",
@@ -1197,7 +1715,13 @@
     "product_id": "156675130",
     "zip_base": "chic-roses-seamless-pattern-bundle",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "charcoal"
+   ],
+   "about": "Show off your style with Rose Medallion, a white, blush pink and charcoal rose floral pattern phone case. Romantic and classic, it's a lovely gift for her, for Valentine's Day or Mother's Day."
   },
   {
    "id": "midnight-cherry-bows",
@@ -1210,7 +1734,13 @@
     "product_id": "149367060",
     "zip_base": "cute-cherry-seamless-pattern-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "black",
+    "navy",
+    "dusty rose"
+   ],
+   "about": "Midnight Cherry Bows is a cherry pattern phone case in black, navy and dusty rose: sweet retro style. It makes a cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "cherry-heart-garden",
@@ -1223,7 +1753,13 @@
     "product_id": "149367060",
     "zip_base": "cute-cherry-seamless-pattern-bundle",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "black",
+    "dusty rose",
+    "burgundy"
+   ],
+   "about": "Cherry Heart Garden wraps your phone in a black, dusty rose and burgundy cherry pattern: sweet retro style. It's a cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "aurora-cherries",
@@ -1236,7 +1772,13 @@
     "product_id": "149367060",
     "zip_base": "cute-cherry-seamless-pattern-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "charcoal",
+    "gray",
+    "forest green"
+   ],
+   "about": "Aurora Cherries wraps your phone in a charcoal, gray and forest green cherry pattern: sweet retro style. It's a cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "desert-sage-cactus",
@@ -1249,7 +1791,13 @@
     "product_id": "160363957",
     "zip_base": "desert-cactus-seamless-pattern-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "cream",
+    "gray",
+    "dusty rose"
+   ],
+   "about": "Show off your style with Desert Sage Cactus, a cream, gray and dusty rose cactus and desert pattern phone case. Sunny southwestern boho, it's a fun gift for plant lovers and desert dwellers."
   },
   {
    "id": "midnight-cactus-bloom",
@@ -1262,7 +1810,13 @@
     "product_id": "160363957",
     "zip_base": "desert-cactus-seamless-pattern-bundle",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "black",
+    "gray",
+    "navy"
+   ],
+   "about": "Midnight Cactus Bloom is a cactus and desert pattern phone case in black, gray and navy: sunny southwestern boho. It makes a fun gift for plant lovers and desert dwellers."
   },
   {
    "id": "prickly-pear-speckle",
@@ -1275,7 +1829,13 @@
     "product_id": "160363957",
     "zip_base": "desert-cactus-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "cream",
+    "charcoal",
+    "brown"
+   ],
+   "about": "Meet Prickly Pear Speckle: a cactus and desert pattern phone case with cream, charcoal and brown tones, sunny southwestern boho. A fun gift for plant lovers and desert dwellers."
   },
   {
    "id": "little-rockets",
@@ -1288,7 +1848,12 @@
     "product_id": "142926027",
     "zip_base": "kids-space-seamless-pattern-pack",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "cream",
+    "tan"
+   ],
+   "about": "Little Rockets wraps your phone in a cream and tan outer space and galaxy pattern: out-of-this-world fun. It's a cool gift for astronauts at heart and space fans."
   },
   {
    "id": "lilac-daisy-pop",
@@ -1301,7 +1866,13 @@
     "product_id": "163292198",
     "zip_base": "lavender-dream-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "lavender",
+    "peach",
+    "white"
+   ],
+   "about": "Lilac Daisy Pop wraps your phone in a lavender, peach and white lavender and wisteria floral pattern: soft purple and romantic. It's a pretty gift for lovers of purple flowers."
   },
   {
    "id": "pastel-ribbon-waves",
@@ -1314,7 +1885,13 @@
     "product_id": "163292198",
     "zip_base": "lavender-dream-seamless-pattern-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "lavender",
+    "peach",
+    "cream"
+   ],
+   "about": "Show off your style with Pastel Ribbon Waves, a lavender, peach and cream lavender and wisteria floral pattern phone case. Soft purple and romantic, it's a pretty gift for lovers of purple flowers."
   },
   {
    "id": "lilac-half-moons",
@@ -1327,7 +1904,13 @@
     "product_id": "163292198",
     "zip_base": "lavender-dream-seamless-pattern-bundle",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "white",
+    "mauve",
+    "peach"
+   ],
+   "about": "Meet Lilac Half Moons: a lavender and wisteria floral pattern phone case with white, mauve and peach tones, soft purple and romantic. A pretty gift for lovers of purple flowers."
   },
   {
    "id": "plum-moon-night",
@@ -1340,7 +1923,13 @@
     "product_id": "163292198",
     "zip_base": "lavender-dream-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "slate blue",
+    "blush pink",
+    "cream"
+   ],
+   "about": "Meet Plum Moon Night: a celestial moon and stars pattern phone case with slate blue, blush pink and cream tones, dreamy, mystical and magical. A lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "violet-sparkle-sky",
@@ -1353,7 +1942,12 @@
     "product_id": "163292198",
     "zip_base": "lavender-dream-seamless-pattern-bundle",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "slate blue",
+    "blush pink"
+   ],
+   "about": "Meet Violet Sparkle Sky: a celestial moon and stars pattern phone case with slate blue and blush pink tones, dreamy, mystical and magical. A lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "watercolor-bubble-dots",
@@ -1366,7 +1960,12 @@
     "product_id": "149323449",
     "zip_base": "pastel-polka-dot-seamless-pattern",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "white",
+    "mauve"
+   ],
+   "about": "Show off your style with Watercolor Bubble Dots, a white and mauve polka dot pattern phone case. Playful, retro and simple, it's a cheerful gift for fans of classic prints."
   },
   {
    "id": "lilac-gold-dots",
@@ -1379,7 +1978,13 @@
     "product_id": "149323449",
     "zip_base": "pastel-polka-dot-seamless-pattern",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose",
+    "mauve"
+   ],
+   "about": "Meet Lilac Gold Dots: a polka dot pattern phone case with white, dusty rose and mauve tones, playful, retro and simple. A cheerful gift for fans of classic prints."
   },
   {
    "id": "amethyst-bubbles",
@@ -1392,7 +1997,12 @@
     "product_id": "149323449",
     "zip_base": "pastel-polka-dot-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "lavender"
+   ],
+   "about": "Amethyst Bubbles is a polka dot pattern phone case in white and lavender: playful, retro and simple. It makes a cheerful gift for fans of classic prints."
   },
   {
    "id": "wisteria-cascade",
@@ -1405,7 +2015,13 @@
     "product_id": "156921102",
     "zip_base": "purple-wisteria-seamless-pattern-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "white",
+    "gray",
+    "slate blue"
+   ],
+   "about": "Wisteria Cascade wraps your phone in a white, gray and slate blue lavender and wisteria floral pattern: soft purple and romantic. It's a pretty gift for lovers of purple flowers."
   },
   {
    "id": "wisteria-breeze",
@@ -1418,7 +2034,13 @@
     "product_id": "156921102",
     "zip_base": "purple-wisteria-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "gray",
+    "sage green"
+   ],
+   "about": "Wisteria Breeze wraps your phone in a white, gray and sage green lavender and wisteria floral pattern: soft purple and romantic. It's a pretty gift for lovers of purple flowers."
   },
   {
    "id": "wisteria-trellis",
@@ -1431,7 +2053,13 @@
     "product_id": "156921102",
     "zip_base": "purple-wisteria-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "slate blue",
+    "gray"
+   ],
+   "about": "Wisteria Trellis wraps your phone in a white, slate blue and gray lavender and wisteria floral pattern: soft purple and romantic. It's a pretty gift for lovers of purple flowers."
   },
   {
    "id": "wisteria-ivy",
@@ -1444,7 +2072,13 @@
     "product_id": "156921102",
     "zip_base": "purple-wisteria-seamless-pattern-bundle",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "white",
+    "charcoal",
+    "gray"
+   ],
+   "about": "Meet Wisteria & Ivy: a lavender and wisteria floral pattern phone case with white, charcoal and gray tones, soft purple and romantic. A pretty gift for lovers of purple flowers."
   },
   {
    "id": "ruby-scallops",
@@ -1457,7 +2091,13 @@
     "product_id": "163513107",
     "zip_base": "rose-floral-seamless-pattern-bundle",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "red",
+    "white",
+    "pink"
+   ],
+   "about": "Ruby Scallops is a retro vintage pattern phone case in red, white and pink: groovy 70s-inspired style. It makes a fun gift for vintage and retro fans."
   },
   {
    "id": "navy-rosebud",
@@ -1470,7 +2110,12 @@
     "product_id": "163513107",
     "zip_base": "rose-floral-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "navy",
+    "beige"
+   ],
+   "about": "Navy Rosebud is a rose floral pattern phone case in navy and beige: romantic and classic. It makes a lovely gift for her, for Valentine's Day or Mother's Day."
   },
   {
    "id": "valentine-dot-party",
@@ -1483,7 +2128,13 @@
     "product_id": "163513107",
     "zip_base": "rose-floral-seamless-pattern-bundle",
     "image_no": 7
-   }
+   },
+   "colors": [
+    "red",
+    "white",
+    "tan"
+   ],
+   "about": "Valentine Dot Party wraps your phone in a red, white and tan polka dot pattern: playful, retro and simple. It's a cheerful gift for fans of classic prints."
   },
   {
    "id": "cream-bunny-hop",
@@ -1496,7 +2147,11 @@
     "product_id": "163318124",
     "zip_base": "spring-bunny-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white"
+   ],
+   "about": "Cream Bunny Hop wraps your phone in a white bunny rabbit pattern: soft, sweet and playful. It's an adorable gift for bunny lovers and Easter."
   },
   {
    "id": "mint-bunny-hop",
@@ -1509,7 +2164,12 @@
     "product_id": "163318124",
     "zip_base": "spring-bunny-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "cream",
+    "mint"
+   ],
+   "about": "Mint Bunny Hop wraps your phone in a cream and mint bunny rabbit pattern: soft, sweet and playful. It's an adorable gift for bunny lovers and Easter."
   },
   {
    "id": "pastel-egg-hunt",
@@ -1522,7 +2182,12 @@
     "product_id": "163318124",
     "zip_base": "spring-bunny-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink"
+   ],
+   "about": "Pastel Egg Hunt wraps your phone in a white and blush pink Easter pattern: pastel spring cheer. It's a sweet pick for Easter baskets and spring."
   },
   {
    "id": "bunny-scallop-tea",
@@ -1535,7 +2200,12 @@
     "product_id": "163641167",
     "zip_base": "tea-party-bunny-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "pink",
+    "white"
+   ],
+   "about": "Bunny Scallop Tea is a bunny rabbit pattern phone case in pink and white: soft, sweet and playful. It makes an adorable gift for bunny lovers and Easter."
   },
   {
    "id": "buttercream-cherries",
@@ -1548,7 +2218,13 @@
     "product_id": "143465710",
     "zip_base": "sweet-cherry-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "burgundy",
+    "sage green"
+   ],
+   "about": "Meet Buttercream Cherries: a cherry pattern phone case with cream, burgundy and sage green tones, sweet retro style. A cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "cherry-daisy-meadow",
@@ -1561,7 +2237,13 @@
     "product_id": "143465710",
     "zip_base": "sweet-cherry-seamless-pattern-bundle",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "cream",
+    "burgundy",
+    "gray"
+   ],
+   "about": "Cherry Daisy Meadow is a cherry pattern phone case in cream, burgundy and gray: sweet retro style. It makes a cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "cherry-blossom-bough",
@@ -1574,7 +2256,13 @@
     "product_id": "143465710",
     "zip_base": "sweet-cherry-seamless-pattern-bundle",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "white",
+    "brown",
+    "gray"
+   ],
+   "about": "Meet Cherry Blossom Bough: a cherry pattern phone case with white, brown and gray tones, sweet retro style. A cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "sage-cherry-hearts",
@@ -1587,7 +2275,13 @@
     "product_id": "143465710",
     "zip_base": "sweet-cherry-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "light gray",
+    "rust",
+    "gray"
+   ],
+   "about": "Sage Cherry Hearts wraps your phone in a light gray, rust and gray cherry pattern: sweet retro style. It's a cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "noir-cherries",
@@ -1600,7 +2294,13 @@
     "product_id": "143465710",
     "zip_base": "sweet-cherry-seamless-pattern-bundle",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "black",
+    "red",
+    "light gray"
+   ],
+   "about": "Meet Noir Cherries: a cherry pattern phone case with black, red and light gray tones, sweet retro style. A cute gift for anyone who loves fruity, vintage-inspired prints."
   },
   {
    "id": "protea-garden",
@@ -1613,7 +2313,13 @@
     "product_id": "160761419",
     "zip_base": "succulent-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "sage green",
+    "gray"
+   ],
+   "about": "Show off your style with Protea Garden, a white, sage green and gray floral pattern phone case. Fresh, feminine and pretty, it's a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "watercolor-bunny-meadow",
@@ -1626,7 +2332,13 @@
     "product_id": "74254958",
     "zip_base": "watercolor-bunny-seamless-pattern-bundle",
     "image_no": 11
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "sage green"
+   ],
+   "about": "Watercolor Bunny Meadow is a bunny rabbit pattern phone case in white, blush pink and sage green: soft, sweet and playful. It makes an adorable gift for bunny lovers and Easter."
   },
   {
    "id": "rainbow-mist-bunny",
@@ -1639,7 +2351,13 @@
     "product_id": "74254958",
     "zip_base": "watercolor-bunny-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "peach",
+    "tan"
+   ],
+   "about": "Meet Rainbow Mist Bunny: a bunny rabbit pattern phone case with white, peach and tan tones, soft, sweet and playful. An adorable gift for bunny lovers and Easter."
   },
   {
    "id": "bunny-bunch",
@@ -1652,7 +2370,13 @@
     "product_id": "74254958",
     "zip_base": "watercolor-bunny-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "peach",
+    "mauve"
+   ],
+   "about": "Meet Bunny Bunch: a bunny rabbit pattern phone case with white, peach and mauve tones, soft, sweet and playful. An adorable gift for bunny lovers and Easter."
   },
   {
    "id": "poppy-field-bunny",
@@ -1665,7 +2389,12 @@
     "product_id": "74254958",
     "zip_base": "watercolor-bunny-seamless-pattern-bundle",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "white",
+    "tan"
+   ],
+   "about": "Poppy Field Bunny wraps your phone in a white and tan bunny rabbit pattern: soft, sweet and playful. It's an adorable gift for bunny lovers and Easter."
   },
   {
    "id": "burgundy-arts-crafts",
@@ -1678,7 +2407,13 @@
     "product_id": "153346089",
     "zip_base": "william-morris-floral-paper-bundle",
     "image_no": 10
-   }
+   },
+   "colors": [
+    "brown",
+    "charcoal",
+    "gray"
+   ],
+   "about": "Burgundy Arts & Crafts wraps your phone in a brown, charcoal and gray vintage botanical pattern: classic garden illustration style. It's an elegant gift for plant and gardening lovers."
   },
   {
    "id": "plum-acanthus",
@@ -1691,7 +2426,13 @@
     "product_id": "153346089",
     "zip_base": "william-morris-floral-paper-bundle",
     "image_no": 12
-   }
+   },
+   "colors": [
+    "charcoal",
+    "olive",
+    "brown"
+   ],
+   "about": "Plum Acanthus is a vintage botanical pattern phone case in charcoal, olive and brown: classic garden illustration style. It makes an elegant gift for plant and gardening lovers."
   },
   {
    "id": "garnet-damask-garden",
@@ -1704,7 +2445,13 @@
     "product_id": "153346089",
     "zip_base": "william-morris-floral-paper-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "brown",
+    "charcoal",
+    "gray"
+   ],
+   "about": "Garnet Damask Garden wraps your phone in a brown, charcoal and gray vintage botanical pattern: classic garden illustration style. It's an elegant gift for plant and gardening lovers."
   },
   {
    "id": "mulberry-leaf-tapestry",
@@ -1717,7 +2464,13 @@
     "product_id": "153346089",
     "zip_base": "william-morris-floral-paper-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "charcoal",
+    "gray",
+    "olive"
+   ],
+   "about": "Show off your style with Mulberry Leaf Tapestry, a charcoal, gray and olive vintage botanical pattern phone case. Classic garden illustration style, it's an elegant gift for plant and gardening lovers."
   },
   {
    "id": "periwinkle-peony-garden",
@@ -1730,7 +2483,13 @@
     "product_id": "86101502",
     "zip_base": "william-morris-inspired-pastel-patterns",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "lavender",
+    "gray",
+    "blush pink"
+   ],
+   "about": "Meet Periwinkle Peony Garden: a vintage botanical pattern phone case with lavender, gray and blush pink tones, classic garden illustration style. An elegant gift for plant and gardening lovers."
   },
   {
    "id": "sage-blossom-tapestry",
@@ -1743,7 +2502,13 @@
     "product_id": "86101502",
     "zip_base": "william-morris-inspired-pastel-patterns",
     "image_no": 8
-   }
+   },
+   "colors": [
+    "beige",
+    "olive",
+    "tan"
+   ],
+   "about": "Sage Blossom Tapestry is a vintage botanical pattern phone case in beige, olive and tan: classic garden illustration style. It makes an elegant gift for plant and gardening lovers."
   },
   {
    "id": "bluebell-lily-panel",
@@ -1756,7 +2521,13 @@
     "product_id": "86101502",
     "zip_base": "william-morris-inspired-pastel-patterns",
     "image_no": 9
-   }
+   },
+   "colors": [
+    "lavender",
+    "light gray",
+    "dusty blue"
+   ],
+   "about": "Bluebell Lily Panel is a vintage botanical pattern phone case in lavender, light gray and dusty blue: classic garden illustration style. It makes an elegant gift for plant and gardening lovers."
   },
   {
    "id": "cocoa-heart-swirl",
@@ -1769,7 +2540,13 @@
     "product_id": "98193433",
     "zip_base": "brown-cozy-hearts-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "rust"
+   ],
+   "about": "Cocoa Heart Swirl is a Valentine's Day pattern phone case in black, chocolate brown and rust: sweet, romantic and full of love. It makes a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "chocolate-love-notes",
@@ -1782,7 +2559,13 @@
     "product_id": "98193433",
     "zip_base": "brown-cozy-hearts-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "olive"
+   ],
+   "about": "Meet Chocolate Love Notes: a Valentine's Day pattern phone case with black, chocolate brown and olive tones, sweet, romantic and full of love. A cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "blush-heart-lattice",
@@ -1795,7 +2578,12 @@
     "product_id": "141727138",
     "zip_base": "cute-valentine-hearts-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "blush pink",
+    "beige"
+   ],
+   "about": "Meet Blush Heart Lattice: a Valentine's Day pattern phone case with blush pink and beige tones, sweet, romantic and full of love. A cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "midnight-heart-lattice",
@@ -1808,7 +2596,13 @@
     "product_id": "141727138",
     "zip_base": "cute-valentine-hearts-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "navy",
+    "blush pink",
+    "purple"
+   ],
+   "about": "Show off your style with Midnight Heart Lattice, a navy, blush pink and purple Valentine's Day pattern phone case. Sweet, romantic and full of love, it's a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "mint-heart-rows",
@@ -1821,7 +2615,13 @@
     "product_id": "160720161",
     "zip_base": "pastel-floral-hearts-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "mint",
+    "sage green"
+   ],
+   "about": "Mint Heart Rows is a Valentine's Day pattern phone case in white, mint and sage green: sweet, romantic and full of love. It makes a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "seafoam-heart-damask",
@@ -1834,7 +2634,12 @@
     "product_id": "160720161",
     "zip_base": "pastel-floral-hearts-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "mint",
+    "white"
+   ],
+   "about": "Meet Seafoam Heart Damask: a Valentine's Day pattern phone case with mint and white tones, sweet, romantic and full of love. A cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "navy-medallion",
@@ -1847,7 +2652,13 @@
     "product_id": "913783",
     "zip_base": "beautiful-mandala-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "navy",
+    "black",
+    "dusty blue"
+   ],
+   "about": "Navy Medallion wraps your phone in a navy, black and dusty blue mandala pattern: intricate, boho and calming. It's a peaceful gift for yoga and boho lovers."
   },
   {
    "id": "rose-cobalt-kaleidoscope",
@@ -1860,7 +2671,13 @@
     "product_id": "6946791",
     "zip_base": "colorful-boho-mandala-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "dusty rose",
+    "dusty blue",
+    "turquoise"
+   ],
+   "about": "Rose Cobalt Kaleidoscope is a mandala pattern phone case in dusty rose, dusty blue and turquoise: intricate, boho and calming. It makes a peaceful gift for yoga and boho lovers."
   },
   {
    "id": "gilded-mandala-night",
@@ -1873,7 +2690,13 @@
     "product_id": "49826972",
     "zip_base": "luxury-mandala-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "gold"
+   ],
+   "about": "Gilded Mandala Night wraps your phone in a black, chocolate brown and gold mandala pattern: intricate, boho and calming. It's a peaceful gift for yoga and boho lovers."
   },
   {
    "id": "gold-lace-mandala",
@@ -1886,7 +2709,13 @@
     "product_id": "49826972",
     "zip_base": "luxury-mandala-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "olive"
+   ],
+   "about": "Meet Gold Lace Mandala: a mandala pattern phone case with black, chocolate brown and olive tones, intricate, boho and calming. A peaceful gift for yoga and boho lovers."
   },
   {
    "id": "monstera-medallion",
@@ -1899,7 +2728,13 @@
     "product_id": "165079533",
     "zip_base": "monstera-mandala-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "forest green",
+    "tan",
+    "sage green"
+   ],
+   "about": "Monstera Medallion is a mandala pattern phone case in forest green, tan and sage green: intricate, boho and calming. It makes a peaceful gift for yoga and boho lovers."
   },
   {
    "id": "citrine-tile-medallion",
@@ -1912,7 +2747,13 @@
     "product_id": "160720161",
     "zip_base": "pastel-floral-hearts-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "cream",
+    "mint",
+    "olive"
+   ],
+   "about": "Citrine Tile Medallion is a mandala pattern phone case in cream, mint and olive: intricate, boho and calming. It makes a peaceful gift for yoga and boho lovers."
   },
   {
    "id": "scarf-season-penguins",
@@ -1925,7 +2766,13 @@
     "product_id": "21307706",
     "zip_base": "cute-penguin-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "sky blue",
+    "red",
+    "white"
+   ],
+   "about": "Meet Scarf Season Penguins: a penguin pattern phone case with sky blue, red and white tones, cute and wintry. An adorable gift for penguin lovers."
   },
   {
    "id": "lavender-penguin-party",
@@ -1938,7 +2785,12 @@
     "product_id": "81165308",
     "zip_base": "pastel-penguin-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "lavender",
+    "white"
+   ],
+   "about": "Lavender Penguin Party is a penguin pattern phone case in lavender and white: cute and wintry. It makes an adorable gift for penguin lovers."
   },
   {
    "id": "pink-whale-island",
@@ -1951,7 +2803,13 @@
     "product_id": "2029476",
     "zip_base": "cute-colorful-whale-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "mint",
+    "white",
+    "sky blue"
+   ],
+   "about": "Meet Pink Whale Island: an ocean and beach pattern phone case with mint, white and sky blue tones, breezy coastal summer style. A great gift for beach lovers and vacationers."
   },
   {
    "id": "moonlit-whales",
@@ -1964,7 +2822,13 @@
     "product_id": "5104830",
     "zip_base": "magical-whale-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "charcoal",
+    "sage green",
+    "white"
+   ],
+   "about": "Show off your style with Moonlit Whales, a charcoal, sage green and white ocean and beach pattern phone case. Breezy coastal summer style, it's a great gift for beach lovers and vacationers."
   },
   {
    "id": "little-whale-parade",
@@ -1977,7 +2841,13 @@
     "product_id": "163317925",
     "zip_base": "whale-ocean-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "dusty blue",
+    "slate blue"
+   ],
+   "about": "Show off your style with Little Whale Parade, a white, dusty blue and slate blue ocean and beach pattern phone case. Breezy coastal summer style, it's a great gift for beach lovers and vacationers."
   },
   {
    "id": "night-swim-whales",
@@ -1990,7 +2860,12 @@
     "product_id": "163317925",
     "zip_base": "whale-ocean-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "navy",
+    "dusty blue"
+   ],
+   "about": "Meet Night Swim Whales: an ocean and beach pattern phone case with navy and dusty blue tones, breezy coastal summer style. A great gift for beach lovers and vacationers."
   },
   {
    "id": "coral-whale-parade",
@@ -2003,7 +2878,13 @@
     "product_id": "163317925",
     "zip_base": "whale-ocean-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "dusty blue",
+    "slate blue"
+   ],
+   "about": "Coral Whale Parade wraps your phone in a cream, dusty blue and slate blue ocean and beach pattern: breezy coastal summer style. It's a great gift for beach lovers and vacationers."
   },
   {
    "id": "ocean-ribbon-waves",
@@ -2016,7 +2897,13 @@
     "product_id": "163317925",
     "zip_base": "whale-ocean-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "dusty blue",
+    "navy",
+    "white"
+   ],
+   "about": "Ocean Ribbon Waves wraps your phone in a dusty blue, navy and white ocean and beach pattern: breezy coastal summer style. It's a great gift for beach lovers and vacationers."
   },
   {
    "id": "blue-seigaiha-rings",
@@ -2029,7 +2916,12 @@
     "product_id": "163317925",
     "zip_base": "whale-ocean-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "dusty blue",
+    "white"
+   ],
+   "about": "Meet Blue Seigaiha Rings: a Japanese wave pattern phone case with dusty blue and white tones, classic ukiyo-e inspired style. A great gift for surfers, ocean lovers and Japanese art fans."
   },
   {
    "id": "woodland-pals-sketch",
@@ -2042,7 +2934,13 @@
     "product_id": "69580068",
     "zip_base": "cute-woodland-animals-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "black",
+    "blush pink"
+   ],
+   "about": "Show off your style with Woodland Pals Sketch, a white, black and blush pink cute animal pattern phone case. Playful and kawaii, it's a happy gift for animal lovers of any age."
   },
   {
    "id": "fox-mushroom-forest",
@@ -2055,7 +2953,13 @@
     "product_id": "158025734",
     "zip_base": "woodland-fox-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "forest green",
+    "rust",
+    "black"
+   ],
+   "about": "Meet Fox Mushroom Forest: a cute animal pattern phone case with forest green, rust and black tones, playful and kawaii. A happy gift for animal lovers of any age."
   },
   {
    "id": "sakura-surf",
@@ -2068,7 +2972,13 @@
     "product_id": "143855319",
     "zip_base": "japanese-sakura-wave-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "lavender",
+    "blush pink",
+    "dusty blue"
+   ],
+   "about": "Show off your style with Sakura Surf, a lavender, blush pink and dusty blue Japanese wave pattern phone case. Classic ukiyo-e inspired style, it's a great gift for surfers, ocean lovers and Japanese art fans."
   },
   {
    "id": "great-wave-blossoms",
@@ -2081,7 +2991,13 @@
     "product_id": "143855319",
     "zip_base": "japanese-sakura-wave-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "cream",
+    "lavender",
+    "slate blue"
+   ],
+   "about": "Great Wave Blossoms wraps your phone in a cream, lavender and slate blue Japanese wave pattern: classic ukiyo-e inspired style. It's a great gift for surfers, ocean lovers and Japanese art fans."
   },
   {
    "id": "cherry-branch-swell",
@@ -2094,7 +3010,13 @@
     "product_id": "143855319",
     "zip_base": "japanese-sakura-wave-pattern-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "light gray",
+    "slate blue",
+    "dusty blue"
+   ],
+   "about": "Cherry Branch Swell wraps your phone in a light gray, slate blue and dusty blue Japanese wave pattern: classic ukiyo-e inspired style. It's a great gift for surfers, ocean lovers and Japanese art fans."
   },
   {
    "id": "lavender-sakura-tide",
@@ -2107,7 +3029,13 @@
     "product_id": "143855319",
     "zip_base": "japanese-sakura-wave-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "light gray",
+    "sage green",
+    "slate blue"
+   ],
+   "about": "Show off your style with Lavender Sakura Tide, a light gray, sage green and slate blue Japanese wave pattern phone case. Classic ukiyo-e inspired style, it's a great gift for surfers, ocean lovers and Japanese art fans."
   },
   {
    "id": "navy-gold-seigaiha",
@@ -2120,7 +3048,13 @@
     "product_id": "163417907",
     "zip_base": "navy-and-gold-seigaiha-wave",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "cream",
+    "navy"
+   ],
+   "about": "Navy Gold Seigaiha is a Japanese wave pattern phone case in black, cream and navy: classic ukiyo-e inspired style. It makes a great gift for surfers, ocean lovers and Japanese art fans."
   },
   {
    "id": "lemon-pop-check",
@@ -2133,7 +3067,13 @@
     "product_id": "97984021",
     "zip_base": "lemon-seamless-pattern-purple-background",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "yellow",
+    "lavender",
+    "blush pink"
+   ],
+   "about": "Lemon Pop Check is a lemon pattern phone case in yellow, lavender and blush pink: bright, zesty and Mediterranean. It makes a sunny gift for summer lovers."
   },
   {
    "id": "lilac-lemon-picnic",
@@ -2146,7 +3086,13 @@
     "product_id": "97984021",
     "zip_base": "lemon-seamless-pattern-purple-background",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "yellow",
+    "white",
+    "lavender"
+   ],
+   "about": "Lilac Lemon Picnic wraps your phone in a yellow, white and lavender lemon pattern: bright, zesty and Mediterranean. It's a sunny gift for summer lovers."
   },
   {
    "id": "lemon-grove-watercolor",
@@ -2159,7 +3105,13 @@
     "product_id": "148092521",
     "zip_base": "watercolor-summer-lemon-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "peach",
+    "sage green"
+   ],
+   "about": "Show off your style with Lemon Grove Watercolor, a cream, peach and sage green lemon pattern phone case. Bright, zesty and Mediterranean, it's a sunny gift for summer lovers."
   },
   {
    "id": "hot-pink-plaid",
@@ -2172,7 +3124,12 @@
     "product_id": "156527773",
     "zip_base": "pink-gingham-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "hot pink",
+    "white"
+   ],
+   "about": "Hot Pink Plaid is a gingham plaid pattern phone case in hot pink and white: classic picnic-check charm. It makes a timeless gift for preppy and country styles."
   },
   {
    "id": "peony-gingham",
@@ -2185,7 +3142,12 @@
     "product_id": "156527773",
     "zip_base": "pink-gingham-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "blush pink",
+    "cream"
+   ],
+   "about": "Show off your style with Peony Gingham, a blush pink and cream gingham plaid pattern phone case. Classic picnic-check charm, it's a timeless gift for preppy and country styles."
   },
   {
    "id": "rose-brushstroke-check",
@@ -2198,7 +3160,12 @@
     "product_id": "156527773",
     "zip_base": "pink-gingham-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "beige",
+    "dusty rose"
+   ],
+   "about": "Show off your style with Rose Brushstroke Check, a beige and dusty rose gingham plaid pattern phone case. Classic picnic-check charm, it's a timeless gift for preppy and country styles."
   },
   {
    "id": "sage-picnic-check",
@@ -2211,7 +3178,12 @@
     "product_id": "166111013",
     "zip_base": "sage-gingham-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "sage green",
+    "white"
+   ],
+   "about": "Sage Picnic Check wraps your phone in a sage green and white gingham plaid pattern: classic picnic-check charm. It's a timeless gift for preppy and country styles."
   },
   {
    "id": "sunny-daisy-check",
@@ -2224,7 +3196,13 @@
     "product_id": "158502234",
     "zip_base": "yellow-daisy-gingham-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "yellow",
+    "orange",
+    "white"
+   ],
+   "about": "Meet Sunny Daisy Check: a gingham plaid pattern phone case with yellow, orange and white tones, classic picnic-check charm. A timeless gift for preppy and country styles."
   },
   {
    "id": "daisy-field-gold",
@@ -2237,7 +3215,13 @@
     "product_id": "158502234",
     "zip_base": "yellow-daisy-gingham-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "yellow",
+    "white",
+    "blush pink"
+   ],
+   "about": "Daisy Field Gold is a gingham plaid pattern phone case in yellow, white and blush pink: classic picnic-check charm. It makes a timeless gift for preppy and country styles."
   },
   {
    "id": "butter-daisy-gingham",
@@ -2250,7 +3234,13 @@
     "product_id": "158502234",
     "zip_base": "yellow-daisy-gingham-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "yellow",
+    "cream",
+    "peach"
+   ],
+   "about": "Butter Daisy Gingham is a gingham plaid pattern phone case in yellow, cream and peach: classic picnic-check charm. It makes a timeless gift for preppy and country styles."
   },
   {
    "id": "gold-vein-marble",
@@ -2263,7 +3253,12 @@
     "product_id": "94384021",
     "zip_base": "marble-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "gold"
+   ],
+   "about": "Show off your style with Gold Vein Marble, a white and gold marble pattern phone case. Sleek, luxe and minimal, it's a chic gift for fans of clean, elegant style."
   },
   {
    "id": "cotton-candy-marble",
@@ -2276,7 +3271,13 @@
     "product_id": "94385413",
     "zip_base": "pastel-marble-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "blush pink",
+    "white",
+    "lavender"
+   ],
+   "about": "Meet Cotton Candy Marble: a marble pattern phone case with blush pink, white and lavender tones, sleek, luxe and minimal. A chic gift for fans of clean, elegant style."
   },
   {
    "id": "neon-swirl-marble",
@@ -2289,7 +3290,13 @@
     "product_id": "94386257",
     "zip_base": "rainbow-marble-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "hot pink",
+    "turquoise",
+    "mauve"
+   ],
+   "about": "Neon Swirl Marble wraps your phone in a hot pink, turquoise and mauve marble pattern: sleek, luxe and minimal. It's a chic gift for fans of clean, elegant style."
   },
   {
    "id": "blue-rose-garden",
@@ -2302,7 +3309,13 @@
     "product_id": "8854837",
     "zip_base": "sapphire-lemon-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "sage green",
+    "slate blue"
+   ],
+   "about": "Meet Blue Rose Garden: a floral pattern phone case with white, sage green and slate blue tones, fresh, feminine and pretty. A lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "teal-rose-garden",
@@ -2315,7 +3328,13 @@
     "product_id": "8854837",
     "zip_base": "sapphire-lemon-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "slate blue",
+    "cream",
+    "sage green"
+   ],
+   "about": "Show off your style with Teal Rose Garden, a slate blue, cream and sage green floral pattern phone case. Fresh, feminine and pretty, it's a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "violet-meadow-splash",
@@ -2328,7 +3347,13 @@
     "product_id": "142393561",
     "zip_base": "wildflower-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "turquoise",
+    "sky blue",
+    "lavender"
+   ],
+   "about": "Violet Meadow Splash is a wildflower floral pattern phone case in turquoise, sky blue and lavender: free-spirited meadow charm. It makes a pretty gift for nature and flower lovers."
   },
   {
    "id": "lilac-pansy-field",
@@ -2341,7 +3366,13 @@
     "product_id": "142393561",
     "zip_base": "wildflower-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "charcoal",
+    "mauve"
+   ],
+   "about": "Lilac Pansy Field wraps your phone in a white, charcoal and mauve wildflower floral pattern: free-spirited meadow charm. It's a pretty gift for nature and flower lovers."
   },
   {
    "id": "pansy-bouquet",
@@ -2354,7 +3385,13 @@
     "product_id": "142393561",
     "zip_base": "wildflower-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "charcoal",
+    "mauve"
+   ],
+   "about": "Pansy Bouquet wraps your phone in a white, charcoal and mauve wildflower floral pattern: free-spirited meadow charm. It's a pretty gift for nature and flower lovers."
   },
   {
    "id": "midnight-meadow",
@@ -2367,7 +3404,13 @@
     "product_id": "149936800",
     "zip_base": "wildflower-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "olive"
+   ],
+   "about": "Midnight Meadow is a wildflower floral pattern phone case in black, chocolate brown and olive: free-spirited meadow charm. It makes a pretty gift for nature and flower lovers."
   },
   {
    "id": "moonflower-noir",
@@ -2380,7 +3423,13 @@
     "product_id": "149936800",
     "zip_base": "wildflower-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "black",
+    "beige",
+    "chocolate brown"
+   ],
+   "about": "Meet Moonflower Noir: a wildflower floral pattern phone case with black, beige and chocolate brown tones, free-spirited meadow charm. A pretty gift for nature and flower lovers."
   },
   {
    "id": "poppy-meadow-cream",
@@ -2393,7 +3442,13 @@
     "product_id": "149936800",
     "zip_base": "wildflower-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "olive",
+    "tan"
+   ],
+   "about": "Poppy Meadow Cream is a wildflower floral pattern phone case in white, olive and tan: free-spirited meadow charm. It makes a pretty gift for nature and flower lovers."
   },
   {
    "id": "peach-blossom-breeze",
@@ -2406,7 +3461,13 @@
     "product_id": "149936800",
     "zip_base": "wildflower-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "tan"
+   ],
+   "about": "Show off your style with Peach Blossom Breeze, a white, blush pink and tan wildflower floral pattern phone case. Free-spirited meadow charm, it's a pretty gift for nature and flower lovers."
   },
   {
    "id": "cocoa-blossom-scatter",
@@ -2419,7 +3480,13 @@
     "product_id": "160720161",
     "zip_base": "pastel-floral-hearts-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "gray",
+    "brown"
+   ],
+   "about": "Show off your style with Cocoa Blossom Scatter, a white, gray and brown wildflower floral pattern phone case. Free-spirited meadow charm, it's a pretty gift for nature and flower lovers."
   },
   {
    "id": "sage-vine-damask",
@@ -2432,7 +3499,13 @@
     "product_id": "160720161",
     "zip_base": "pastel-floral-hearts-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "sage green"
+   ],
+   "about": "Sage Vine Damask is a floral pattern phone case in white, tan and sage green: fresh, feminine and pretty. It makes a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "midnight-rodeo",
@@ -2445,7 +3518,13 @@
     "product_id": "164451151",
     "zip_base": "western-cowboy-patterns",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "chocolate brown",
+    "mustard",
+    "dusty blue"
+   ],
+   "about": "Meet Midnight Rodeo: a cowboy western pattern phone case with chocolate brown, mustard and dusty blue tones, rodeo-ready country style. A great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "boots-horseshoes",
@@ -2458,7 +3537,13 @@
     "product_id": "164451151",
     "zip_base": "western-cowboy-patterns",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "rust",
+    "gold"
+   ],
+   "about": "Meet Boots & Horseshoes: a cowboy western pattern phone case with cream, rust and gold tones, rodeo-ready country style. A great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "lasso-sky",
@@ -2471,7 +3556,13 @@
     "product_id": "164451151",
     "zip_base": "western-cowboy-patterns",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "light gray",
+    "gold",
+    "olive"
+   ],
+   "about": "Lasso Sky wraps your phone in a light gray, gold and olive cowboy western pattern: rodeo-ready country style. It's a great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "desert-stetson",
@@ -2484,7 +3575,13 @@
     "product_id": "98748719",
     "zip_base": "cowboy-hat-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "tan",
+    "peach",
+    "gold"
+   ],
+   "about": "Show off your style with Desert Stetson, a tan, peach and gold cowboy western pattern phone case. Rodeo-ready country style, it's a great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "wildflower-hat-band",
@@ -2497,7 +3594,13 @@
     "product_id": "98748719",
     "zip_base": "cowboy-hat-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "rust",
+    "chocolate brown",
+    "gold"
+   ],
+   "about": "Show off your style with Wildflower Hat Band, a rust, chocolate brown and gold cowboy western pattern phone case. Rodeo-ready country style, it's a great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "high-plains-hat",
@@ -2510,7 +3613,13 @@
     "product_id": "98748719",
     "zip_base": "cowboy-hat-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "tan",
+    "white",
+    "olive"
+   ],
+   "about": "High Plains Hat wraps your phone in a tan, white and olive cowboy western pattern: rodeo-ready country style. It's a great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "barnyard-mustangs",
@@ -2523,7 +3632,13 @@
     "product_id": "130011890",
     "zip_base": "rustic-watercolor-horse-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "sage green",
+    "blush pink"
+   ],
+   "about": "Meet Barnyard Mustangs: a cowboy western pattern phone case with cream, sage green and blush pink tones, rodeo-ready country style. A great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "saguaro-sunset",
@@ -2536,7 +3651,13 @@
     "product_id": "139813225",
     "zip_base": "wild-west-western-seamless-background",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "tan",
+    "cream",
+    "burgundy"
+   ],
+   "about": "Meet Saguaro Sunset: a cowboy western pattern phone case with tan, cream and burgundy tones, rodeo-ready country style. A great gift for cowboys, cowgirls and country music fans."
   },
   {
    "id": "red-lantern-night",
@@ -2549,7 +3670,13 @@
     "product_id": "165861545",
     "zip_base": "firecracker-lunar-new-year-patterns",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "teal",
+    "brown",
+    "forest green"
+   ],
+   "about": "Red Lantern Night wraps your phone in a teal, brown and forest green Lunar New Year pattern: festive red and gold good fortune. It's a lucky gift for Chinese New Year."
   },
   {
    "id": "jade-firecracker",
@@ -2562,7 +3689,13 @@
     "product_id": "165861545",
     "zip_base": "firecracker-lunar-new-year-patterns",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "peach",
+    "brown",
+    "cream"
+   ],
+   "about": "Show off your style with Jade Firecracker, a peach, brown and cream Lunar New Year pattern phone case. Festive red and gold good fortune, it's a lucky gift for Chinese New Year."
   },
   {
    "id": "golden-coin-clouds",
@@ -2575,7 +3708,13 @@
     "product_id": "165861545",
     "zip_base": "firecracker-lunar-new-year-patterns",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "red",
+    "yellow",
+    "rust"
+   ],
+   "about": "Meet Golden Coin Clouds: a Lunar New Year pattern phone case with red, yellow and rust tones, festive red and gold good fortune. A lucky gift for Chinese New Year."
   },
   {
    "id": "lucky-mint-sparks",
@@ -2588,7 +3727,13 @@
     "product_id": "165861545",
     "zip_base": "firecracker-lunar-new-year-patterns",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "mint",
+    "brown",
+    "gold"
+   ],
+   "about": "Meet Lucky Mint Sparks: a Lunar New Year pattern phone case with mint, brown and gold tones, festive red and gold good fortune. A lucky gift for Chinese New Year."
   },
   {
    "id": "emerald-fortune",
@@ -2601,7 +3746,13 @@
     "product_id": "165796221",
     "zip_base": "jade-gold-lunar-new-year",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "forest green",
+    "gold",
+    "peach"
+   ],
+   "about": "Emerald Fortune wraps your phone in a forest green, gold and peach Lunar New Year pattern: festive red and gold good fortune. It's a lucky gift for Chinese New Year."
   },
   {
    "id": "blossom-knot-mint",
@@ -2614,7 +3765,13 @@
     "product_id": "165796221",
     "zip_base": "jade-gold-lunar-new-year",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "coral",
+    "brown"
+   ],
+   "about": "Blossom Knot Mint is a Lunar New Year pattern phone case in cream, coral and brown: festive red and gold good fortune. It makes a lucky gift for Chinese New Year."
   },
   {
    "id": "tangerine-wishes",
@@ -2627,7 +3784,13 @@
     "product_id": "165796221",
     "zip_base": "jade-gold-lunar-new-year",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "cream",
+    "rust",
+    "brown"
+   ],
+   "about": "Show off your style with Tangerine Wishes, a cream, rust and brown Lunar New Year pattern phone case. Festive red and gold good fortune, it's a lucky gift for Chinese New Year."
   },
   {
    "id": "plum-fan-velvet",
@@ -2640,7 +3803,13 @@
     "product_id": "165839535",
     "zip_base": "plum-blossom-fan-lunar-new",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "chocolate brown",
+    "peach",
+    "cream"
+   ],
+   "about": "Meet Plum Fan Velvet: a Lunar New Year pattern phone case with chocolate brown, peach and cream tones, festive red and gold good fortune. A lucky gift for Chinese New Year."
   },
   {
    "id": "teal-fan-lanterns",
@@ -2653,7 +3822,13 @@
     "product_id": "165839535",
     "zip_base": "plum-blossom-fan-lunar-new",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "teal",
+    "tan",
+    "forest green"
+   ],
+   "about": "Teal Fan Lanterns wraps your phone in a teal, tan and forest green Lunar New Year pattern: festive red and gold good fortune. It's a lucky gift for Chinese New Year."
   },
   {
    "id": "pink-plum-fortune",
@@ -2666,7 +3841,13 @@
     "product_id": "165839535",
     "zip_base": "plum-blossom-fan-lunar-new",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "cream",
+    "burgundy",
+    "tan"
+   ],
+   "about": "Pink Plum Fortune is a Lunar New Year pattern phone case in cream, burgundy and tan: festive red and gold good fortune. It makes a lucky gift for Chinese New Year."
   },
   {
    "id": "gilded-fleur",
@@ -2679,7 +3860,13 @@
     "product_id": "143324640",
     "zip_base": "mardi-gras-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "gold"
+   ],
+   "about": "Show off your style with Gilded Fleur, a black, chocolate brown and gold Mardi Gras pattern phone case. Purple, green and gold party style, it's a festive pick for carnival season and New Orleans fans."
   },
   {
    "id": "carnival-harlequin",
@@ -2692,7 +3879,13 @@
     "product_id": "143324640",
     "zip_base": "mardi-gras-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "yellow",
+    "charcoal",
+    "green"
+   ],
+   "about": "Carnival Harlequin wraps your phone in a yellow, charcoal and green Mardi Gras pattern: purple, green and gold party style. It's a festive pick for carnival season and New Orleans fans."
   },
   {
    "id": "golden-harlequin",
@@ -2705,7 +3898,13 @@
     "product_id": "143324640",
     "zip_base": "mardi-gras-seamless-pattern-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "charcoal",
+    "green",
+    "gray"
+   ],
+   "about": "Golden Harlequin wraps your phone in a charcoal, green and gray Mardi Gras pattern: purple, green and gold party style. It's a festive pick for carnival season and New Orleans fans."
   },
   {
    "id": "royal-damask-night",
@@ -2718,7 +3917,13 @@
     "product_id": "143324640",
     "zip_base": "mardi-gras-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "black",
+    "navy",
+    "tan"
+   ],
+   "about": "Royal Damask Night is a Mardi Gras pattern phone case in black, navy and tan: purple, green and gold party style. It makes a festive pick for carnival season and New Orleans fans."
   },
   {
    "id": "masquerade-beads",
@@ -2731,7 +3936,13 @@
     "product_id": "144111992",
     "zip_base": "pastel-mardi-gras-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "burgundy"
+   ],
+   "about": "Masquerade Beads wraps your phone in a white, tan and burgundy Mardi Gras pattern: purple, green and gold party style. It's a festive pick for carnival season and New Orleans fans."
   },
   {
    "id": "parade-confetti",
@@ -2744,7 +3955,13 @@
     "product_id": "144111992",
     "zip_base": "pastel-mardi-gras-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "charcoal",
+    "gray"
+   ],
+   "about": "Parade Confetti is a Mardi Gras pattern phone case in white, charcoal and gray: purple, green and gold party style. It makes a festive pick for carnival season and New Orleans fans."
   },
   {
    "id": "pot-of-gold-groove",
@@ -2757,7 +3974,13 @@
     "product_id": "55948133",
     "zip_base": "retro-st-patricks-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "gold",
+    "tan"
+   ],
+   "about": "Pot of Gold Groove is a St. Patrick's Day shamrock pattern phone case in white, gold and tan: lucky green Irish style. It makes a fun pick for St. Patrick's Day."
   },
   {
    "id": "lucky-bow-coquette",
@@ -2770,7 +3993,13 @@
     "product_id": "142934658",
     "zip_base": "st-patricks-coquette-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "olive",
+    "sage green"
+   ],
+   "about": "Lucky Bow Coquette is a St. Patrick's Day shamrock pattern phone case in cream, olive and sage green: lucky green Irish style. It makes a fun pick for St. Patrick's Day."
   },
   {
    "id": "clover-bows",
@@ -2783,7 +4012,13 @@
     "product_id": "144005055",
     "zip_base": "st-patricks-day-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "forest green",
+    "olive"
+   ],
+   "about": "Clover & Bows wraps your phone in a white, forest green and olive St. Patrick's Day shamrock pattern: lucky green Irish style. It's a fun pick for St. Patrick's Day."
   },
   {
    "id": "shamrock-gold-coins",
@@ -2796,7 +4031,13 @@
     "product_id": "144005055",
     "zip_base": "st-patricks-day-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "forest green",
+    "olive"
+   ],
+   "about": "Meet Shamrock Gold Coins: a St. Patrick's Day shamrock pattern phone case with white, forest green and olive tones, lucky green Irish style. A fun pick for St. Patrick's Day."
   },
   {
    "id": "mint-clover-medallion",
@@ -2809,7 +4050,13 @@
     "product_id": "144005055",
     "zip_base": "st-patricks-day-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "cream",
+    "sage green",
+    "green"
+   ],
+   "about": "Meet Mint Clover Medallion: a St. Patrick's Day shamrock pattern phone case with cream, sage green and green tones, lucky green Irish style. A fun pick for St. Patrick's Day."
   },
   {
    "id": "shamrock-ribbon-stripe",
@@ -2822,7 +4069,13 @@
     "product_id": "165574903",
     "zip_base": "watercolor-st-patricks-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "mint",
+    "sage green"
+   ],
+   "about": "Meet Shamrock Ribbon Stripe: a St. Patrick's Day shamrock pattern phone case with white, mint and sage green tones, lucky green Irish style. A fun pick for St. Patrick's Day."
   },
   {
    "id": "kitty-paw-party",
@@ -2835,7 +4088,13 @@
     "product_id": "163368409",
     "zip_base": "cute-cats-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "orange",
+    "cream",
+    "brown"
+   ],
+   "about": "Kitty Paw Party wraps your phone in an orange, cream and brown cat pattern: cute and full of personality. It's a purr-fect gift for cat moms, cat dads and kitten lovers."
   },
   {
    "id": "tabby-tangerine",
@@ -2848,7 +4107,13 @@
     "product_id": "163368409",
     "zip_base": "cute-cats-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "rust",
+    "beige",
+    "brown"
+   ],
+   "about": "Meet Tabby Tangerine: a cat pattern phone case with rust, beige and brown tones, cute and full of personality. A purr-fect gift for cat moms, cat dads and kitten lovers."
   },
   {
    "id": "sweater-weather-cats",
@@ -2861,7 +4126,13 @@
     "product_id": "163368409",
     "zip_base": "cute-cats-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "peach",
+    "gold",
+    "brown"
+   ],
+   "about": "Meet Sweater Weather Cats: a cat pattern phone case with peach, gold and brown tones, cute and full of personality. A purr-fect gift for cat moms, cat dads and kitten lovers."
   },
   {
    "id": "curious-kittens",
@@ -2874,7 +4145,13 @@
     "product_id": "163368409",
     "zip_base": "cute-cats-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "coral",
+    "chocolate brown",
+    "beige"
+   ],
+   "about": "Meet Curious Kittens: a cat pattern phone case with coral, chocolate brown and beige tones, cute and full of personality. A purr-fect gift for cat moms, cat dads and kitten lovers."
   },
   {
    "id": "cat-nap-pile",
@@ -2887,7 +4164,13 @@
     "product_id": "163368409",
     "zip_base": "cute-cats-seamless-pattern-bundle",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "yellow",
+    "peach",
+    "cream"
+   ],
+   "about": "Cat Nap Pile wraps your phone in a yellow, peach and cream cat pattern: cute and full of personality. It's a purr-fect gift for cat moms, cat dads and kitten lovers."
   },
   {
    "id": "playful-black-cats",
@@ -2900,7 +4183,12 @@
     "product_id": "96436120",
     "zip_base": "cute-black-cats-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "black"
+   ],
+   "about": "Playful Black Cats wraps your phone in a cream and black cat pattern: cute and full of personality. It's a purr-fect gift for cat moms, cat dads and kitten lovers."
   },
   {
    "id": "puppy-pack",
@@ -2913,7 +4201,13 @@
     "product_id": "96280480",
     "zip_base": "cartoon-dogs-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "white",
+    "olive"
+   ],
+   "about": "Show off your style with Puppy Pack, a black, white and olive dog pattern phone case. Cute and full of puppy love, it's a perfect gift for dog moms, dog dads and puppy lovers."
   },
   {
    "id": "doggy-daydream-navy",
@@ -2926,7 +4220,13 @@
     "product_id": "160783743",
     "zip_base": "dogs-seamless-pattern-3-colorways",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "tan",
+    "peach"
+   ],
+   "about": "Doggy Daydream Navy is a dog pattern phone case in black, tan and peach: cute and full of puppy love. It makes a perfect gift for dog moms, dog dads and puppy lovers."
   },
   {
    "id": "doggy-daydream-noir",
@@ -2939,7 +4239,13 @@
     "product_id": "160783743",
     "zip_base": "dogs-seamless-pattern-3-colorways",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "black",
+    "tan",
+    "peach"
+   ],
+   "about": "Show off your style with Doggy Daydream Noir, a black, tan and peach dog pattern phone case. Cute and full of puppy love, it's a perfect gift for dog moms, dog dads and puppy lovers."
   },
   {
    "id": "doggy-daydream-cream",
@@ -2952,7 +4258,13 @@
     "product_id": "160783743",
     "zip_base": "dogs-seamless-pattern-3-colorways",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "peach"
+   ],
+   "about": "Meet Doggy Daydream Cream: a dog pattern phone case with white, tan and peach tones, cute and full of puppy love. A perfect gift for dog moms, dog dads and puppy lovers."
   },
   {
    "id": "watercolor-pups",
@@ -2965,7 +4277,13 @@
     "product_id": "27174129",
     "zip_base": "watercolor-dogs-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "gray",
+    "blush pink"
+   ],
+   "about": "Watercolor Pups is a dog pattern phone case in white, gray and blush pink: cute and full of puppy love. It makes a perfect gift for dog moms, dog dads and puppy lovers."
   },
   {
    "id": "berry-scatter",
@@ -2978,7 +4296,13 @@
     "product_id": "8147519",
     "zip_base": "colorful-strawberry-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "hot pink",
+    "sage green"
+   ],
+   "about": "Meet Berry Scatter: a strawberry pattern phone case with white, hot pink and sage green tones, sweet, fruity and cute. A sweet gift for strawberry lovers."
   },
   {
    "id": "strawberry-blush",
@@ -2991,7 +4315,13 @@
     "product_id": "92113592",
     "zip_base": "coquette-strawberry-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "coral"
+   ],
+   "about": "Strawberry Blush is a strawberry pattern phone case in white, blush pink and coral: sweet, fruity and cute. It makes a sweet gift for strawberry lovers."
   },
   {
    "id": "strawberry-milk",
@@ -3004,7 +4334,13 @@
     "product_id": "92113592",
     "zip_base": "coquette-strawberry-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "coral"
+   ],
+   "about": "Strawberry Milk wraps your phone in a white, blush pink and coral strawberry pattern: sweet, fruity and cute. It's a sweet gift for strawberry lovers."
   },
   {
    "id": "folk-berry-damask",
@@ -3017,7 +4353,13 @@
     "product_id": "164943956",
     "zip_base": "folk-art-strawberry-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "navy",
+    "charcoal",
+    "light gray"
+   ],
+   "about": "Show off your style with Folk Berry Damask, a navy, charcoal and light gray strawberry pattern phone case. Sweet, fruity and cute, it's a sweet gift for strawberry lovers."
   },
   {
    "id": "little-sea-siren",
@@ -3030,7 +4372,13 @@
     "product_id": "156496601",
     "zip_base": "pastel-mermaid-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "tan",
+    "peach"
+   ],
+   "about": "Little Sea Siren wraps your phone in a cream, tan and peach mermaid pattern: magical, shimmering and oceanic. It's a dreamy gift for mermaid and beach lovers."
   },
   {
    "id": "starfish-pearls",
@@ -3043,7 +4391,13 @@
     "product_id": "156496601",
     "zip_base": "pastel-mermaid-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "mauve",
+    "blush pink"
+   ],
+   "about": "Starfish Pearls wraps your phone in a white, mauve and blush pink mermaid pattern: magical, shimmering and oceanic. It's a dreamy gift for mermaid and beach lovers."
   },
   {
    "id": "pastel-tide",
@@ -3056,7 +4410,13 @@
     "product_id": "156496601",
     "zip_base": "pastel-mermaid-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "dusty blue",
+    "white",
+    "slate blue"
+   ],
+   "about": "Pastel Tide wraps your phone in a dusty blue, white and slate blue mermaid pattern: magical, shimmering and oceanic. It's a dreamy gift for mermaid and beach lovers."
   },
   {
    "id": "mermaid-kelp",
@@ -3069,7 +4429,13 @@
     "product_id": "156496601",
     "zip_base": "pastel-mermaid-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "teal",
+    "white",
+    "mint"
+   ],
+   "about": "Mermaid Kelp wraps your phone in a teal, white and mint mermaid pattern: magical, shimmering and oceanic. It's a dreamy gift for mermaid and beach lovers."
   },
   {
    "id": "atomic-halfmoons",
@@ -3082,7 +4448,13 @@
     "product_id": "95353798",
     "zip_base": "chaotic-mid-century-modern-set",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "orange",
+    "turquoise",
+    "red"
+   ],
+   "about": "Show off your style with Atomic Halfmoons, an orange, turquoise and red mid-century modern pattern phone case. Retro 1950s and 60s style, it's a stylish gift for vintage and modernist fans."
   },
   {
    "id": "sunset-halfmoons",
@@ -3095,7 +4467,13 @@
     "product_id": "95353798",
     "zip_base": "chaotic-mid-century-modern-set",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "orange",
+    "teal",
+    "chocolate brown"
+   ],
+   "about": "Show off your style with Sunset Halfmoons, an orange, teal and chocolate brown mid-century modern pattern phone case. Retro 1950s and 60s style, it's a stylish gift for vintage and modernist fans."
   },
   {
    "id": "olive-halfmoons",
@@ -3108,7 +4486,13 @@
     "product_id": "95353798",
     "zip_base": "chaotic-mid-century-modern-set",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "orange",
+    "red",
+    "teal"
+   ],
+   "about": "Olive Halfmoons is a mid-century modern pattern phone case in orange, red and teal: retro 1950s and 60s style. It makes a stylish gift for vintage and modernist fans."
   },
   {
    "id": "retro-lounge-halfmoons",
@@ -3121,7 +4505,13 @@
     "product_id": "95353798",
     "zip_base": "chaotic-mid-century-modern-set",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "orange",
+    "teal",
+    "cream"
+   ],
+   "about": "Show off your style with Retro Lounge Halfmoons, an orange, teal and cream mid-century modern pattern phone case. Retro 1950s and 60s style, it's a stylish gift for vintage and modernist fans."
   },
   {
    "id": "boho-evil-eye",
@@ -3134,7 +4524,13 @@
     "product_id": "119051162",
     "zip_base": "boho-evil-eye-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "rust",
+    "navy"
+   ],
+   "about": "Show off your style with Boho Evil Eye, a white, rust and navy evil eye pattern phone case. Protective, boho and on trend, it's a meaningful gift for good luck and good vibes."
   },
   {
    "id": "cobalt-nazar",
@@ -3147,7 +4543,11 @@
     "product_id": "163521181",
     "zip_base": "evil-eye-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "blue"
+   ],
+   "about": "Cobalt Nazar is an evil eye pattern phone case in blue: protective, boho and on trend. It makes a meaningful gift for good luck and good vibes."
   },
   {
    "id": "tackle-trout",
@@ -3160,7 +4560,12 @@
     "product_id": "113049297",
     "zip_base": "25-watercolor-fishing-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "tan"
+   ],
+   "about": "Show off your style with Tackle & Trout, a white and tan fishing pattern phone case. Outdoorsy lake and river style, it's a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "catch-of-the-day",
@@ -3173,7 +4578,12 @@
     "product_id": "113049297",
     "zip_base": "25-watercolor-fishing-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "gray"
+   ],
+   "about": "Catch of the Day wraps your phone in a white and gray fishing pattern: outdoorsy lake and river style. It's a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "goldfish-garden",
@@ -3186,7 +4596,13 @@
     "product_id": "113049297",
     "zip_base": "25-watercolor-fishing-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "peach",
+    "gold"
+   ],
+   "about": "Goldfish Garden wraps your phone in a white, peach and gold fishing pattern: outdoorsy lake and river style. It's a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "river-fish-sketch",
@@ -3199,7 +4615,13 @@
     "product_id": "113049297",
     "zip_base": "25-watercolor-fishing-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "gray"
+   ],
+   "about": "River Fish Sketch is a fishing pattern phone case in white, tan and gray: outdoorsy lake and river style. It makes a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "lake-silhouette",
@@ -3212,7 +4634,12 @@
     "product_id": "119864703",
     "zip_base": "6-vintage-lake-fishing-seamless",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "charcoal"
+   ],
+   "about": "Show off your style with Lake Silhouette, a cream and charcoal fishing pattern phone case. Outdoorsy lake and river style, it's a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "sunset-angler",
@@ -3225,7 +4652,13 @@
     "product_id": "119864703",
     "zip_base": "6-vintage-lake-fishing-seamless",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "cream",
+    "gray",
+    "charcoal"
+   ],
+   "about": "Sunset Angler is a fishing pattern phone case in cream, gray and charcoal: outdoorsy lake and river style. It makes a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "bass-bobbers",
@@ -3238,7 +4671,13 @@
     "product_id": "165942224",
     "zip_base": "cute-largemouth-bass-fathers-day",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "charcoal",
+    "gold"
+   ],
+   "about": "Show off your style with Bass & Bobbers, a cream, charcoal and gold fishing pattern phone case. Outdoorsy lake and river style, it's a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "night-bass",
@@ -3251,7 +4690,13 @@
     "product_id": "165942224",
     "zip_base": "cute-largemouth-bass-fathers-day",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "navy",
+    "black",
+    "olive"
+   ],
+   "about": "Meet Night Bass: a fishing pattern phone case with navy, black and olive tones, outdoorsy lake and river style. A great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "gingham-bass",
@@ -3264,7 +4709,13 @@
     "product_id": "165942224",
     "zip_base": "cute-largemouth-bass-fathers-day",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "beige",
+    "sage green",
+    "charcoal"
+   ],
+   "about": "Gingham Bass is a fishing pattern phone case in beige, sage green and charcoal: outdoorsy lake and river style. It makes a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "rowboat-salmon",
@@ -3277,7 +4728,13 @@
     "product_id": "165868854",
     "zip_base": "highland-loch-salmon-rowboat-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "gray",
+    "charcoal"
+   ],
+   "about": "Rowboat Salmon is a fishing pattern phone case in white, gray and charcoal: outdoorsy lake and river style. It makes a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "fish-field-guide",
@@ -3290,7 +4747,13 @@
     "product_id": "103328740",
     "zip_base": "seamless-watercolor-fishing-lure-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "cream",
+    "brown",
+    "gray"
+   ],
+   "about": "Fish Field Guide is a fishing pattern phone case in cream, brown and gray: outdoorsy lake and river style. It makes a great gift for fishermen, anglers and dads who love to fish."
   },
   {
    "id": "navy-clubhouse",
@@ -3303,7 +4766,12 @@
     "product_id": "73210409",
     "zip_base": "6-golf-seamless-patterns",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "navy",
+    "light gray"
+   ],
+   "about": "Navy Clubhouse wraps your phone in a navy and light gray golf pattern: sporty country-club style. It's a great gift for golfers, golf dads and weekend players."
   },
   {
    "id": "fairway-green",
@@ -3316,7 +4784,13 @@
     "product_id": "73210409",
     "zip_base": "6-golf-seamless-patterns",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "black",
+    "light gray",
+    "slate blue"
+   ],
+   "about": "Fairway Green wraps your phone in a black, light gray and slate blue golf pattern: sporty country-club style. It's a great gift for golfers, golf dads and weekend players."
   },
   {
    "id": "ivory-links",
@@ -3329,7 +4803,11 @@
     "product_id": "73210409",
     "zip_base": "6-golf-seamless-patterns",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white"
+   ],
+   "about": "Ivory Links wraps your phone in a white golf pattern: sporty country-club style. It's a great gift for golfers, golf dads and weekend players."
   },
   {
    "id": "pink-argyle-golf",
@@ -3342,7 +4820,13 @@
     "product_id": "119751016",
     "zip_base": "pink-golf-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "pink",
+    "sage green"
+   ],
+   "about": "Show off your style with Pink Argyle Golf, a white, pink and sage green golf pattern phone case. Sporty country-club style, it's a great gift for golfers, golf dads and weekend players."
   },
   {
    "id": "flamingo-fairway",
@@ -3355,7 +4839,13 @@
     "product_id": "119751016",
     "zip_base": "pink-golf-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "sage green",
+    "green",
+    "olive"
+   ],
+   "about": "Show off your style with Flamingo Fairway, a sage green, green and olive golf pattern phone case. Sporty country-club style, it's a great gift for golfers, golf dads and weekend players."
   },
   {
    "id": "blue-tee-time",
@@ -3368,7 +4858,13 @@
     "product_id": "74360226",
     "zip_base": "silhouette-golf-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "teal",
+    "black",
+    "slate blue"
+   ],
+   "about": "Blue Tee Time is a golf pattern phone case in teal, black and slate blue: sporty country-club style. It makes a great gift for golfers, golf dads and weekend players."
   },
   {
    "id": "pink-golf-plaid",
@@ -3381,7 +4877,12 @@
     "product_id": "119751016",
     "zip_base": "pink-golf-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "pink",
+    "white"
+   ],
+   "about": "Show off your style with Pink Golf Plaid, a pink and white golf pattern phone case. Sporty country-club style, it's a great gift for golfers, golf dads and weekend players."
   },
   {
    "id": "tall-ship-seas",
@@ -3394,7 +4895,13 @@
     "product_id": "156067442",
     "zip_base": "nautical-sailing-ship-navy-blue",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "slate blue",
+    "charcoal",
+    "gray"
+   ],
+   "about": "Show off your style with Tall Ship Seas, a slate blue, charcoal and gray nautical boating pattern phone case. Breezy coastal style, it's a perfect gift for boat owners, sailors and lake lovers."
   },
   {
    "id": "sailboat-regatta",
@@ -3407,7 +4914,13 @@
     "product_id": "2363638",
     "zip_base": "sailing-boat-and-fish-in",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "sky blue",
+    "dusty rose",
+    "slate blue"
+   ],
+   "about": "Sailboat Regatta wraps your phone in a sky blue, dusty rose and slate blue nautical boating pattern: breezy coastal style. It's a perfect gift for boat owners, sailors and lake lovers."
   },
   {
    "id": "pirate-toile",
@@ -3420,7 +4933,13 @@
     "product_id": "152854581",
     "zip_base": "nautical-pirate-toile-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose",
+    "burgundy"
+   ],
+   "about": "Show off your style with Pirate Toile, a white, dusty rose and burgundy nautical boating pattern phone case. Breezy coastal style, it's a perfect gift for boat owners, sailors and lake lovers."
   },
   {
    "id": "sail-away",
@@ -3433,7 +4952,13 @@
     "product_id": "163039988",
     "zip_base": "nautical-cherry-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "charcoal"
+   ],
+   "about": "Sail Away is a nautical boating pattern phone case in white, blush pink and charcoal: breezy coastal style. It makes a perfect gift for boat owners, sailors and lake lovers."
   },
   {
    "id": "seaside-sailboats",
@@ -3446,7 +4971,12 @@
     "product_id": "163039988",
     "zip_base": "nautical-cherry-seamless-pattern-bundle",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose"
+   ],
+   "about": "Show off your style with Seaside Sailboats, a white and dusty rose nautical boating pattern phone case. Breezy coastal style, it's a perfect gift for boat owners, sailors and lake lovers."
   },
   {
    "id": "anchors-bows",
@@ -3459,7 +4989,12 @@
     "product_id": "163039988",
     "zip_base": "nautical-cherry-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "mauve"
+   ],
+   "about": "Anchors & Bows wraps your phone in a white and mauve nautical boating pattern: breezy coastal style. It's a perfect gift for boat owners, sailors and lake lovers."
   },
   {
    "id": "bunny-carrots",
@@ -3472,7 +5007,12 @@
     "product_id": "143417558",
     "zip_base": "pastel-easter-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "cream",
+    "tan"
+   ],
+   "about": "Meet Bunny & Carrots: an Easter pattern phone case with cream and tan tones, pastel spring cheer. A sweet pick for Easter baskets and spring."
   },
   {
    "id": "garden-bunnies",
@@ -3485,7 +5025,12 @@
     "product_id": "143417558",
     "zip_base": "pastel-easter-seamless-pattern-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "tan"
+   ],
+   "about": "Meet Garden Bunnies: an Easter pattern phone case with white and tan tones, pastel spring cheer. A sweet pick for Easter baskets and spring."
   },
   {
    "id": "easter-blossoms",
@@ -3498,7 +5043,13 @@
     "product_id": "143417558",
     "zip_base": "pastel-easter-seamless-pattern-bundle",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "peach",
+    "tan"
+   ],
+   "about": "Easter Blossoms is an Easter pattern phone case in cream, peach and tan: pastel spring cheer. It makes a sweet pick for Easter baskets and spring."
   },
   {
    "id": "chick-parade",
@@ -3511,7 +5062,13 @@
     "product_id": "91729934",
     "zip_base": "cute-chick-easter-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "sage green",
+    "cream",
+    "olive"
+   ],
+   "about": "Meet Chick Parade: an Easter pattern phone case with sage green, cream and olive tones, pastel spring cheer. A sweet pick for Easter baskets and spring."
   },
   {
    "id": "chick-hearts",
@@ -3524,7 +5081,13 @@
     "product_id": "91729934",
     "zip_base": "cute-chick-easter-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "black",
+    "blush pink"
+   ],
+   "about": "Meet Chick Hearts: an Easter pattern phone case with cream, black and blush pink tones, pastel spring cheer. A sweet pick for Easter baskets and spring."
   },
   {
    "id": "picnic-watermelon",
@@ -3537,7 +5100,13 @@
     "product_id": "165842253",
     "zip_base": "picnic-gingham-fourth-july-patterns",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "charcoal",
+    "coral"
+   ],
+   "about": "Picnic Watermelon wraps your phone in a cream, charcoal and coral Fourth of July patriotic pattern: red, white and blue spirit. It's a fun pick for summer cookouts and America fans."
   },
   {
    "id": "starry-picnic",
@@ -3550,7 +5119,13 @@
     "product_id": "165842253",
     "zip_base": "picnic-gingham-fourth-july-patterns",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "navy",
+    "rust",
+    "charcoal"
+   ],
+   "about": "Show off your style with Starry Picnic, a navy, rust and charcoal Fourth of July patriotic pattern phone case. Red, white and blue spirit, it's a fun pick for summer cookouts and America fans."
   },
   {
    "id": "star-spangled-hearts",
@@ -3563,7 +5138,13 @@
     "product_id": "165842253",
     "zip_base": "picnic-gingham-fourth-july-patterns",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "blush pink",
+    "rust",
+    "slate blue"
+   ],
+   "about": "Star-Spangled Hearts is a Fourth of July patriotic pattern phone case in blush pink, rust and slate blue: red, white and blue spirit. It makes a fun pick for summer cookouts and America fans."
   },
   {
    "id": "picnic-checks",
@@ -3576,7 +5157,13 @@
     "product_id": "165842253",
     "zip_base": "picnic-gingham-fourth-july-patterns",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "cream",
+    "brown",
+    "blush pink"
+   ],
+   "about": "Picnic Checks is a Fourth of July patriotic pattern phone case in cream, brown and blush pink: red, white and blue spirit. It makes a fun pick for summer cookouts and America fans."
   },
   {
    "id": "cherry-bow-fourth",
@@ -3589,7 +5176,13 @@
     "product_id": "123067874",
     "zip_base": "coquette-4th-of-july-cherry",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "red",
+    "sky blue"
+   ],
+   "about": "Meet Cherry Bow Fourth: a Fourth of July patriotic pattern phone case with white, red and sky blue tones, red, white and blue spirit. A fun pick for summer cookouts and America fans."
   },
   {
    "id": "santa-snowflakes",
@@ -3602,7 +5195,12 @@
     "product_id": "133360746",
     "zip_base": "happy-christmas-cute-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink"
+   ],
+   "about": "Show off your style with Santa Snowflakes, a white and blush pink Christmas holiday pattern phone case. Festive and merry, it's a cheerful Christmas gift and stocking stuffer."
   },
   {
    "id": "stocking-joy",
@@ -3615,7 +5213,13 @@
     "product_id": "133360746",
     "zip_base": "happy-christmas-cute-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "sky blue",
+    "charcoal"
+   ],
+   "about": "Meet Stocking Joy: a Christmas holiday pattern phone case with white, sky blue and charcoal tones, festive and merry. A cheerful Christmas gift and stocking stuffer."
   },
   {
    "id": "cocoa-stockings",
@@ -3628,7 +5232,13 @@
     "product_id": "133360746",
     "zip_base": "happy-christmas-cute-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "red",
+    "gray"
+   ],
+   "about": "Show off your style with Cocoa & Stockings, a white, red and gray Christmas holiday pattern phone case. Festive and merry, it's a cheerful Christmas gift and stocking stuffer."
   },
   {
    "id": "midnight-hibiscus",
@@ -3641,7 +5251,13 @@
     "product_id": "151709843",
     "zip_base": "hawaiian-hibiscus-flowers-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "red"
+   ],
+   "about": "Show off your style with Midnight Hibiscus, a black, chocolate brown and red tropical leaf and palm pattern phone case. Lush island vacation vibes, it's a great gift for beach and plant lovers."
   },
   {
    "id": "aloha-hibiscus",
@@ -3654,7 +5270,13 @@
     "product_id": "151709843",
     "zip_base": "hawaiian-hibiscus-flowers-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "black",
+    "burgundy",
+    "chocolate brown"
+   ],
+   "about": "Show off your style with Aloha Hibiscus, a black, burgundy and chocolate brown tropical leaf and palm pattern phone case. Lush island vacation vibes, it's a great gift for beach and plant lovers."
   },
   {
    "id": "pineapple-party",
@@ -3667,7 +5289,13 @@
     "product_id": "166109618",
     "zip_base": "pink-pineapple-hibiscus-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "gray"
+   ],
+   "about": "Pineapple Party wraps your phone in a white, tan and gray tropical leaf and palm pattern: lush island vacation vibes. It's a great gift for beach and plant lovers."
   },
   {
    "id": "tiki-checks",
@@ -3680,7 +5308,13 @@
     "product_id": "166109618",
     "zip_base": "pink-pineapple-hibiscus-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "blush pink",
+    "burgundy",
+    "white"
+   ],
+   "about": "Meet Tiki Checks: a tropical leaf and palm pattern phone case with blush pink, burgundy and white tones, lush island vacation vibes. A great gift for beach and plant lovers."
   },
   {
    "id": "flamingo-jungle",
@@ -3693,7 +5327,13 @@
     "product_id": "32321593",
     "zip_base": "flamingo-seamless-pattern-digital-papers",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "mauve",
+    "mint"
+   ],
+   "about": "Flamingo Jungle wraps your phone in a white, mauve and mint tropical leaf and palm pattern: lush island vacation vibes. It's a great gift for beach and plant lovers."
   },
   {
    "id": "flamingo-stripes",
@@ -3706,7 +5346,12 @@
     "product_id": "9413626",
     "zip_base": "tropical-flamingo-seamless-pattern-01-graphics",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "pink"
+   ],
+   "about": "Flamingo Stripes wraps your phone in a white and pink tropical leaf and palm pattern: lush island vacation vibes. It's a great gift for beach and plant lovers."
   },
   {
    "id": "pink-monstera",
@@ -3719,7 +5364,13 @@
     "product_id": "9413626",
     "zip_base": "tropical-flamingo-seamless-pattern-01-graphics",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "mint",
+    "pink"
+   ],
+   "about": "Show off your style with Pink Monstera, a white, mint and pink tropical leaf and palm pattern phone case. Lush island vacation vibes, it's a great gift for beach and plant lovers."
   },
   {
    "id": "night-camp-bears",
@@ -3732,7 +5383,13 @@
     "product_id": "165945726",
     "zip_base": "cute-mountains-camping-seamless-patterns",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "navy",
+    "rust",
+    "gray"
+   ],
+   "about": "Night Camp Bears wraps your phone in a navy, rust and gray camping and mountains pattern: outdoorsy with adventure vibes. It's a great gift for campers, hikers and road trippers."
   },
   {
    "id": "campfire-rust",
@@ -3745,7 +5402,13 @@
     "product_id": "165945726",
     "zip_base": "cute-mountains-camping-seamless-patterns",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "rust",
+    "brown",
+    "beige"
+   ],
+   "about": "Campfire Rust is a camping and mountains pattern phone case in rust, brown and beige: outdoorsy with adventure vibes. It makes a great gift for campers, hikers and road trippers."
   },
   {
    "id": "camp-gingham",
@@ -3758,7 +5421,13 @@
     "product_id": "165945726",
     "zip_base": "cute-mountains-camping-seamless-patterns",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "sage green",
+    "gray",
+    "cream"
+   ],
+   "about": "Show off your style with Camp Gingham, a sage green, gray and cream camping and mountains pattern phone case. Outdoorsy with adventure vibes, it's a great gift for campers, hikers and road trippers."
   },
   {
    "id": "watercolor-campsite",
@@ -3771,7 +5440,13 @@
     "product_id": "122263729",
     "zip_base": "mountain-camping-watercolor-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "blush pink",
+    "gray"
+   ],
+   "about": "Watercolor Campsite wraps your phone in a cream, blush pink and gray camping and mountains pattern: outdoorsy with adventure vibes. It's a great gift for campers, hikers and road trippers."
   },
   {
    "id": "lumberjack-plaid",
@@ -3784,7 +5459,13 @@
     "product_id": "132522527",
     "zip_base": "autumn-flannel-plaid-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "brown",
+    "navy"
+   ],
+   "about": "Lumberjack Plaid wraps your phone in a black, brown and navy camping and mountains pattern: outdoorsy with adventure vibes. It's a great gift for campers, hikers and road trippers."
   },
   {
    "id": "sushi-party",
@@ -3797,7 +5478,13 @@
     "product_id": "92029408",
     "zip_base": "cute-sushi-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "chocolate brown",
+    "peach"
+   ],
+   "about": "Sushi Party is a food pattern phone case in white, chocolate brown and peach: fun and delicious. It makes a tasty gift for foodies and home cooks."
   },
   {
    "id": "sushi-train",
@@ -3810,7 +5497,13 @@
     "product_id": "160594503",
     "zip_base": "cute-whimsical-sushi-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "sky blue",
+    "coral",
+    "tan"
+   ],
+   "about": "Meet Sushi Train: a food pattern phone case with sky blue, coral and tan tones, fun and delicious. A tasty gift for foodies and home cooks."
   },
   {
    "id": "blue-talavera",
@@ -3823,7 +5516,12 @@
     "product_id": "162910649",
     "zip_base": "mexican-talavera-tile-seamless-patterns",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "navy"
+   ],
+   "about": "Show off your style with Blue Talavera, a cream and navy Spanish and Talavera tile pattern phone case. Mediterranean and Mexican tile style, it's a stylish gift for lovers of colorful tiles."
   },
   {
    "id": "sunny-tile",
@@ -3836,7 +5534,13 @@
     "product_id": "162910649",
     "zip_base": "mexican-talavera-tile-seamless-patterns",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "navy",
+    "orange",
+    "cream"
+   ],
+   "about": "Sunny Tile is a Spanish and Talavera tile pattern phone case in navy, orange and cream: Mediterranean and Mexican tile style. It makes a stylish gift for lovers of colorful tiles."
   },
   {
    "id": "talavera-medallion",
@@ -3849,7 +5553,12 @@
     "product_id": "165900910",
     "zip_base": "blue-medallion-talavera-tile-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "mauve"
+   ],
+   "about": "Talavera Medallion is a Spanish and Talavera tile pattern phone case in white and mauve: Mediterranean and Mexican tile style. It makes a stylish gift for lovers of colorful tiles."
   },
   {
    "id": "woodland-camo",
@@ -3862,7 +5571,13 @@
     "product_id": "79784823",
     "zip_base": "camo-seamless-pattern-woodland-colors",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "forest green",
+    "black",
+    "olive"
+   ],
+   "about": "Woodland Camo wraps your phone in a forest green, black and olive camo camouflage pattern: rugged outdoor style. It's a solid pick for hunters, outdoorsmen and camo fans."
   },
   {
    "id": "pink-forest-camo",
@@ -3875,7 +5590,13 @@
     "product_id": "139963932",
     "zip_base": "pink-tree-camo-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "dusty rose",
+    "brown",
+    "mauve"
+   ],
+   "about": "Meet Pink Forest Camo: a camo camouflage pattern phone case with dusty rose, brown and mauve tones, rugged outdoor style. A solid pick for hunters, outdoorsmen and camo fans."
   },
   {
    "id": "purple-camo",
@@ -3888,7 +5609,13 @@
     "product_id": "80260597",
     "zip_base": "purple-camo-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "lavender",
+    "blue",
+    "white"
+   ],
+   "about": "Meet Purple Camo: a camo camouflage pattern phone case with lavender, blue and white tones, rugged outdoor style. A solid pick for hunters, outdoorsmen and camo fans."
   },
   {
    "id": "lime-frogs",
@@ -3901,7 +5628,13 @@
     "product_id": "7275426",
     "zip_base": "frog-seamless-pattern-vector-graphic",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "cream",
+    "sage green",
+    "tan"
+   ],
+   "about": "Lime Frogs is a cute animal pattern phone case in cream, sage green and tan: playful and kawaii. It makes a happy gift for animal lovers of any age."
   },
   {
    "id": "frogs-shells",
@@ -3914,7 +5647,13 @@
     "product_id": "163772462",
     "zip_base": "axolotl-pals-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "white",
+    "coral",
+    "gray"
+   ],
+   "about": "Frogs & Shells is a cute animal pattern phone case in white, coral and gray: playful and kawaii. It makes a happy gift for animal lovers of any age."
   },
   {
    "id": "axolotl-pond",
@@ -3927,7 +5666,13 @@
     "product_id": "163772462",
     "zip_base": "axolotl-pals-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "sage green"
+   ],
+   "about": "Show off your style with Axolotl Pond, a white, tan and sage green cute animal pattern phone case. Playful and kawaii, it's a happy gift for animal lovers of any age."
   },
   {
    "id": "axolotl-rainbow",
@@ -3940,7 +5685,12 @@
     "product_id": "149575533",
     "zip_base": "pastel-axolotl-rainbow-pattern-unisex",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink"
+   ],
+   "about": "Show off your style with Axolotl Rainbow, a white and blush pink cute animal pattern phone case. Playful and kawaii, it's a happy gift for animal lovers of any age."
   },
   {
    "id": "midnight-axolotl",
@@ -3953,7 +5703,13 @@
     "product_id": "163772462",
     "zip_base": "axolotl-pals-seamless-pattern-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "black",
+    "dusty rose",
+    "sage green"
+   ],
+   "about": "Meet Midnight Axolotl: a cute animal pattern phone case with black, dusty rose and sage green tones, playful and kawaii. A happy gift for animal lovers of any age."
   },
   {
    "id": "violet-bee-blooms",
@@ -3966,7 +5722,13 @@
     "product_id": "146923436",
     "zip_base": "bee-honeycomb-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "mauve",
+    "beige",
+    "charcoal"
+   ],
+   "about": "Violet Bee Blooms wraps your phone in a mauve, beige and charcoal bee and honeycomb pattern: sweet, sunny and cottage inspired. It's a cute gift for bee lovers and gardeners."
   },
   {
    "id": "lilac-honeybees",
@@ -3979,7 +5741,13 @@
     "product_id": "146923436",
     "zip_base": "bee-honeycomb-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "blush pink",
+    "cream",
+    "peach"
+   ],
+   "about": "Show off your style with Lilac Honeybees, a blush pink, cream and peach bee and honeycomb pattern phone case. Sweet, sunny and cottage inspired, it's a cute gift for bee lovers and gardeners."
   },
   {
    "id": "butter-honeycomb",
@@ -3992,7 +5760,13 @@
     "product_id": "146923436",
     "zip_base": "bee-honeycomb-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "peach",
+    "gray"
+   ],
+   "about": "Meet Butter Honeycomb: a bee and honeycomb pattern phone case with cream, peach and gray tones, sweet, sunny and cottage inspired. A cute gift for bee lovers and gardeners."
   },
   {
    "id": "bee-garden-violet",
@@ -4005,7 +5779,13 @@
     "product_id": "146923436",
     "zip_base": "bee-honeycomb-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "light gray",
+    "gray",
+    "dusty rose"
+   ],
+   "about": "Meet Bee Garden Violet: a bee and honeycomb pattern phone case with light gray, gray and dusty rose tones, sweet, sunny and cottage inspired. A cute gift for bee lovers and gardeners."
   },
   {
    "id": "cream-hive",
@@ -4018,7 +5798,12 @@
     "product_id": "146923436",
     "zip_base": "bee-honeycomb-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "cream",
+    "gray"
+   ],
+   "about": "Cream Hive is a bee and honeycomb pattern phone case in cream and gray: sweet, sunny and cottage inspired. It makes a cute gift for bee lovers and gardeners."
   },
   {
    "id": "gilded-vines",
@@ -4031,7 +5816,13 @@
     "product_id": "150250268",
     "zip_base": "black-gold-art-deco-seamless",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "gold",
+    "cream",
+    "peach"
+   ],
+   "about": "Gilded Vines wraps your phone in a gold, cream and peach art deco geometric pattern: elegant 1920s glam with clean lines. It's a classy gift for lovers of vintage design."
   },
   {
    "id": "golden-laurel",
@@ -4044,7 +5835,13 @@
     "product_id": "150250268",
     "zip_base": "black-gold-art-deco-seamless",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "gold",
+    "cream",
+    "tan"
+   ],
+   "about": "Golden Laurel is an art deco geometric pattern phone case in gold, cream and tan: elegant 1920s glam with clean lines. It makes a classy gift for lovers of vintage design."
   },
   {
    "id": "emerald-medallion",
@@ -4057,7 +5854,13 @@
     "product_id": "150181494",
     "zip_base": "emerald-luxe-art-deco-seamless",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "forest green",
+    "sage green",
+    "peach"
+   ],
+   "about": "Emerald Medallion wraps your phone in a forest green, sage green and peach art deco geometric pattern: elegant 1920s glam with clean lines. It's a classy gift for lovers of vintage design."
   },
   {
    "id": "jade-deco-band",
@@ -4070,7 +5873,13 @@
     "product_id": "150181494",
     "zip_base": "emerald-luxe-art-deco-seamless",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "sage green",
+    "olive",
+    "cream"
+   ],
+   "about": "Jade Deco Band wraps your phone in a sage green, olive and cream art deco geometric pattern: elegant 1920s glam with clean lines. It's a classy gift for lovers of vintage design."
   },
   {
    "id": "emerald-sash",
@@ -4083,7 +5892,13 @@
     "product_id": "150181494",
     "zip_base": "emerald-luxe-art-deco-seamless",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "beige",
+    "green",
+    "chocolate brown"
+   ],
+   "about": "Show off your style with Emerald Sash, a beige, green and chocolate brown art deco geometric pattern phone case. Elegant 1920s glam with clean lines, it's a classy gift for lovers of vintage design."
   },
   {
    "id": "cherry-deco-lattice",
@@ -4096,7 +5911,13 @@
     "product_id": "152264083",
     "zip_base": "cherry-art-deco-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "dusty rose",
+    "light gray",
+    "mauve"
+   ],
+   "about": "Cherry Deco Lattice is an art deco geometric pattern phone case in dusty rose, light gray and mauve: elegant 1920s glam with clean lines. It makes a classy gift for lovers of vintage design."
   },
   {
    "id": "sweet-cherry-love",
@@ -4110,7 +5931,13 @@
     "zip_base": "cherry-hearts-valentine-seamless-pattern",
     "image_no": 1
    },
-   "image_v": 2
+   "image_v": 2,
+   "colors": [
+    "white",
+    "burgundy",
+    "blush pink"
+   ],
+   "about": "Sweet Cherry Love is a Valentine's Day pattern phone case in white, burgundy and blush pink: sweet, romantic and full of love. It makes a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "ruby-valentine",
@@ -4123,7 +5950,13 @@
     "product_id": "165839494",
     "zip_base": "cherry-hearts-valentine-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "burgundy",
+    "mauve",
+    "white"
+   ],
+   "about": "Show off your style with Ruby Valentine, a burgundy, mauve and white Valentine's Day pattern phone case. Sweet, romantic and full of love, it's a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "gingham-hearts",
@@ -4136,7 +5969,13 @@
     "product_id": "165839494",
     "zip_base": "cherry-hearts-valentine-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "pink",
+    "coral",
+    "burgundy"
+   ],
+   "about": "Show off your style with Gingham Hearts, a pink, coral and burgundy Valentine's Day pattern phone case. Sweet, romantic and full of love, it's a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "checkerboard-love",
@@ -4149,7 +5988,13 @@
     "product_id": "165839494",
     "zip_base": "cherry-hearts-valentine-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "pink",
+    "white",
+    "burgundy"
+   ],
+   "about": "Checkerboard Love is a Valentine's Day pattern phone case in pink, white and burgundy: sweet, romantic and full of love. It makes a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "macaron-hearts",
@@ -4162,7 +6007,12 @@
     "product_id": "140297087",
     "zip_base": "romantic-blue-valentine-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "white",
+    "mint"
+   ],
+   "about": "Meet Macaron Hearts: a Valentine's Day pattern phone case with white and mint tones, sweet, romantic and full of love. A cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "ice-cream-social",
@@ -4175,7 +6025,13 @@
     "product_id": "142400378",
     "zip_base": "ice-cream-valentines-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "blush pink",
+    "rust",
+    "beige"
+   ],
+   "about": "Ice Cream Social is a Valentine's Day pattern phone case in blush pink, rust and beige: sweet, romantic and full of love. It makes a cute Valentine's Day gift for her, him or your bestie."
   },
   {
    "id": "tiny-witches",
@@ -4188,7 +6044,13 @@
     "product_id": "155269893",
     "zip_base": "cute-ghost-halloween-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "orange",
+    "chocolate brown"
+   ],
+   "about": "Meet Tiny Witches: a Halloween pattern phone case with white, orange and chocolate brown tones, spooky-cute seasonal fun. A fun pick for spooky season and Halloween lovers."
   },
   {
    "id": "skeleton-book-club",
@@ -4201,7 +6063,13 @@
     "product_id": "151759641",
     "zip_base": "dark-academia-halloween-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "chocolate brown",
+    "gold"
+   ],
+   "about": "Meet Skeleton Book Club: a Halloween pattern phone case with white, chocolate brown and gold tones, spooky-cute seasonal fun. A fun pick for spooky season and Halloween lovers."
   },
   {
    "id": "skull-library",
@@ -4214,7 +6082,13 @@
     "product_id": "151759641",
     "zip_base": "dark-academia-halloween-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "cream",
+    "chocolate brown",
+    "olive"
+   ],
+   "about": "Skull Library wraps your phone in a cream, chocolate brown and olive Halloween pattern: spooky-cute seasonal fun. It's a fun pick for spooky season and Halloween lovers."
   },
   {
    "id": "raven-moon",
@@ -4227,7 +6101,13 @@
     "product_id": "151759641",
     "zip_base": "dark-academia-halloween-seamless-pattern",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "black"
+   ],
+   "about": "Raven Moon wraps your phone in a white, tan and black Halloween pattern: spooky-cute seasonal fun. It's a fun pick for spooky season and Halloween lovers."
   },
   {
    "id": "pink-ghosts",
@@ -4240,7 +6120,12 @@
     "product_id": "103927753",
     "zip_base": "pink-halloween-seamless-pattern-bundle",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "blush pink",
+    "white"
+   ],
+   "about": "Show off your style with Pink Ghosts, a blush pink and white Halloween pattern phone case. Spooky-cute seasonal fun, it's a fun pick for spooky season and Halloween lovers."
   },
   {
    "id": "pumpkin-skulls",
@@ -4253,7 +6138,13 @@
     "product_id": "103927753",
     "zip_base": "pink-halloween-seamless-pattern-bundle",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "rust",
+    "white",
+    "sage green"
+   ],
+   "about": "Pumpkin & Skulls wraps your phone in a rust, white and sage green Halloween pattern: spooky-cute seasonal fun. It's a fun pick for spooky season and Halloween lovers."
   },
   {
    "id": "pastel-pumpkins",
@@ -4266,7 +6157,12 @@
     "product_id": "103927753",
     "zip_base": "pink-halloween-seamless-pattern-bundle",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "white",
+    "peach"
+   ],
+   "about": "Pastel Pumpkins is a Halloween pattern phone case in white and peach: spooky-cute seasonal fun. It makes a fun pick for spooky season and Halloween lovers."
   },
   {
    "id": "jewel-paisley",
@@ -4279,7 +6175,13 @@
     "product_id": "120471729",
     "zip_base": "boho-paisley-blue-seamless-patterns",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "navy",
+    "tan",
+    "peach"
+   ],
+   "about": "Jewel Paisley wraps your phone in a navy, tan and peach paisley bandana pattern: boho western classic. It's a cool gift for boho and country styles."
   },
   {
    "id": "royal-paisley",
@@ -4292,7 +6194,13 @@
     "product_id": "120471729",
     "zip_base": "boho-paisley-blue-seamless-patterns",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "navy",
+    "peach",
+    "burgundy"
+   ],
+   "about": "Royal Paisley wraps your phone in a navy, peach and burgundy paisley bandana pattern: boho western classic. It's a cool gift for boho and country styles."
   },
   {
    "id": "black-bandana",
@@ -4305,7 +6213,13 @@
     "product_id": "155851904",
     "zip_base": "paisley-bandana-seamless-digital-paper",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "black",
+    "white",
+    "slate blue"
+   ],
+   "about": "Show off your style with Black Bandana, a black, white and slate blue paisley bandana pattern phone case. Boho western classic, it's a cool gift for boho and country styles."
   },
   {
    "id": "red-bandana",
@@ -4318,7 +6232,13 @@
     "product_id": "155851904",
     "zip_base": "paisley-bandana-seamless-digital-paper",
     "image_no": 4
-   }
+   },
+   "colors": [
+    "brown",
+    "burgundy",
+    "white"
+   ],
+   "about": "Red Bandana is a paisley bandana pattern phone case in brown, burgundy and white: boho western classic. It makes a cool gift for boho and country styles."
   },
   {
    "id": "teal-paisley",
@@ -4331,7 +6251,13 @@
     "product_id": "155851904",
     "zip_base": "paisley-bandana-seamless-digital-paper",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "forest green",
+    "dusty rose"
+   ],
+   "about": "Teal Paisley wraps your phone in a white, forest green and dusty rose paisley bandana pattern: boho western classic. It's a cool gift for boho and country styles."
   },
   {
    "id": "boho-dino-night",
@@ -4344,7 +6270,13 @@
     "product_id": "33388033",
     "zip_base": "boho-dinosaur-seamless-pattern-graphics",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "charcoal",
+    "beige",
+    "sage green"
+   ],
+   "about": "Meet Boho Dino Night: a dinosaur pattern phone case with charcoal, beige and sage green tones, playful prehistoric fun. A cool gift for dino fans, kids and teens."
   },
   {
    "id": "dino-dreams",
@@ -4357,7 +6289,13 @@
     "product_id": "33388033",
     "zip_base": "boho-dinosaur-seamless-pattern-graphics",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "charcoal",
+    "white",
+    "sage green"
+   ],
+   "about": "Show off your style with Dino Dreams, a charcoal, white and sage green dinosaur pattern phone case. Playful prehistoric fun, it's a cool gift for dino fans, kids and teens."
   },
   {
    "id": "watercolor-dinos",
@@ -4370,7 +6308,13 @@
     "product_id": "74380695",
     "zip_base": "watercolor-dinosaur-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "sage green",
+    "mint"
+   ],
+   "about": "Watercolor Dinos wraps your phone in a white, sage green and mint dinosaur pattern: playful prehistoric fun. It's a cool gift for dino fans, kids and teens."
   },
   {
    "id": "jade-koi-pond",
@@ -4383,7 +6327,13 @@
     "product_id": "166139383",
     "zip_base": "jade-pond-fortune-koi-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "forest green",
+    "red",
+    "beige"
+   ],
+   "about": "Meet Jade Koi Pond: a cherry blossom and koi fish pattern phone case with forest green, red and beige tones, calm, Japanese-inspired and graceful. A lovely gift for fans of Asian art and nature."
   },
   {
    "id": "watercolor-koi",
@@ -4396,7 +6346,13 @@
     "product_id": "77045715",
     "zip_base": "koi-fish-watercolor-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "gray",
+    "peach",
+    "gold"
+   ],
+   "about": "Watercolor Koi wraps your phone in a gray, peach and gold cherry blossom and koi fish pattern: calm, Japanese-inspired and graceful. It's a lovely gift for fans of Asian art and nature."
   },
   {
    "id": "blossom-fans",
@@ -4409,7 +6365,13 @@
     "product_id": "165138381",
     "zip_base": "pink-cherry-blossom-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "olive"
+   ],
+   "about": "Show off your style with Blossom Fans, a white, blush pink and olive cherry blossom and koi fish pattern phone case. Calm, Japanese-inspired and graceful, it's a lovely gift for fans of Asian art and nature."
   },
   {
    "id": "blossom-songbird",
@@ -4422,7 +6384,13 @@
     "product_id": "165138381",
     "zip_base": "pink-cherry-blossom-seamless-pattern",
     "image_no": 6
-   }
+   },
+   "colors": [
+    "white",
+    "sage green",
+    "olive"
+   ],
+   "about": "Blossom Songbird is a cherry blossom and koi fish pattern phone case in white, sage green and olive: calm, Japanese-inspired and graceful. It makes a lovely gift for fans of Asian art and nature."
   },
   {
    "id": "sakura-branch",
@@ -4435,7 +6403,13 @@
     "product_id": "147080490",
     "zip_base": "sakura-cherry-blossom-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "cream",
+    "blush pink",
+    "rust"
+   ],
+   "about": "Show off your style with Sakura Branch, a cream, blush pink and rust cherry blossom and koi fish pattern phone case. Calm, Japanese-inspired and graceful, it's a lovely gift for fans of Asian art and nature."
   },
   {
    "id": "peach-blossom",
@@ -4448,7 +6422,13 @@
     "product_id": "147080490",
     "zip_base": "sakura-cherry-blossom-seamless-pattern",
     "image_no": 5
-   }
+   },
+   "colors": [
+    "cream",
+    "gray",
+    "blush pink"
+   ],
+   "about": "Show off your style with Peach Blossom, a cream, gray and blush pink cherry blossom and koi fish pattern phone case. Calm, Japanese-inspired and graceful, it's a lovely gift for fans of Asian art and nature."
   },
   {
    "id": "pink-elephant-parade",
@@ -4461,7 +6441,13 @@
     "product_id": "149569665",
     "zip_base": "preppy-safari-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "pink",
+    "dusty blue",
+    "beige"
+   ],
+   "about": "Meet Pink Elephant Parade: a safari jungle animal pattern phone case with pink, dusty blue and beige tones, wild and adventurous. A fun gift for animal and travel lovers."
   },
   {
    "id": "blue-elephant-garden",
@@ -4474,7 +6460,13 @@
     "product_id": "149569665",
     "zip_base": "preppy-safari-seamless-pattern",
     "image_no": 2
-   }
+   },
+   "colors": [
+    "sky blue",
+    "hot pink",
+    "slate blue"
+   ],
+   "about": "Show off your style with Blue Elephant Garden, a sky blue, hot pink and slate blue safari jungle animal pattern phone case. Wild and adventurous, it's a fun gift for animal and travel lovers."
   },
   {
    "id": "neon-leopard-jungle",
@@ -4487,7 +6479,13 @@
     "product_id": "149569665",
     "zip_base": "preppy-safari-seamless-pattern",
     "image_no": 3
-   }
+   },
+   "colors": [
+    "pink",
+    "blue",
+    "teal"
+   ],
+   "about": "Show off your style with Neon Leopard Jungle, a pink, blue and teal safari jungle animal pattern phone case. Wild and adventurous, it's a fun gift for animal and travel lovers."
   },
   {
    "id": "pink-swirl-tie-dye",
@@ -4500,7 +6498,12 @@
     "product_id": "94722999",
     "zip_base": "pink-tie-dye-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "hot pink",
+    "mauve"
+   ],
+   "about": "Show off your style with Pink Swirl Tie-Dye, a hot pink and mauve tie-dye pattern phone case. Colorful hippie vibes, it's a fun gift for festival and boho fans."
   },
   {
    "id": "rainbow-tie-dye",
@@ -4513,7 +6516,13 @@
     "product_id": "94723016",
     "zip_base": "rainbow-tie-dye-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "turquoise",
+    "sky blue",
+    "coral"
+   ],
+   "about": "Rainbow Tie-Dye wraps your phone in a turquoise, sky blue and coral tie-dye pattern: colorful hippie vibes. It's a fun gift for festival and boho fans."
   },
   {
    "id": "gingham-watermelon",
@@ -4526,7 +6535,13 @@
     "product_id": "137568020",
     "zip_base": "green-gingham-watermelon-seamlesspattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "beige",
+    "coral",
+    "mint"
+   ],
+   "about": "Gingham Watermelon is a summer pattern phone case in beige, coral and mint: bright, sunny and fun. It makes a cheerful pick for summer vacation."
   },
   {
    "id": "watermelon-slices",
@@ -4539,7 +6554,13 @@
     "product_id": "30520083",
     "zip_base": "watercolor-watermelon-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "pink",
+    "white",
+    "mint"
+   ],
+   "about": "Watermelon Slices wraps your phone in a pink, white and mint summer pattern: bright, sunny and fun. It's a cheerful pick for summer vacation."
   },
   {
    "id": "boho-confetti",
@@ -4552,7 +6573,13 @@
     "product_id": "27717079",
     "zip_base": "boho-abstract-shapes-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "blush pink",
+    "orange",
+    "yellow"
+   ],
+   "about": "Boho Confetti is a modern abstract pattern phone case in blush pink, orange and yellow: clean, contemporary and artsy. It makes a stylish gift for minimalists and design lovers."
   },
   {
    "id": "pastel-brushstrokes",
@@ -4565,7 +6592,13 @@
     "product_id": "108214342",
     "zip_base": "pastel-boho-shapes-seamless-pattern",
     "image_no": 1
-   }
+   },
+   "colors": [
+    "white",
+    "sky blue",
+    "tan"
+   ],
+   "about": "Meet Pastel Brushstrokes: a modern abstract pattern phone case with white, sky blue and tan tones, clean, contemporary and artsy. A stylish gift for minimalists and design lovers."
   },
   {
    "id": "golden-star-lattice",
@@ -4578,7 +6611,13 @@
     "product_id": "160279600",
     "zip": "Celestial-Seamless-Pattern-Bundle-160279600.zip",
     "file": "1.jpg"
-   }
+   },
+   "colors": [
+    "black",
+    "olive",
+    "tan"
+   ],
+   "about": "Meet Golden Star Lattice: a celestial moon and stars pattern phone case with black, olive and tan tones, dreamy, mystical and magical. A lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "midnight-mandala",
@@ -4591,7 +6630,13 @@
     "product_id": "160279600",
     "zip": "Celestial-Seamless-Pattern-Bundle-160279600.zip",
     "file": "4.jpg"
-   }
+   },
+   "colors": [
+    "black",
+    "navy",
+    "gray"
+   ],
+   "about": "Midnight Mandala is a celestial moon and stars pattern phone case in black, navy and gray: dreamy, mystical and magical. It makes a lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "moonlit-waves",
@@ -4604,7 +6649,13 @@
     "product_id": "122705242",
     "zip": "Dreamy-Celestial-Seamless-Pattern-122705242.zip",
     "file": "237 51925.png"
-   }
+   },
+   "colors": [
+    "charcoal",
+    "slate blue",
+    "light gray"
+   ],
+   "about": "Moonlit Waves is a celestial moon and stars pattern phone case in charcoal, slate blue and light gray: dreamy, mystical and magical. It makes a lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "retro-sun-moon",
@@ -4617,7 +6668,13 @@
     "product_id": "94632581",
     "zip": "Vintage-90s-Celestial-Seamless-Pattern-94632581.zip",
     "file": "PATTERNS/1.png"
-   }
+   },
+   "colors": [
+    "black",
+    "olive",
+    "cream"
+   ],
+   "about": "Show off your style with Retro Sun & Moon, a black, olive and cream celestial moon and stars pattern phone case. Dreamy, mystical and magical, it's a lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "emerald-cosmos",
@@ -4630,7 +6687,13 @@
     "product_id": "94632581",
     "zip": "Vintage-90s-Celestial-Seamless-Pattern-94632581.zip",
     "file": "PATTERNS/2.png"
-   }
+   },
+   "colors": [
+    "charcoal",
+    "tan",
+    "slate blue"
+   ],
+   "about": "Show off your style with Emerald Cosmos, a charcoal, tan and slate blue celestial moon and stars pattern phone case. Dreamy, mystical and magical, it's a lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "saturn-nights",
@@ -4643,7 +6706,13 @@
     "product_id": "94632581",
     "zip": "Vintage-90s-Celestial-Seamless-Pattern-94632581.zip",
     "file": "PATTERNS/4.png"
-   }
+   },
+   "colors": [
+    "black",
+    "gold",
+    "brown"
+   ],
+   "about": "Meet Saturn Nights: a celestial moon and stars pattern phone case with black, gold and brown tones, dreamy, mystical and magical. A lovely gift for astrology fans and night-sky dreamers."
   },
   {
    "id": "seashell-coral",
@@ -4656,7 +6725,13 @@
     "product_id": "151437414",
     "zip": "Coastal-Summer-Seashell-Seamless-Pattern-151437414.zip",
     "file": "Watercolor Seashell Seamless Pattern PNG Coastal Digital Paper Beach Shell Repeat Design Ocean Wallpaper Nautical Fabric Print Commercial Use Instant Download/Decorative textile pattern inspired by beachcombing and seaside living.png"
-   }
+   },
+   "colors": [
+    "white",
+    "pink",
+    "peach"
+   ],
+   "about": "Show off your style with Seashell Coral, a white, pink and peach ocean and beach pattern phone case. Breezy coastal summer style, it's a great gift for beach lovers and vacationers."
   },
   {
    "id": "pastel-ocean-waves",
@@ -4669,7 +6744,13 @@
     "product_id": "129154657",
     "zip": "Pastel-Seashell-Ocean-Waves-129154657.zip",
     "file": "33.png"
-   }
+   },
+   "colors": [
+    "cream",
+    "sky blue",
+    "blush pink"
+   ],
+   "about": "Pastel Ocean Waves wraps your phone in a cream, sky blue and blush pink ocean and beach pattern: breezy coastal summer style. It's a great gift for beach lovers and vacationers."
   },
   {
    "id": "beach-day-highland-cow",
@@ -4682,7 +6763,13 @@
     "product_id": "148615091",
     "zip": "Highland-Cow-Beach-Seamless-Pattern-148615091.zip",
     "file": "Highland Cow Summer Beach Seamless Pattern/1.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "gray",
+    "dusty rose"
+   ],
+   "about": "Beach Day Highland Cow is an ocean and beach pattern phone case in white, gray and dusty rose: breezy coastal summer style. It makes a great gift for beach lovers and vacationers."
   },
   {
    "id": "blush-disco",
@@ -4695,7 +6782,11 @@
     "product_id": "163364368",
     "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
     "file": "01_Disco_Balls.png"
-   }
+   },
+   "colors": [
+    "blush pink"
+   ],
+   "about": "Show off your style with Blush Disco, a blush pink disco and Y2K retro pattern phone case. Groovy, nostalgic and fun, it's a fun gift for party lovers and retro fans."
   },
   {
    "id": "hot-pink-disco",
@@ -4708,7 +6799,11 @@
     "product_id": "163364368",
     "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
     "file": "02_Disco_on_Hot_Pink.png"
-   }
+   },
+   "colors": [
+    "hot pink"
+   ],
+   "about": "Show off your style with Hot Pink Disco, a hot pink disco and Y2K retro pattern phone case. Groovy, nostalgic and fun, it's a fun gift for party lovers and retro fans."
   },
   {
    "id": "navy-disco-night",
@@ -4721,7 +6816,11 @@
     "product_id": "163364368",
     "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
     "file": "03_Disco_on_Navy.png"
-   }
+   },
+   "colors": [
+    "navy"
+   ],
+   "about": "Navy Disco Night is a disco and Y2K retro pattern phone case in navy: groovy, nostalgic and fun. It makes a fun gift for party lovers and retro fans."
   },
   {
    "id": "starry-lilac",
@@ -4734,7 +6833,12 @@
     "product_id": "163364368",
     "zip": "Disco-Ball-Seamless-Pattern-Bundle-163364368.zip",
     "file": "06_Disco_Stars.png"
-   }
+   },
+   "colors": [
+    "purple",
+    "beige"
+   ],
+   "about": "Meet Starry Lilac: a disco and Y2K retro pattern phone case with purple and beige tones, groovy, nostalgic and fun. A fun gift for party lovers and retro fans."
   },
   {
    "id": "disco-butterfly",
@@ -4747,7 +6851,13 @@
     "product_id": "133744214",
     "zip": "Disco-Butterfly-Seamless-Pattern-133744214.zip",
     "file": "discobutterfly.png"
-   }
+   },
+   "colors": [
+    "blush pink",
+    "rust",
+    "white"
+   ],
+   "about": "Show off your style with Disco Butterfly, a blush pink, rust and white disco and Y2K retro pattern phone case. Groovy, nostalgic and fun, it's a fun gift for party lovers and retro fans."
   },
   {
    "id": "disco-daisy",
@@ -4760,7 +6870,13 @@
     "product_id": "133744214",
     "zip": "Disco-Butterfly-Seamless-Pattern-133744214.zip",
     "file": "Discobutterflysmall.png"
-   }
+   },
+   "colors": [
+    "blush pink",
+    "white",
+    "mauve"
+   ],
+   "about": "Meet Disco Daisy: a disco and Y2K retro pattern phone case with blush pink, white and mauve tones, groovy, nostalgic and fun. A fun gift for party lovers and retro fans."
   },
   {
    "id": "groovy-peace",
@@ -4773,7 +6889,13 @@
     "product_id": "98193741",
     "zip": "Y2k-Retro-Groovy-Seamless-Pattern-98193741.zip",
     "file": "JPG/y2k.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "gray"
+   ],
+   "about": "Groovy Peace wraps your phone in a white, tan and gray disco and Y2K retro pattern: groovy, nostalgic and fun. It's a fun gift for party lovers and retro fans."
   },
   {
    "id": "woodland-reindeer",
@@ -4786,7 +6908,12 @@
     "product_id": "85308328",
     "zip": "Cute-reindeer-forest-seamless-pattern-85308328.zip",
     "file": "264r-01.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "tan"
+   ],
+   "about": "Meet Woodland Reindeer: a Christmas holiday pattern phone case with white and tan tones, festive and merry. A cheerful Christmas gift and stocking stuffer."
   },
   {
    "id": "duck-pond-garden",
@@ -4799,7 +6926,13 @@
     "product_id": "162281001",
     "zip": "Ducks-on-Lily-Pond-Seamless-162281001.zip",
     "file": "single.jpeg"
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "gray"
+   ],
+   "about": "Meet Duck Pond Garden: a cute animal pattern phone case with white, tan and gray tones, playful and kawaii. A happy gift for animal lovers of any age."
   },
   {
    "id": "golden-palm-night",
@@ -4812,7 +6945,12 @@
     "product_id": "145343079",
     "zip": "Golden-Tropical-Leaves-Seamless-Pattern-145343079.zip",
     "file": "summer_pattern.jpg"
-   }
+   },
+   "colors": [
+    "chocolate brown",
+    "black"
+   ],
+   "about": "Show off your style with Golden Palm Night, a chocolate brown and black summer pattern phone case. Bright, sunny and fun, it's a cheerful pick for summer vacation."
   },
   {
    "id": "amalfi-citrus",
@@ -4825,7 +6963,13 @@
     "product_id": "151297308",
     "zip": "Mediterranean-Citrus-Seamless-Pattern-151297308.zip",
     "file": "Mediterranean Citrus Seamless Pattern PNG Lemon Orange Lavender Digital Paper Blue Tile Coastal Repeat Design Amalfi Coast Wallpaper Italian Summer Fabric Print Commercial Use Instant Download/Italian inspired textile pattern featuring lemons oranges lavender and tiles.png"
-   }
+   },
+   "colors": [
+    "white",
+    "orange",
+    "yellow"
+   ],
+   "about": "Meet Amalfi Citrus: a summer pattern phone case with white, orange and yellow tones, bright, sunny and fun. A cheerful pick for summer vacation."
   },
   {
    "id": "opal-mosaic",
@@ -4838,7 +6982,13 @@
     "product_id": "94390283",
     "zip": "Holographic-Terrazzo-Seamless-Pattern-94390283.zip",
     "file": "Holographic Terrazzo Seamless Pattern (13).jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "mint",
+    "mauve"
+   ],
+   "about": "Opal Mosaic wraps your phone in a cream, mint and mauve modern abstract pattern: clean, contemporary and artsy. It's a stylish gift for minimalists and design lovers."
   },
   {
    "id": "confetti-terrazzo",
@@ -4851,7 +7001,13 @@
     "product_id": "94390030",
     "zip": "Rainbow-Terrazzo-Seamless-Pattern-94390030.zip",
     "file": "Rainbow Terrazzo Seamless Pattern (1).jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "olive",
+    "blush pink"
+   ],
+   "about": "Show off your style with Confetti Terrazzo, a cream, olive and blush pink modern abstract pattern phone case. Clean, contemporary and artsy, it's a stylish gift for minimalists and design lovers."
   },
   {
    "id": "mushroom-cottage",
@@ -4864,7 +7020,13 @@
     "product_id": "156986463",
     "zip": "Mushroom-Cottagecore-Seamless-Pattern-156986463.zip",
     "file": "Mushroom Cottagecore Seamless Pattern (1).jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "peach",
+    "sage green"
+   ],
+   "about": "Show off your style with Mushroom Cottage, a white, peach and sage green cottagecore pattern phone case. Whimsical countryside charm, it's a cozy gift for cottagecore and vintage lovers."
   },
   {
    "id": "toadstool-garden",
@@ -4877,7 +7039,13 @@
     "product_id": "156986463",
     "zip": "Mushroom-Cottagecore-Seamless-Pattern-156986463.zip",
     "file": "Mushroom Cottagecore Seamless Pattern (2).jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "rust",
+    "dusty rose"
+   ],
+   "about": "Toadstool Garden is a cottagecore pattern phone case in white, rust and dusty rose: whimsical countryside charm. It makes a cozy gift for cottagecore and vintage lovers."
   },
   {
    "id": "clover-mushrooms",
@@ -4890,7 +7058,13 @@
     "product_id": "156986463",
     "zip": "Mushroom-Cottagecore-Seamless-Pattern-156986463.zip",
     "file": "Mushroom Cottagecore Seamless Pattern (4).jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "gold",
+    "tan"
+   ],
+   "about": "Clover & Mushrooms is a cottagecore pattern phone case in cream, gold and tan: whimsical countryside charm. It makes a cozy gift for cottagecore and vintage lovers."
   },
   {
    "id": "pink-mushroom-love",
@@ -4903,7 +7077,13 @@
     "product_id": "151874796",
     "zip": "Whimsical-Pink-Mushroom-Seamless-Pattern-151874796.zip",
     "file": "Pink Mushroom Seamless Pattern PNG Cottagecore Digital Paper Whimsical Forest Repeat Design Cute Wallpaper Fabric Print Commercial Use Instant Download.png"
-   }
+   },
+   "colors": [
+    "white",
+    "coral",
+    "dusty rose"
+   ],
+   "about": "Pink Mushroom Love wraps your phone in a white, coral and dusty rose cottagecore pattern: whimsical countryside charm. It's a cozy gift for cottagecore and vintage lovers."
   },
   {
    "id": "lavender-butterflies",
@@ -4916,7 +7096,13 @@
     "product_id": "98435171",
     "zip": "Purple-butterfly-seamless-pattern-design-98435171.zip",
     "file": "purple butterfly seamless pattern design/purple-butterfly-seamless-pattern-JPG.jpg"
-   }
+   },
+   "colors": [
+    "purple",
+    "cream",
+    "blush pink"
+   ],
+   "about": "Lavender Butterflies wraps your phone in a purple, cream and blush pink butterfly pattern: light, airy and pretty. It's a sweet gift for butterfly and nature lovers."
   },
   {
    "id": "midnight-butterfly-garden",
@@ -4929,7 +7115,13 @@
     "product_id": "65017036",
     "zip": "Watercolor-Butterfly-Seamless-Pattern-Graphics-65017036.zip",
     "file": "1300.png"
-   }
+   },
+   "colors": [
+    "black",
+    "beige",
+    "dusty rose"
+   ],
+   "about": "Midnight Butterfly Garden wraps your phone in a black, beige and dusty rose butterfly pattern: light, airy and pretty. It's a sweet gift for butterfly and nature lovers."
   },
   {
    "id": "butterfly-jewels",
@@ -4942,7 +7134,13 @@
     "product_id": "65017036",
     "zip": "Watercolor-Butterfly-Seamless-Pattern-Graphics-65017036.zip",
     "file": "4300.png"
-   }
+   },
+   "colors": [
+    "black",
+    "light gray",
+    "dusty rose"
+   ],
+   "about": "Show off your style with Butterfly Jewels, a black, light gray and dusty rose butterfly pattern phone case. Light, airy and pretty, it's a sweet gift for butterfly and nature lovers."
   },
   {
    "id": "pink-cowgirl-boots",
@@ -4955,7 +7153,13 @@
     "product_id": "137494932",
     "zip": "Trendy-Cowgirl-Boots-Seamless-Pattern-137494932.zip",
     "file": "Cowgirl Boots/Cowgirl Boots.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "chocolate brown",
+    "pink"
+   ],
+   "about": "Meet Pink Cowgirl Boots: a western pattern phone case with white, chocolate brown and pink tones, country cowgirl style. A great gift for country girls and rodeo fans."
   },
   {
    "id": "bows-boots",
@@ -4968,7 +7172,13 @@
     "product_id": "119882559",
     "zip": "Western-Cowgirl-Seamless-Pattern-119882559.zip",
     "file": "Cowgirlpattern.png"
-   }
+   },
+   "colors": [
+    "white",
+    "mauve",
+    "blush pink"
+   ],
+   "about": "Show off your style with Bows & Boots, a white, mauve and blush pink western pattern phone case. Country cowgirl style, it's a great gift for country girls and rodeo fans."
   },
   {
    "id": "pastel-boots",
@@ -4981,7 +7191,13 @@
     "product_id": "161774099",
     "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
     "file": "1.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose",
+    "mauve"
+   ],
+   "about": "Show off your style with Pastel Boots, a white, dusty rose and mauve western pattern phone case. Country cowgirl style, it's a great gift for country girls and rodeo fans."
   },
   {
    "id": "desert-bloom-skull",
@@ -4994,7 +7210,13 @@
     "product_id": "161774099",
     "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
     "file": "2.jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "brown",
+    "gray"
+   ],
+   "about": "Meet Desert Bloom Skull: a western pattern phone case with cream, brown and gray tones, country cowgirl style. A great gift for country girls and rodeo fans."
   },
   {
    "id": "cherry-cowgirl",
@@ -5007,7 +7229,13 @@
     "product_id": "161774099",
     "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
     "file": "3.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "peach",
+    "sage green"
+   ],
+   "about": "Meet Cherry Cowgirl: a western pattern phone case with white, peach and sage green tones, country cowgirl style. A great gift for country girls and rodeo fans."
   },
   {
    "id": "cactus-cowgirl",
@@ -5020,7 +7248,12 @@
     "product_id": "161774099",
     "zip": "Western-Cowgirl-Seamless-Patterns-Bundle-161774099.zip",
     "file": "5.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose"
+   ],
+   "about": "Cactus Cowgirl is a western pattern phone case in white and dusty rose: country cowgirl style. It makes a great gift for country girls and rodeo fans."
   },
   {
    "id": "sage-daisy-checks",
@@ -5033,7 +7266,12 @@
     "product_id": "156833342",
     "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
     "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_1.png"
-   }
+   },
+   "colors": [
+    "white",
+    "sage green"
+   ],
+   "about": "Meet Sage Daisy Checks: a retro vintage pattern phone case with white and sage green tones, groovy 70s-inspired style. A fun gift for vintage and retro fans."
   },
   {
    "id": "mocha-daisy-checks",
@@ -5046,7 +7284,12 @@
     "product_id": "156833342",
     "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
     "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_2.png"
-   }
+   },
+   "colors": [
+    "white",
+    "gray"
+   ],
+   "about": "Mocha Daisy Checks is a retro vintage pattern phone case in white and gray: groovy 70s-inspired style. It makes a fun gift for vintage and retro fans."
   },
   {
    "id": "sage-checkerboard",
@@ -5059,7 +7302,12 @@
     "product_id": "156833342",
     "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
     "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_3.png"
-   }
+   },
+   "colors": [
+    "sage green",
+    "white"
+   ],
+   "about": "Meet Sage Checkerboard: a retro vintage pattern phone case with sage green and white tones, groovy 70s-inspired style. A fun gift for vintage and retro fans."
   },
   {
    "id": "daisy-stripe-sage",
@@ -5072,7 +7320,13 @@
     "product_id": "156833342",
     "zip": "70s-Retro-Olive-Seamless-Pattern-156833342.zip",
     "file": "Neutral_Boho_Groovy_Seamless_Patterns/Neutral_Boho_Groovy_Seamless_Pattern_6.png"
-   }
+   },
+   "colors": [
+    "sage green",
+    "gray",
+    "white"
+   ],
+   "about": "Meet Daisy Stripe Sage: a retro vintage pattern phone case with sage green, gray and white tones, groovy 70s-inspired style. A fun gift for vintage and retro fans."
   },
   {
    "id": "wild-patchwork",
@@ -5085,7 +7339,13 @@
     "product_id": "163266077",
     "zip": "Animal-Print-Patchwork-Seamless-Pattern-163266077.zip",
     "file": "Design (1).jpg"
-   }
+   },
+   "colors": [
+    "brown",
+    "black",
+    "peach"
+   ],
+   "about": "Wild Patchwork is an animal print pattern phone case in brown, black and peach: bold, trendy and a little wild. It makes a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "leopard-patch",
@@ -5098,7 +7358,13 @@
     "product_id": "163266077",
     "zip": "Animal-Print-Patchwork-Seamless-Pattern-163266077.zip",
     "file": "Design (4).jpg"
-   }
+   },
+   "colors": [
+    "black",
+    "chocolate brown",
+    "beige"
+   ],
+   "about": "Show off your style with Leopard Patch, a black, chocolate brown and beige animal print pattern phone case. Bold, trendy and a little wild, it's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "safari-squares",
@@ -5111,7 +7377,13 @@
     "product_id": "163266077",
     "zip": "Animal-Print-Patchwork-Seamless-Pattern-163266077.zip",
     "file": "Design (6).jpg"
-   }
+   },
+   "colors": [
+    "brown",
+    "black",
+    "gold"
+   ],
+   "about": "Safari Squares wraps your phone in a brown, black and gold animal print pattern: bold, trendy and a little wild. It's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "blue-bow-garden",
@@ -5124,7 +7396,13 @@
     "product_id": "162834466",
     "zip": "Blue-Bow-Floral-Seamless-Pattern-162834466.zip",
     "file": "139-2-1-floral-bows-spring-seamless-pattern.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "mint",
+    "sky blue"
+   ],
+   "about": "Blue Bow Garden wraps your phone in a white, mint and sky blue coquette bow pattern: girly, soft and romantic. It's a sweet gift for anyone who loves bows, pink and pretty details."
   },
   {
    "id": "tea-toast",
@@ -5137,7 +7415,13 @@
     "product_id": "159843335",
     "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
     "file": "JPEG/(1).jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "mauve"
+   ],
+   "about": "Show off your style with Tea & Toast, a white, tan and mauve coffee and cafe pattern phone case. Cozy and caffeinated, it's a perfect gift for coffee lovers and baristas."
   },
   {
    "id": "bookish-blue",
@@ -5150,7 +7434,13 @@
     "product_id": "159843335",
     "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
     "file": "JPEG/(2).jpg"
-   }
+   },
+   "colors": [
+    "sky blue",
+    "slate blue",
+    "mauve"
+   ],
+   "about": "Show off your style with Bookish Blue, a sky blue, slate blue and mauve coffee and cafe pattern phone case. Cozy and caffeinated, it's a perfect gift for coffee lovers and baristas."
   },
   {
    "id": "cocoa-books",
@@ -5163,7 +7453,13 @@
     "product_id": "159843335",
     "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
     "file": "JPEG/(3).jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "dusty rose",
+    "rust"
+   ],
+   "about": "Meet Cocoa & Books: a coffee and cafe pattern phone case with white, dusty rose and rust tones, cozy and caffeinated. A perfect gift for coffee lovers and baristas."
   },
   {
    "id": "frappe-stars",
@@ -5176,7 +7472,13 @@
     "product_id": "159843335",
     "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
     "file": "JPEG/(4).jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "blush pink"
+   ],
+   "about": "Frappe Stars is a coffee and cafe pattern phone case in white, tan and blush pink: cozy and caffeinated. It makes a perfect gift for coffee lovers and baristas."
   },
   {
    "id": "latte-library",
@@ -5189,7 +7491,13 @@
     "product_id": "159843335",
     "zip": "Books-and-Coffee-Seamless-Pattern-159843335.zip",
     "file": "JPEG/(5).jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "gray",
+    "peach"
+   ],
+   "about": "Latte Library is a coffee and cafe pattern phone case in white, gray and peach: cozy and caffeinated. It makes a perfect gift for coffee lovers and baristas."
   },
   {
    "id": "cherry-bows",
@@ -5202,7 +7510,13 @@
     "product_id": "162128255",
     "zip": "Cherry-Bow-Gingham-Seamless-Pattern-162128255.zip",
     "file": "single.jpeg"
-   }
+   },
+   "colors": [
+    "white",
+    "blush pink",
+    "coral"
+   ],
+   "about": "Cherry Bows is a coquette bow pattern phone case in white, blush pink and coral: girly, soft and romantic. It makes a sweet gift for anyone who loves bows, pink and pretty details."
   },
   {
    "id": "coffee-beans-cream",
@@ -5215,7 +7529,12 @@
     "product_id": "159820740",
     "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
     "file": "Coquette Coffee Seamless Pattern (1).jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "chocolate brown"
+   ],
+   "about": "Coffee Beans Cream wraps your phone in a cream and chocolate brown coffee and cafe pattern: cozy and caffeinated. It's a perfect gift for coffee lovers and baristas."
   },
   {
    "id": "to-go-cups",
@@ -5228,7 +7547,13 @@
     "product_id": "159820740",
     "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
     "file": "Coquette Coffee Seamless Pattern (2).jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "brown",
+    "blush pink"
+   ],
+   "about": "To-Go Cups wraps your phone in a cream, brown and blush pink coffee and cafe pattern: cozy and caffeinated. It's a perfect gift for coffee lovers and baristas."
   },
   {
    "id": "coffee-blossom",
@@ -5241,7 +7566,13 @@
     "product_id": "159820740",
     "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
     "file": "Coquette Coffee Seamless Pattern (5).jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "sage green",
+    "gray"
+   ],
+   "about": "Coffee Blossom is a floral pattern phone case in cream, sage green and gray: fresh, feminine and pretty. It makes a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "midnight-blossom",
@@ -5254,7 +7585,13 @@
     "product_id": "159820740",
     "zip": "Coquette-Coffee-Seamless-Pattern-159820740.zip",
     "file": "Coquette Coffee Seamless Pattern (6).jpg"
-   }
+   },
+   "colors": [
+    "chocolate brown",
+    "gray",
+    "blush pink"
+   ],
+   "about": "Midnight Blossom is a floral pattern phone case in chocolate brown, gray and blush pink: fresh, feminine and pretty. It makes a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "rose-vine-stripe",
@@ -5267,7 +7604,12 @@
     "product_id": "149883042",
     "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
     "file": "1 (6).jpg"
-   }
+   },
+   "colors": [
+    "pink",
+    "red"
+   ],
+   "about": "Show off your style with Rose Vine Stripe, a pink and red coquette bow pattern phone case. Girly, soft and romantic, it's a sweet gift for anyone who loves bows, pink and pretty details."
   },
   {
    "id": "tulip-candy-stripe",
@@ -5280,7 +7622,13 @@
     "product_id": "149883042",
     "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
     "file": "1 (7).jpg"
-   }
+   },
+   "colors": [
+    "blush pink",
+    "red",
+    "tan"
+   ],
+   "about": "Tulip Candy Stripe is a coquette bow pattern phone case in blush pink, red and tan: girly, soft and romantic. It makes a sweet gift for anyone who loves bows, pink and pretty details."
   },
   {
    "id": "sunflower-pink",
@@ -5293,7 +7641,13 @@
     "product_id": "149883042",
     "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
     "file": "1 (9).jpg"
-   }
+   },
+   "colors": [
+    "pink",
+    "coral",
+    "cream"
+   ],
+   "about": "Show off your style with Sunflower Pink, a pink, coral and cream coquette bow pattern phone case. Girly, soft and romantic, it's a sweet gift for anyone who loves bows, pink and pretty details."
   },
   {
    "id": "rainbow-dreams",
@@ -5306,7 +7660,13 @@
     "product_id": "149883042",
     "zip": "Coquette-Strawberry-Seamless-Pattern-149883042.zip",
     "file": "1 (10).jpg"
-   }
+   },
+   "colors": [
+    "coral",
+    "hot pink",
+    "white"
+   ],
+   "about": "Show off your style with Rainbow Dreams, a coral, hot pink and white coquette bow pattern phone case. Girly, soft and romantic, it's a sweet gift for anyone who loves bows, pink and pretty details."
   },
   {
    "id": "capybara-picnic",
@@ -5319,7 +7679,13 @@
     "product_id": "151659662",
     "zip": "Cute-Capybara-Seamless-Pattern-Bundle-151659662.zip",
     "file": "Cute Capybara Seamless Pattern Bundle PNG Kawaii Animal Digital Papers Floral Wildlife Prints Nursery Wallpaper Fabric Designs Commercial Use Instant Download/high-level-description-a-flat-children-s__O2Dk5ZBUUeJift0TBSg7A_5-jsE4zAT6CHxLR9n0_g2Q.png"
-   }
+   },
+   "colors": [
+    "blush pink",
+    "tan",
+    "olive"
+   ],
+   "about": "Show off your style with Capybara Picnic, a blush pink, tan and olive cute animal pattern phone case. Playful and kawaii, it's a happy gift for animal lovers of any age."
   },
   {
    "id": "capybara-nap",
@@ -5332,7 +7698,13 @@
     "product_id": "151659662",
     "zip": "Cute-Capybara-Seamless-Pattern-Bundle-151659662.zip",
     "file": "Cute Capybara Seamless Pattern Bundle PNG Kawaii Animal Digital Papers Floral Wildlife Prints Nursery Wallpaper Fabric Designs Commercial Use Instant Download/high-level-description-a-seamless-repeat_3StAS-90UgW8UlOWzRS31Q_S3kM5wfjQhCCAcrarX6rNg.png"
-   }
+   },
+   "colors": [
+    "blush pink",
+    "tan",
+    "olive"
+   ],
+   "about": "Show off your style with Capybara Nap, a blush pink, tan and olive cute animal pattern phone case. Playful and kawaii, it's a happy gift for animal lovers of any age."
   },
   {
    "id": "capybara-garden",
@@ -5345,7 +7717,13 @@
     "product_id": "151659662",
     "zip": "Cute-Capybara-Seamless-Pattern-Bundle-151659662.zip",
     "file": "Cute Capybara Seamless Pattern Bundle PNG Kawaii Animal Digital Papers Floral Wildlife Prints Nursery Wallpaper Fabric Designs Commercial Use Instant Download/high-level-description-a-seamless-repeat_AtW_UYiGU6GdmyGC4mgSaQ_S3kM5wfjQhCCAcrarX6rNg.png"
-   }
+   },
+   "colors": [
+    "cream",
+    "tan",
+    "rust"
+   ],
+   "about": "Capybara Garden is a cute animal pattern phone case in cream, tan and rust: playful and kawaii. It makes a happy gift for animal lovers of any age."
   },
   {
    "id": "cats-lemons",
@@ -5358,7 +7736,13 @@
     "product_id": "151216649",
     "zip": "Cute-Pastel-Cat-Seamless-Pattern-151216649.zip",
     "file": "00000000000000000001.png"
-   }
+   },
+   "colors": [
+    "white",
+    "sage green",
+    "gray"
+   ],
+   "about": "Show off your style with Cats & Lemons, a white, sage green and gray cute animal pattern phone case. Playful and kawaii, it's a happy gift for animal lovers of any age."
   },
   {
    "id": "lemon-daisy",
@@ -5371,7 +7755,13 @@
     "product_id": "151247216",
     "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
     "file": "12-01.png"
-   }
+   },
+   "colors": [
+    "peach",
+    "olive",
+    "tan"
+   ],
+   "about": "Lemon Daisy wraps your phone in a peach, olive and tan floral pattern: fresh, feminine and pretty. It's a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "sky-daisy",
@@ -5384,7 +7774,12 @@
     "product_id": "151247216",
     "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
     "file": "12-02.png"
-   }
+   },
+   "colors": [
+    "mint",
+    "white"
+   ],
+   "about": "Show off your style with Sky Daisy, a mint and white floral pattern phone case. Fresh, feminine and pretty, it's a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "hot-pink-daisy",
@@ -5397,7 +7792,12 @@
     "product_id": "151247216",
     "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
     "file": "12-04.png"
-   }
+   },
+   "colors": [
+    "pink",
+    "white"
+   ],
+   "about": "Meet Hot Pink Daisy: a floral pattern phone case with pink and white tones, fresh, feminine and pretty. A lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "aqua-daisy",
@@ -5410,7 +7810,13 @@
     "product_id": "151247216",
     "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
     "file": "12-05.png"
-   }
+   },
+   "colors": [
+    "sky blue",
+    "white",
+    "mint"
+   ],
+   "about": "Meet Aqua Daisy: a floral pattern phone case with sky blue, white and mint tones, fresh, feminine and pretty. A lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "blush-daisy",
@@ -5423,7 +7829,13 @@
     "product_id": "151247216",
     "zip": "Daisy-Seamless-Pattern-Paper-151247216.zip",
     "file": "12-06.png"
-   }
+   },
+   "colors": [
+    "blush pink",
+    "white",
+    "sage green"
+   ],
+   "about": "Blush Daisy is a floral pattern phone case in blush pink, white and sage green: fresh, feminine and pretty. It makes a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "silver-leopard",
@@ -5436,7 +7848,13 @@
     "product_id": "153423187",
     "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
     "file": "1 (2).jpg"
-   }
+   },
+   "colors": [
+    "black",
+    "sage green",
+    "gray"
+   ],
+   "about": "Show off your style with Silver Leopard, a black, sage green and gray animal print pattern phone case. Bold, trendy and a little wild, it's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "snow-leopard",
@@ -5449,7 +7867,13 @@
     "product_id": "153423187",
     "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
     "file": "1 (3).jpg"
-   }
+   },
+   "colors": [
+    "black",
+    "light gray",
+    "gray"
+   ],
+   "about": "Show off your style with Snow Leopard, a black, light gray and gray animal print pattern phone case. Bold, trendy and a little wild, it's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "chrome-leopard",
@@ -5462,7 +7886,13 @@
     "product_id": "153423187",
     "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
     "file": "1 (5).jpg"
-   }
+   },
+   "colors": [
+    "black",
+    "gray",
+    "sage green"
+   ],
+   "about": "Show off your style with Chrome Leopard, a black, gray and sage green animal print pattern phone case. Bold, trendy and a little wild, it's a fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "gold-leaf-leopard",
@@ -5475,7 +7905,13 @@
     "product_id": "153423187",
     "zip": "Gray-Leopard-Seamless-Pattern-Bundle-153423187.zip",
     "file": "1 (6).jpg"
-   }
+   },
+   "colors": [
+    "charcoal",
+    "rust",
+    "gold"
+   ],
+   "about": "Meet Gold Leaf Leopard: an animal print pattern phone case with charcoal, rust and gold tones, bold, trendy and a little wild. A fun pick for anyone who loves leopard, zebra or tiger print."
   },
   {
    "id": "lily-pond-ducks",
@@ -5488,7 +7924,13 @@
     "product_id": "162202188",
     "zip": "Lotus-Duck-Seamless-Pattern-162202188.zip",
     "file": "single.jpeg"
-   }
+   },
+   "colors": [
+    "white",
+    "olive",
+    "peach"
+   ],
+   "about": "Lily Pond Ducks is a cute animal pattern phone case in white, olive and peach: playful and kawaii. It makes a happy gift for animal lovers of any age."
   },
   {
    "id": "poppy-meadow",
@@ -5501,7 +7943,13 @@
     "product_id": "162284361",
     "zip": "Pink-Poppy-Meadow-Seamless-Pattern-162284361.zip",
     "file": "single.jpeg"
-   }
+   },
+   "colors": [
+    "white",
+    "pink",
+    "brown"
+   ],
+   "about": "Poppy Meadow wraps your phone in a white, pink and brown floral pattern: fresh, feminine and pretty. It's a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "strawberry-plaid",
@@ -5514,7 +7962,13 @@
     "product_id": "162280391",
     "zip": "Pink-Red-Plaid-Seamless-Pattern-162280391.zip",
     "file": "single.jpeg"
-   }
+   },
+   "colors": [
+    "coral",
+    "white",
+    "blush pink"
+   ],
+   "about": "Meet Strawberry Plaid: a coquette bow pattern phone case with coral, white and blush pink tones, girly, soft and romantic. A sweet gift for anyone who loves bows, pink and pretty details."
   },
   {
    "id": "watercolor-rainbow-stripes",
@@ -5527,7 +7981,13 @@
     "product_id": "161971557",
     "zip": "Rainbow-Stripes-Seamless-Pattern-161971557.zip",
     "file": "Watercolor_Rainbow_Stripes_12x12in_300dpi.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "tan",
+    "coral"
+   ],
+   "about": "Watercolor Rainbow Stripes wraps your phone in a white, tan and coral retro vintage pattern: groovy 70s-inspired style. It's a fun gift for vintage and retro fans."
   },
   {
    "id": "cream-sprinkles",
@@ -5540,7 +8000,12 @@
     "product_id": "9593322",
     "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
     "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (1).jpg"
-   }
+   },
+   "colors": [
+    "cream",
+    "pink"
+   ],
+   "about": "Cream Sprinkles wraps your phone in a cream and pink sweet treats pattern: sugary, colorful and cute. It's a fun gift for dessert lovers."
   },
   {
    "id": "sky-sprinkles",
@@ -5553,7 +8018,13 @@
     "product_id": "9593322",
     "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
     "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (4).jpg"
-   }
+   },
+   "colors": [
+    "mint",
+    "lavender",
+    "cream"
+   ],
+   "about": "Meet Sky Sprinkles: a sweet treats pattern phone case with mint, lavender and cream tones, sugary, colorful and cute. A fun gift for dessert lovers."
   },
   {
    "id": "pink-sprinkles",
@@ -5566,7 +8037,11 @@
     "product_id": "9593322",
     "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
     "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (5).jpg"
-   }
+   },
+   "colors": [
+    "pink"
+   ],
+   "about": "Show off your style with Pink Sprinkles, a pink sweet treats pattern phone case. Sugary, colorful and cute, it's a fun gift for dessert lovers."
   },
   {
    "id": "lilac-sprinkles",
@@ -5579,7 +8054,12 @@
     "product_id": "9593322",
     "zip": "Rainbow-sprinkles-seamless-pattern-9593322.zip",
     "file": "Rainbow Sprinkles Seamless Pattern/Rainbow Sprinkles Pattern  (6).jpg"
-   }
+   },
+   "colors": [
+    "lavender",
+    "cream"
+   ],
+   "about": "Lilac Sprinkles is a sweet treats pattern phone case in lavender and cream: sugary, colorful and cute. It makes a fun gift for dessert lovers."
   },
   {
    "id": "tulip-bloom",
@@ -5592,7 +8072,13 @@
     "product_id": "162530609",
     "zip": "Tulip-Floral-Seamless-Pattern-162530609.zip",
     "file": "single.jpeg"
-   }
+   },
+   "colors": [
+    "pink",
+    "sky blue",
+    "olive"
+   ],
+   "about": "Tulip Bloom wraps your phone in a pink, sky blue and olive floral pattern: fresh, feminine and pretty. It's a lovely gift for flower lovers, moms and gardeners."
   },
   {
    "id": "blue-toile",
@@ -5605,7 +8091,12 @@
     "product_id": "155772827",
     "zip": "Vintage-Toile-de-Jouy-Seamless-155772827.zip",
     "file": "Vintage-toile-floral-seamless-pattern.jpg"
-   }
+   },
+   "colors": [
+    "white",
+    "dusty blue"
+   ],
+   "about": "Blue Toile is a floral pattern phone case in white and dusty blue: fresh, feminine and pretty. It makes a lovely gift for flower lovers, moms and gardeners."
   }
  ]
 }

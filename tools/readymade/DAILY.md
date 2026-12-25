@@ -29,7 +29,7 @@ seamless pattern from Creative Fabrica (owner's All Access yearly subscription, 
 5. **Review**: stage the `batchYYYYMMDD_sheet*.jpg` + `.json` with device_stage_files, view them, and choose about 70
    images. Give each a short, original, appealing name and a category (reuse existing categories when they fit).
 6. **Stage only the picked images** (device_stage_files, ≤50 per call), then run
-   `python3 build_batch.py picks.json "<staged dir>" <repo> <print-out-dir>`, then `python3 make_mockups.py <repo>` (case-shaped
+   `python3 build_batch.py picks.json "<staged dir>" <repo> <print-out-dir>`, then `python3 make_mockups.py <repo>` and `python3 tools/readymade/describe.py` (each new design's own colors + keyword description for Google Shopping) (case-shaped
    product photos for Google Shopping, public/readymade/mock/). View the mockups: any thin line across a case means a seam; drop that design.
 7. **Commit and push** previews and `config/readymade.json` (never print tiles). Message: "Ready-made daily YYYY-MM-DD: N designs".
 8. **Publish**: open cPanel through my.hosting.com → Products → cPanel Shared Hosting rvspalsh.com → "Login to Control Panel"
