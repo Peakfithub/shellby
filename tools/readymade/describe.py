@@ -83,6 +83,10 @@ THEMES = {
  'Vintage Botanical': ('vintage botanical pattern', 'classic garden illustration style', 'an elegant gift for plant and gardening lovers'),
  'Western': ('western pattern', 'country cowgirl style', 'a great gift for country girls and rodeo fans'),
  'Wildflowers': ('wildflower floral pattern', 'free-spirited meadow charm', 'a pretty gift for nature and flower lovers'),
+ 'Unicorns': ('unicorn pattern', 'magical, sweet and sparkly', 'a dreamy gift for unicorn lovers, girls and teens'),
+ 'Rainbows': ('boho rainbow pattern', 'soft, earthy and cheerful', 'a sweet gift for boho lovers, new moms and anyone who needs a little sunshine'),
+ 'Owls': ('owl pattern', 'wise, woodland and cozy', 'a charming gift for owl lovers, teachers and nature fans'),
+ 'Sharks': ('shark pattern', 'bold, fun and oceanic', 'a cool gift for shark fans, divers, kids and Shark Week lovers'),
 }
 
 COLORS = {
@@ -163,6 +167,7 @@ TITLE_KW = {
  'Safari': 'Safari Animal', 'Space': 'Outer Space', "St. Patrick's": "St. Patrick's Day Shamrock", 'Strawberry': 'Strawberry', 'Summer': 'Summer',
  'Sweet': 'Sweet Treats', 'Tie-Dye': 'Tie Dye', 'Tile': 'Talavera Tile', 'Tropical': 'Tropical Palm Leaf', "Valentine's": "Valentine's Day",
  'Vintage Botanical': 'Vintage Botanical', 'Western': 'Western Cowgirl', 'Wildflowers': 'Wildflower',
+ 'Unicorns': 'Unicorn', 'Rainbows': 'Boho Rainbow', 'Owls': 'Owl', 'Sharks': 'Shark',
 }
 # A more exact word from the design's own name wins over the category keyword (e.g. "Pink Pastel Leopard" -> Leopard Print).
 NAME_KW = [('leopard', 'Leopard Print'), ('cheetah', 'Cheetah Print'), ('zebra', 'Zebra Print'), ('tiger', 'Tiger Stripe'),
@@ -171,7 +176,8 @@ NAME_KW = [('leopard', 'Leopard Print'), ('cheetah', 'Cheetah Print'), ('zebra',
            ('flamingo', 'Flamingo'), ('capybara', 'Capybara'), ('pumpkin', 'Pumpkin'), ('acorn', 'Acorn'), ('cherry', 'Cherry'),
            ('strawberr', 'Strawberry'), ('lemon', 'Lemon'), ('whale', 'Whale'), ('shark', 'Shark'), ('turtle', 'Sea Turtle'),
            ('sushi', 'Sushi'), ('taco', 'Taco'), ('donut', 'Donut'), ('heart', 'Heart'), ('star', 'Star'), ('checker', 'Checkered'),
-           ('stripe', 'Striped'), ('plaid', 'Plaid'), ('toile', 'Toile')]
+           ('stripe', 'Striped'), ('plaid', 'Plaid'), ('toile', 'Toile'), ('sloth', 'Sloth'),
+           ('palm', 'Palm Tree'), ('croissant', 'Coffee & Croissant'), ('latte', 'Latte')]
 NEUTRAL = {'white', 'cream', 'beige', 'light gray', 'gray', 'charcoal', 'tan'}
 NAME_COLORS = ['sage green', 'sky blue', 'hot pink', 'black', 'white', 'pink', 'blush', 'red', 'navy', 'blue', 'green', 'sage', 'mint',
                'teal', 'purple', 'lavender', 'lilac', 'yellow', 'gold', 'golden', 'orange', 'coral', 'peach', 'brown', 'cream',
@@ -185,7 +191,7 @@ def title(d):
     for word, k in NAME_KW:
         if re.search(r'\b' + word, low) and k.lower() not in kw.lower():
             # keep the category word when it adds meaning ("Valentine's Day Heart", "Christmas Star")
-            kw = k if d['category'] in ('Animal Print', 'Cute Animals', 'Florals', 'Modern', 'Retro', 'Sweet', 'Foodie', 'Summer') else f'{kw} {k}'
+            kw = k if d['category'] in ('Animal Print', 'Cute Animals', 'Florals', 'Modern', 'Retro', 'Sweet', 'Foodie', 'Summer', 'Tropical') else f'{kw} {k}'
             break
     # Lead color: a color word in the design's own name first (it was named by eye); otherwise the detected
     # main color, but only if it is the dominant one and the theme isn't a holiday (whose colors are a given).
