@@ -3,6 +3,7 @@
 # For each design in config/readymade.json without "about" (or every design with --all) it:
 #   - reads the main colors from its public preview (public/readymade/<id>.jpg) -> "colors": ["navy", "red", ...]
 #   - writes "about": 2-3 sentences with the colors, the theme's search words, the style and who it suits.
+#   - writes "pattern": the theme keyword used in the title (feed attribute g:pattern).
 #   - writes "seo_title": keyword-first Google Shopping title, e.g. "Navy Peacock Feather Phone Case for iPhone, Samsung Galaxy & Pixel – Royal Peacock Navy".
 # lib/merchant.js puts "about" first in the description and adds the shared fit/price/shipping lines after it.
 # New category? Add it to THEMES and TITLE_KW below (otherwise generic wording is used).
@@ -196,6 +197,7 @@ def title(d):
     lead = ''
     if color and color.split()[-1] not in kw.lower():
         lead = ' '.join(w.capitalize() for w in color.split()) + ' '
+    d['pattern'] = kw  # Merchant Center "pattern" attribute (e.g. "Leopard Print", "Peacock Feather")
     return f"{lead}{kw} Phone Case for iPhone, Samsung Galaxy & Pixel – {d['name']}"
 
 def main():
