@@ -125,7 +125,7 @@
     try {
       const r = await fetch('/api/readymade/checkout', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ id: current.id, productId: $('rmModel').value, quantity: $('rmQty').value, lang: window.ShellbyLang }),
+        body: JSON.stringify({ id: current.id, productId: $('rmModel').value, quantity: $('rmQty').value, lang: window.ShellbyLang, src: window.ShellbySource ? window.ShellbySource() : null }),
       });
       const j = await r.json();
       if (!r.ok || !j.url) throw new Error(j.error || 'Could not start checkout.');

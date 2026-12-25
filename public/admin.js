@@ -22,6 +22,7 @@
     $$('.panel-tab').forEach((p) => { p.hidden = p.dataset.panel !== tab; });
     if (tab === 'orders') loadOrders();
     if (tab === 'designs') loadDesigns();
+    if (tab === 'sources') loadSources();
   }
   $$('.tabs button').forEach((b) => b.addEventListener('click', () => openTab(b.dataset.tab)));
 
@@ -101,6 +102,41 @@
       <td>${d.kind === 'remix' ? `Unsplash+ remix <span class="muted">(${esc(d.unsplashId)})</span>` : 'Shellby original'}</td><td><strong>${d.sold}</strong></td></tr>`).join('')
       || '<tr><td colspan="3">No designs.</td></tr>';
   }
+
+  // ---------- sales by source ----------
+  const CHANNEL = { google_ads: 'Google Ads (paid)', google_free: 'Google free listings & search', email: 'Newsletter / email', social: 'Social media', other_ads: 'Other paid ads', other_search: 'Other search engines', referral: 'Other websites', direct: 'Direct / typed in', unknown: 'Unknown (before tracking)' };
+  let srcData = null;
+  function adMath() {
+    const box = $('#adMath'); if (!srcData) return;
+    const spend = parseFloat($('#adSpend').value); const cost = parseFloat($('#caseCost').value) || 0;
+    try { localStorage.setItem('shellby_admin_cost', String(cost)); } catch { /* ignore */ }
+    const g = srcData.channels.find((c) => c.channel === 'google_ads') || { orders: 0, cases: 0, revenue: 0 };
+    if (!(spend > 0)) { box.innerHTML = '<p class="muted">Enter what you spent on Google Ads in this period to see cost per sale, return on ad spend and profit.</p>'; return; }
+    const rev = g.revenue / 100; const profit = rev - g.cases * cost - spend - rev * 0.03;
+    const roas = rev / spend; const cps = g.orders ? spend / g.orders : null;
+    const verdict = !g.orders ? 'No Google Ads sales yet in this period.' : profit >= 0 ? 'Ads are paying for themselves in this period.' : 'Ads cost more than they earned in this period.';
+    box.innerHTML = `<table class="orders"><tbody>
+      <tr><td>Google Ads sales</td><td><strong>${g.orders}</strong> orders · ${money(g.revenue)}</td></tr>
+      <tr><td>Cost per sale</td><td><strong>${cps == null ? '—' : '$' + cps.toFixed(2)}</strong></td></tr>
+      <tr><td>Return on ad spend</td><td><strong>${roas.toFixed(2)}×</strong> <span class="muted">($${roas.toFixed(2)} back for every $1)</span></td></tr>
+      <tr><td>Estimated profit after ads</td><td><strong style="color:${profit >= 0 ? '#1F6B3A' : '#B3261E'}">${profit < 0 ? '−' : ''}$${Math.abs(profit).toFixed(2)}</strong> <span class="muted">(revenue − cases × cost − ad spend − about 3% card fees)</span></td></tr>
+      </tbody></table><p><strong>${verdict}</strong></p>`;
+  }
+  async function loadSources() {
+    try { const c = localStorage.getItem('shellby_admin_cost'); if (c) $('#caseCost').value = c; } catch { /* ignore */ }
+    srcData = await api('/api/admin/sales-by-source?days=' + $('#srcDays').value);
+    $('#srcSummary').textContent = `${srcData.totalOrders} paid orders · ${money(srcData.totalRevenue)} in the last ${srcData.days} days`;
+    $('#srcBody').innerHTML = srcData.channels.length ? srcData.channels.map((c) => {
+      const top = Object.entries(c.campaigns).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v]) => `${esc(k)} (${money(v)})`).join(', ');
+      return `<tr><td><strong>${esc(CHANNEL[c.channel] || c.channel)}</strong></td><td>${c.orders}</td><td>${c.cases}</td><td>${money(c.revenue)}</td><td>${c.discounts ? money(c.discounts) : '—'}</td><td>${top || '—'}</td></tr>`;
+    }).join('') : '<tr><td colspan="6">No paid orders in this period.</td></tr>';
+    const s = srcData.subscribers;
+    $('#newsStats').textContent = `${s.active} active subscribers (${s.lastDays} joined in the last ${srcData.days} days, ${s.total} signups in total).`;
+    adMath();
+  }
+  $('#srcDays').addEventListener('change', loadSources);
+  $('#adSpend').addEventListener('input', adMath);
+  $('#caseCost').addEventListener('input', adMath);
 
   (async () => {
     let me = null;

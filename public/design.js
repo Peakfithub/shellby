@@ -363,7 +363,7 @@
       const co = await fetch('/api/checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ designId: upData.designId, productId: state.product.id, quantity: $('qty').value, libraryId: state.libraryId, lang: window.ShellbyLang }),
+        body: JSON.stringify({ designId: upData.designId, productId: state.product.id, quantity: $('qty').value, libraryId: state.libraryId, lang: window.ShellbyLang, src: window.ShellbySource ? window.ShellbySource() : null }),
       });
       const coData = await co.json();
       if (!co.ok) throw new Error(coData.error || 'Checkout failed');

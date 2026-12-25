@@ -11,7 +11,31 @@ for d in (ES,ES_B):
 missing=[ (i,f) for i,f in enumerate(frags) if f not in t]
 CATS={'Folk Art':'Arte popular','Autumn':'Otoño','Dragonflies':'Libélulas','Peacock Feathers':'Plumas de pavo real','Cow Print':'Estampado de vaca','Chinoiserie':'Chinoiserie','Baseball':'Béisbol','Day of the Dead':'Día de Muertos','Animal Print':'Animal print','Art Deco':'Art déco','Bees & Honey':'Abejas y miel','Blossom & Koi':'Flores y koi','Boating':'Navegación','Bunnies':'Conejitos','Butterflies':'Mariposas','Camo':'Camuflaje','Camping':'Campamento','Cats':'Gatos','Celestial':'Celestial','Cherries':'Cerezas','Coquette':'Coquette','Cottagecore':'Cottagecore','Cowboy':'Vaquero','Cozy Cafe':'Café acogedor','Cute Animals':'Animalitos','Desert & Cactus':'Desierto y cactus','Dinosaurs':'Dinosaurios','Disco & Y2K':'Disco y Y2K','Dogs':'Perros','Easter':'Pascua','Evil Eye':'Ojo turco','Fishing':'Pesca','Florals':'Flores','Foodie':'Comida','Fourth of July':'4 de julio','Gingham':'Cuadritos','Golf':'Golf','Halloween':'Halloween','Holiday':'Navidad','Japanese Waves':'Olas japonesas','Lavender & Wisteria':'Lavanda y glicinia','Lemons':'Limones','Lunar New Year':'Año Nuevo Lunar','Mandala':'Mandala','Marble':'Mármol','Mardi Gras':'Mardi Gras','Mermaid':'Sirenas','Mid-Century':'Mid-century','Modern':'Moderno','Ocean & Beach':'Mar y playa','Paisley':'Cachemira','Penguins':'Pingüinos','Polka Dots':'Lunares','Retro':'Retro','Roses':'Rosas','Safari':'Safari','Space':'Espacio','St. Patrick\'s':'San Patricio','Strawberry':'Fresas','Summer':'Verano','Sweet':'Dulces','Tie-Dye':'Tie-dye','Tile':'Azulejos','Tropical':'Tropical','Valentine\'s':'San Valentín','Vintage Botanical':'Botánico vintage','Western':'Western','Wildflowers':'Flores silvestres','Abstract':'Abstracto','City':'Ciudad','Minimal':'Minimalista','Ocean':'Mar','Outdoors':'Aire libre','Shellby Hive':'Colmena Shellby','Words':'Frases'}
 EXTRA2={'Hi there!':'¡Hola!','Orders placed with':'Los pedidos hechos con','show up here automatically.':'aparecen aquí automáticamente.','Placed':'Pedido el'}
-for d in (EXTRA,CATS,EXTRA2):
+# Newsletter, order-source notes and privacy additions (2026-12-25)
+NEWS={'Last updated: December 25, 2026':'Última actualización: 25 de diciembre de 2026',
+'Newsletter (if you sign up):':'Boletín (si te suscribes):',
+"your email address, when and where on the site you signed up, and whether you've unsubscribed.":'tu correo electrónico, cuándo y dónde te suscribiste en el sitio, y si cancelaste la suscripción.',
+'How you found us:':'Cómo nos encontraste:',
+"when you arrive from an ad, one of our emails or another website, your browser remembers it (such as the ad's click code, the campaign name or the referring site) and sends it with your order, so we can see which ads and channels lead to sales. It stays in our own records and isn't shared with advertisers.":'cuando llegas desde un anuncio, uno de nuestros correos u otro sitio web, tu navegador lo recuerda (por ejemplo, el código de clic del anuncio, el nombre de la campaña o el sitio de origen) y lo envía con tu pedido, para que veamos qué anuncios y canales generan ventas. Se queda en nuestros propios registros y no se comparte con anunciantes.',
+'To send our newsletter with new designs and deals, only if you sign up. Every newsletter has an unsubscribe link.':'Para enviarte nuestro boletín con nuevos diseños y ofertas, solo si te suscribes. Cada boletín tiene un enlace para cancelar la suscripción.',
+'To learn which ads and channels bring in orders, so we spend our advertising budget wisely.':'Para saber qué anuncios y canales traen pedidos, y así invertir bien nuestro presupuesto de publicidad.',
+': to deliver our emails to you (your email address and the message) and, if you subscribe, to keep our newsletter list.':': para enviarte nuestros correos (tu correo electrónico y el mensaje) y, si te suscribes, para mantener nuestra lista del boletín.',
+"Your browser also keeps a few small notes in its local storage (not cookies): your language choice, how you first arrived at the site, and whether you've closed or used the newsletter popup. They stay on your device, and you can clear them in your browser settings.":'Tu navegador también guarda unas pequeñas notas en su almacenamiento local (no son cookies): tu idioma, cómo llegaste al sitio por primera vez y si cerraste o usaste la ventana del boletín. Se quedan en tu dispositivo y puedes borrarlas en la configuración de tu navegador.',
+'New designs every week':'Nuevos diseños cada semana',
+'Join the Shellby newsletter for new cases, seasonal picks and deals. Get 10% off your first case.':'Suscríbete al boletín de Shellby para recibir nuevas fundas, selecciones de temporada y ofertas. Obtén 10% de descuento en tu primera funda.',
+"You're on the list. Thanks!":'Ya estás en la lista. ¡Gracias!',
+'Your email address':'Tu correo electrónico','Email address':'Correo electrónico','Leave this empty':'Deja esto vacío',
+'Get 10% off':'Obtén 10% de descuento',
+'Please enter a valid email address.':'Escribe un correo electrónico válido.',
+"You're already on the list. Thanks!":'Ya estabas en la lista. ¡Gracias!',
+"You're in! Check your inbox for your 10% code.":'¡Listo! Revisa tu correo para ver tu código del 10%.',
+'10% off your first case':'10% de descuento en tu primera funda',
+'Join our newsletter for new designs every week and members-only deals.':'Suscríbete a nuestro boletín para recibir nuevos diseños cada semana y ofertas exclusivas.',
+'Newsletter signup':'Suscripción al boletín',
+'Too many tries. Please wait a few minutes.':'Demasiados intentos. Espera unos minutos.',
+"You're unsubscribed":'Cancelaste tu suscripción','Link not found':'Enlace no encontrado','Browse cases':'Ver fundas',
+'This unsubscribe link is not valid. If you keep getting our emails, write to support@shellby.shop.':'Este enlace para cancelar la suscripción no es válido. Si sigues recibiendo nuestros correos, escribe a support@shellby.shop.'}
+for d in (EXTRA,CATS,EXTRA2,NEWS):
     for k,v in d.items(): t.setdefault(k,v)
 P=[
  [r'^from (\$[\d.,]+)$','desde $1'],
@@ -27,6 +51,7 @@ P=[
  [r'^Shipped (.+)$','Enviado el $1'],
  [r'^Your design for order (.+)$','Tu diseño del pedido $1'],
  [r'^(\d+) designs?$','$1 diseños'],
+ [r'^We won.t send newsletters to (.+) anymore\. Order and shipping emails still arrive as usual\.$','Ya no enviaremos boletines a $1. Los correos de pedidos y envíos seguirán llegando como siempre.'],
  [r'^(\d+) of (\d+): (.+)$','$1 de $2: $3'],
  [r'^Shop all (\d+) ready-made cases →$','Ver las $1 fundas listas →'],
  [r'^Design a case with (.+)$','Diseña una funda con $1'],

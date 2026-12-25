@@ -42,6 +42,8 @@ const store = createStore(DATA_DIR);
 const MAIL_FROM = process.env.MAIL_FROM || 'support@shellby.shop';
 const ADMIN_EMAIL = (process.env.ADMIN_EMAIL || MAIL_FROM).trim().toLowerCase();
 const mailer = createMailer({ siteUrl: PUBLIC_URL, from: MAIL_FROM, adminEmail: ADMIN_EMAIL });
+const { orderSource } = require('./lib/growth');
+let growth = null; // set up after the member routes (needs their admin check)
 
 // ---------- Catalog ----------
 // data/products.json (written by the Printify sync below) wins over the example list in config/.
@@ -193,9 +195,18 @@ app.post('/api/stripe-webhook', express.raw({ type: 'application/json' }), async
     customerName: `${customer.first_name} ${customer.last_name === '-' ? '' : customer.last_name}`.trim(),
     shipTo: customer, model: product ? product.label : '', caseType: product ? product.case_type : '',
     emails: {},
+    source: orderSource(session.metadata),
+    discount: (session.total_details && session.total_details.amount_discount) || 0,
   };
   order.emails = order.emails || {};
   if (!order.number) order.number = newOrderNumber();
+  if (!order.source) order.source = orderSource(session.metadata);
+  // "Email me new designs and deals" at checkout
+  const news = (session.custom_fields || []).find((f) => f.key === 'news');
+  if (news && news.dropdown && news.dropdown.value === 'yes' && order.email && !order.newsletter && growth) {
+    order.newsletter = new Date().toISOString();
+    growth.subscribe(order.email, 'checkout', { channel: order.source.channel }).catch((e) => console.error('[newsletter]', e.message));
+  }
 
   try {
     if (!product || !isReadyForPrintify(product)) throw new Error(`Product "${productId}" is missing Printify ids in config/products.json`);
@@ -233,7 +244,8 @@ app.use('/uploads', express.static(UPLOAD_DIR, { index: false, dotfiles: 'deny',
 app.use(express.static(path.join(ROOT, 'public'), { extensions: ['html'] }));
 app.use('/brand', express.static(path.join(ROOT, 'brand'), { maxAge: '7d' }));
 
-require('./lib/members')(app, { store, mailer, printify, PUBLIC_URL, ADMIN_EMAIL, PRINTIFY_SHOP_ID, hasPrintify: () => !!(PRINTIFY_API_TOKEN && PRINTIFY_SHOP_ID) });
+const { needUser, needAdmin } = require('./lib/members')(app, { store, mailer, printify, PUBLIC_URL, ADMIN_EMAIL, PRINTIFY_SHOP_ID, hasPrintify: () => !!(PRINTIFY_API_TOKEN && PRINTIFY_SHOP_ID) });
+growth = require('./lib/growth')(app, { DATA_DIR, PUBLIC_URL, stripe, mailer, store, needUser, needAdmin });
 
 // ---------- Design library ----------
 // config/library.json lists ready-made designs. Remix designs are built on the server
@@ -401,7 +413,15 @@ async function checkoutHandler(req, res) {
       locale: req.body.lang === 'es' ? 'es' : 'auto',
       shipping_address_collection: { allowed_countries: SHIP_TO },
       phone_number_collection: { enabled: true },
-      metadata: { designId, productId, quantity: String(quantity), libraryId, readyId },
+      metadata: { designId, productId, quantity: String(quantity), libraryId, readyId, ...growth.checkoutMeta(req.body.src) },
+      allow_promotion_codes: true,
+      custom_fields: [{
+        key: 'news', type: 'dropdown', optional: true,
+        label: { type: 'custom', custom: req.body.lang === 'es' ? 'Recibir nuevos diseños y ofertas por email' : 'Email me new designs and deals' },
+        dropdown: { options: req.body.lang === 'es'
+          ? [{ label: 'Sí, suscríbeme', value: 'yes' }, { label: 'No, gracias', value: 'no' }]
+          : [{ label: 'Yes, sign me up', value: 'yes' }, { label: 'No thanks', value: 'no' }] },
+      }],
       success_url: `${PUBLIC_URL}/success.html?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: readyId ? `${PUBLIC_URL}/cases.html?cancelled=1` : `${PUBLIC_URL}/design.html?cancelled=1`,
     });
