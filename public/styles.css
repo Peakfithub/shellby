@@ -144,6 +144,7 @@ input[type="range"] { width: 100%; accent-color: var(--ink); height: 44px; }
 input[type="color"] { width: 48px; height: 44px; border: 1.5px solid #C9C7BE; border-radius: 12px; padding: 2px; background: #fff; }
 .notice { border-radius: 14px; padding: 12px 16px; font-size: 14px; }
 .notice.warn { background: #FFF1D6; border: 1px solid #E8B24A; }
+.notice.final-sale { margin: 0; font-size: 14px; line-height: 1.45; }
 .notice.error { background: #FFE3DD; border: 1px solid #E06A4F; }
 .notice.demo { background: #EEF6FF; border: 1px solid #8EB8F0; }
 .summary { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }

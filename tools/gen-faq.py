@@ -43,7 +43,7 @@ FAQ = [
  ("Returns, changes & help", "help", [
   ("My case arrived damaged or misprinted. What now?", "We're sorry! Send us clear photos within <strong>30 days of delivery</strong> and we'll send a free replacement or a full refund. You don't need to send the case back. See our <a href=\"/returns.html\">Returns &amp; Refunds</a> policy."),
   ("Can I return my case if I change my mind?", "Because every case is custom-made, we can't accept returns or exchanges for a change of mind or a wrong phone model chosen at checkout."),
-  ("Can I change or cancel my order?", "We send orders to print right after payment, so contact us <strong>as soon as possible</strong>. If your case hasn't gone into production yet, we'll change or cancel it for you."),
+  ("Can I change or cancel my order?", "No. Orders go straight to print as soon as they're placed, so they can't be canceled or changed once complete. Please double-check your design, case style, phone model and address before you pay. If your case arrives damaged or misprinted, we'll still replace or refund it."),
   ("How do I contact you?", "Message us in <a href=\"/account.html?tab=support\">Support chat</a> (with a free account) or email <a href=\"mailto:support@shellby.shop\">support@shellby.shop</a>. We usually reply within 1 business day."),
  ]),
 ]

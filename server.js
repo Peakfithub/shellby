@@ -430,6 +430,9 @@ async function checkoutHandler(req, res) {
       phone_number_collection: { enabled: true },
       metadata: { designId, productId, quantity: String(quantity), libraryId, readyId, ...growth.checkoutMeta(req.body.src) },
       allow_promotion_codes: true,
+      custom_text: { submit: { message: req.body.lang === 'es'
+        ? 'Todas las ventas son finales: tu pedido pasa directo a impresión en cuanto lo haces, así que no se puede cancelar ni cambiar.'
+        : 'All sales are final: your order goes straight to print once it\'s placed, so it can\'t be canceled or changed.' } },
       custom_fields: [{
         key: 'news', type: 'dropdown', optional: true,
         label: { type: 'custom', custom: req.body.lang === 'es' ? 'Recibir nuevos diseños y ofertas por email' : 'Email me new designs and deals' },

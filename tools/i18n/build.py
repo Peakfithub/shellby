@@ -37,6 +37,16 @@ NEWS={'Last updated: December 25, 2026':'Última actualización: 25 de diciembre
 'This unsubscribe link is not valid. If you keep getting our emails, write to support@shellby.shop.':'Este enlace para cancelar la suscripción no es válido. Si sigues recibiendo nuestros correos, escribe a support@shellby.shop.'}
 for d in (EXTRA,CATS,EXTRA2,NEWS):
     for k,v in d.items(): t.setdefault(k,v)
+# Final-sale / no-cancellation wording (2026-12-25)
+FINAL={'All sales are final.':'Todas las ventas son finales.',
+"Your order goes straight to print once it's placed, so it can't be canceled or changed. Please check your design, case style and phone model before you pay.":'Tu pedido pasa directo a impresión en cuanto lo haces, así que no se puede cancelar ni cambiar. Revisa tu diseño, el estilo de funda y el modelo de celular antes de pagar.',
+"Your order is already in production, so it can't be canceled or changed.":'Tu pedido ya está en producción, así que no se puede cancelar ni cambiar.',
+"Every case is printed just for you, and your order goes straight to print as soon as it's placed. That means":'Cada funda se imprime solo para ti, y tu pedido pasa directo a impresión en cuanto lo haces. Por eso,',
+"orders can't be canceled or changed once they're complete":'los pedidos no se pueden cancelar ni cambiar una vez completados',
+", so please check your design, case style, phone model and shipping address before you pay. If your case arrives damaged, misprinted or defective, we'll still replace it or refund you as described above.":'; revisa tu diseño, el estilo de funda, el modelo de celular y la dirección de envío antes de pagar. Si tu funda llega dañada, mal impresa o con algún defecto, igual la reemplazamos o te reembolsamos como se explica arriba.',
+"Each case is made to order and goes straight to print once your order is placed, so orders can't be canceled or changed after checkout.":'Cada funda se hace bajo pedido y pasa directo a impresión en cuanto haces tu pedido, así que los pedidos no se pueden cancelar ni cambiar después del pago.',
+"No. Orders go straight to print as soon as they're placed, so they can't be canceled or changed once complete. Please double-check your design, case style, phone model and address before you pay. If your case arrives damaged or misprinted, we'll still replace or refund it.":'No. Los pedidos pasan directo a impresión en cuanto se hacen, así que no se pueden cancelar ni cambiar una vez completados. Revisa bien tu diseño, el estilo de funda, el modelo de celular y la dirección antes de pagar. Si tu funda llega dañada o mal impresa, igual la reemplazamos o te reembolsamos.'}
+for k,v in FINAL.items(): t[k]=v
 P=[
  [r'^from (\$[\d.,]+)$','desde $1'],
  [r'^Use design: (.+)$','Usar diseño: $1'],
