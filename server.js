@@ -112,6 +112,56 @@ async function printify(method, pathname, body) {
   return json;
 }
 
+// ---------- Send paid orders to production ----------
+// Printify refuses send_to_production (400) for a short while after an order is created, while it
+// calculates costs. So: wait, check the order's status, and try again a few times within ~3 minutes
+// (the host stops the app after 5 idle minutes, so later timers would be lost). Orders still not
+// submitted are retried when the app next starts (within 24 h), and the store's own Printify setting
+// (automatic submission after 24 hours) remains the last backup.
+const PRODUCTION_WAITS = [20, 60, 150]; // seconds after the order is created
+const NOT_SUBMITTED = new Set(['on-hold', 'pending', 'cost-calculation', 'payment-not-received', 'draft']);
+async function trySendToProduction(orderId) {
+  const order = readOrders().find((o) => o.id === orderId);
+  if (!order || !order.printifyOrderId || order.submittedAt) return true;
+  try {
+    const p = await printify('GET', `/shops/${PRINTIFY_SHOP_ID}/orders/${order.printifyOrderId}.json`);
+    order.printifyStatus = p.status;
+    if (p.status && !NOT_SUBMITTED.has(p.status)) {
+      Object.assign(order, { submittedAt: new Date().toISOString(), submittedBy: 'printify', submitError: undefined });
+      saveOrder(order); return true;
+    }
+    if (p.status === 'cost-calculation') { saveOrder(order); return false; } // not ready yet
+    await printify('POST', `/shops/${PRINTIFY_SHOP_ID}/orders/${order.printifyOrderId}/send_to_production.json`, {});
+    Object.assign(order, { submittedAt: new Date().toISOString(), submittedBy: 'store', submitError: undefined });
+    saveOrder(order);
+    console.log(`Order ${order.number} sent to production`);
+    return true;
+  } catch (err) {
+    const why = err.details && (err.details.message || err.details.error || err.details.errors) ? JSON.stringify(err.details.message || err.details.error || err.details.errors).slice(0, 300) : '';
+    order.submitError = `${err.message}${why ? ': ' + why : ''}`;
+    order.submitTries = (order.submitTries || 0) + 1;
+    saveOrder(order);
+    console.error(`Order ${order.number}: send to production not accepted yet (${order.submitError})`);
+    return false;
+  }
+}
+function scheduleProduction(orderId) {
+  let i = 0;
+  const next = () => {
+    if (i >= PRODUCTION_WAITS.length) return;
+    const wait = (PRODUCTION_WAITS[i] - (i ? PRODUCTION_WAITS[i - 1] : 0)) * 1000; i += 1;
+    setTimeout(() => trySendToProduction(orderId).then((ok) => { if (!ok) next(); }).catch(() => next()), wait);
+  };
+  next();
+}
+// On startup: orders from the last 24 hours that were never confirmed as submitted.
+function resumeProduction() {
+  if (!AUTO_SUBMIT || DEMO) return;
+  const day = Date.now() - 24 * 3600 * 1000;
+  readOrders().filter((o) => o.printifyOrderId && !o.submittedAt && Date.parse(o.createdAt) > day)
+    .forEach((o, k) => setTimeout(() => trySendToProduction(o.id), 5000 + k * 2000));
+}
+
 function buildPrintifyOrder({ ref, product, designId, quantity, customer }) {
   return {
     external_id: ref,
@@ -225,18 +275,7 @@ app.post('/api/stripe-webhook', express.raw({ type: 'application/json' }), async
     Object.assign(order, { status: 'sent_to_printify', printifyOrderId: result.id, error: undefined, updatedAt: new Date().toISOString() });
     saveOrder(order);
     console.log(`Paid order ${order.number} (${session.id}) -> Printify order ${result.id}`);
-    if (AUTO_SUBMIT && !order.submittedAt) {
-      try {
-        await printify('POST', `/shops/${PRINTIFY_SHOP_ID}/orders/${result.id}/send_to_production.json`, {});
-        Object.assign(order, { submittedAt: new Date().toISOString(), submitError: undefined });
-        console.log(`Order ${order.number} sent to production`);
-      } catch (err) {
-        // Not fatal: the order exists in Printify, and the store's 24-hour automatic submission is the backup.
-        order.submitError = err.message;
-        console.error(`Order ${order.number}: send to production failed (Printify will auto-submit after 24 h):`, err.message, err.details || '');
-      }
-      saveOrder(order);
-    }
+    if (AUTO_SUBMIT && !order.submittedAt) scheduleProduction(order.id);
     if (!order.emails.confirmed) {
       order.emails.confirmed = new Date().toISOString(); saveOrder(order);
       mailer.orderConfirmed(order); mailer.adminNewOrder(order);
@@ -564,6 +603,7 @@ async function ensurePrintifyWebhook() {
 app.listen(PORT, () => {
   logPrintifyShops();
   ensurePrintifyWebhook();
+  resumeProduction();
   syncPrintifyCatalog();
   buildRemixesInBackground();
   console.log(`Shellby store running at ${PUBLIC_URL} (port ${PORT})`);
